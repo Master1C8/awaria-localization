@@ -1,0 +1,2321 @@
+{
+  "schemaVersion": 1,
+  "game": "Awaria",
+  "gameVersion": "1.0",
+  "sourceLocale": "en",
+  "itchUploadId": 12467562,
+  "centralDirectorySha256": "cb4cc0736e6ae983b8518ed96b15e822a14fe008fdd7c1b0f34d394ed447a696",
+  "files": {
+    "m.json": {
+      "sha256": "432b3a5b145340ef020151bafdf57350a73e40ab0f2037fe03ff19a9a60cdc43",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "m.json:1",
+          "sourceSha256": "ca7981b46ecf2c1787b6d76d81d9fd7fa0ca95842e2fcc2a452869891a9334d1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:2",
+          "sourceSha256": "130011756125313c72f2cab730db4347e2841526d236a89cb25f38789fa49229",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:3",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exact": "",
+          "reason": "blank index slot"
+        },
+        {
+          "id": "m.json:4",
+          "sourceSha256": "6b0143d03864993fdf6922b8be1c69b93b24babb9989edd7533f9eeb680148e0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:5",
+          "sourceSha256": "e4bb9f1ece9af9264a3b9e3913bbdb2cf497457167b14ced5f85688bfde74644",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:6",
+          "sourceSha256": "352cfc749e55222e135ee48e67631ba33f834d936c137560fd39063d2e57e5cb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:7",
+          "sourceSha256": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:8",
+          "sourceSha256": "2a6b24ad287220345e96eb8021fe29d42b0785766c8df658827e7251da2d36dc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:9",
+          "sourceSha256": "b3eb37acb66ba4bbe8fb1ba296815daf194be94f5a5fb50dab2fb5e4a57ba29e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:10",
+          "sourceSha256": "d565967c0e5ab49ecfbaa056ad925d83df431222fd68a4f1debc45fecbef1247",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:11",
+          "sourceSha256": "b3f848c2a09aa9edaeebc4ebd601839b2777403991aa366387d7c13cea1945b3",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:12",
+          "sourceSha256": "d4055fafa3794fa88b1e89e70c167d5a9575067a1442a6d94e9520d65a575378",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:13",
+          "sourceSha256": "c461dbb2bab7d8bc64c03223ead55766cf4f897856579a7162e0e384249d83fc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:14",
+          "sourceSha256": "ffb3c5f2edc34373e178ba8721cc085fc8011b4996998d5256fa3ed3462f6f13",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:15",
+          "sourceSha256": "d640c7421da066618a39daf4266da5f61f66a9b1afcd626481b831a17064965d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:16",
+          "sourceSha256": "6ac9c0b89ff1d0fa9074c457aff677122cd921cc5a95169edf0bef0f94e29c97",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:17",
+          "sourceSha256": "74d9e44faafc0acf1e5d8161bb828584ede4e35208beebe4f0ef6f3b4989567b",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:18",
+          "sourceSha256": "facc56839b7446bf686ad2c4e2432e90d6501d11856f0a717bb7bbfe8fcad162",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:19",
+          "sourceSha256": "d98ee0e5f9399db9381014c9f890f896d3fcb272c2a7a521d0a13aa23085a284",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:20",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exact": "",
+          "reason": "blank index slot"
+        },
+        {
+          "id": "m.json:21",
+          "sourceSha256": "1ce382dc148a7555d0be908bc34baf90747d5d1cded629847dcd8d8e16dcf16f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:22",
+          "sourceSha256": "15c0dd175d1915285ab85bfdbb662d28de143cc8f82d60fbdb333fee84d025b2",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "hintDelimiters": [
+            "[",
+            "]"
+          ]
+        },
+        {
+          "id": "m.json:23",
+          "sourceSha256": "08811ee1be7b2e4196990ee5b47cebace4f3fe44b16f60dbd9968cf34814c05e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "Mittsies"
+          ]
+        },
+        {
+          "id": "m.json:24",
+          "sourceSha256": "5c412a262086b9701cda06302f6667f9265b1807d0368fcec6cc03bf64fc250b",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:25",
+          "sourceSha256": "977ef1382bb601226811970c4943eaa1338ebcc8d8c9c9f14f16eaaeac501bd2",
+          "exact": "Łukasz Piskorz",
+          "reason": "original creator credit"
+        },
+        {
+          "id": "m.json:26",
+          "sourceSha256": "d0cc769d73a5b2f7e6139228cfa774160c5421f5a6698323d43e78589939dbe1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:27",
+          "sourceSha256": "5edacf3c3e64c09fc6340ad613d0b393bf1699ea071fd60775dcd0ecf3ef9a10",
+          "exact": "Patryk Karwat",
+          "reason": "original sound design credit"
+        },
+        {
+          "id": "m.json:28",
+          "sourceSha256": "6eb00b4b2614a144d41ccdf709017a675953fae2df6cfd6b397bd9e4d8708461",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:29",
+          "sourceSha256": "526fe4c93fdbe76eacf293fd2c1c1833381cdb5723653bbf30b40e0c766bd9cf",
+          "exact": "Mittsies",
+          "reason": "original composer credit"
+        },
+        {
+          "id": "m.json:30",
+          "sourceSha256": "6fbd766b1a71cc4d296d92f84976a1fd5f5a750ae0f0cc929db2c6458d3dc9ea",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:31",
+          "sourceSha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+          "exact": "X",
+          "reason": "sentinel disabling optional translation credits"
+        },
+        {
+          "id": "m.json:32",
+          "sourceSha256": "2d3cfb1015ef5b5512c9490b903fc694a9cd4840375894fb725752dd92df0fa7",
+          "exact": "//TRANSLATOR NOTE: if you don't replace X, translation credits will not be displayed",
+          "reason": "translator instruction read as an unused line"
+        },
+        {
+          "id": "m.json:33",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exact": "",
+          "reason": "blank index slot"
+        },
+        {
+          "id": "m.json:34",
+          "sourceSha256": "2316810a5de343dd59d15e5f5c4f47e4c5177540f68bc4747286cce83bfd5d39",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:35",
+          "sourceSha256": "8da7edfe7189432c8817e9f7f9aa6fff396dca6c192c0165b4fec7a5542862f7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:36",
+          "sourceSha256": "55490a4bf3a8e8cb5eed69720293a700ff01ef7da2bfc749f332f626cb584916",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:37",
+          "sourceSha256": "b86d11af79188e58af384b421f2799b08bfb151939b4404679d948aae2720b0b",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:38",
+          "sourceSha256": "58eb9032e3bb83f0e39d644ebc87ca254117b95bf458483bec7379bea0b419d0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:39",
+          "sourceSha256": "883361d5d682a1574410961ce51450b6e036a779c9f098dec71e28aec832bfa6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:40",
+          "sourceSha256": "04adda4ac0c788b8fd0d1ab8ac3ac5e4f88d92504a0c8f501ae0a7fc11317275",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:41",
+          "sourceSha256": "997c544f1be0a2dde15ce4e764321511ce9abdb34c7e7c661439e0382191a396",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:42",
+          "sourceSha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:43",
+          "sourceSha256": "33a3925b62344e5775d0a04a01841a831b5f7855e4da2f0df82e0c5884dca72d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:44",
+          "sourceSha256": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:45",
+          "sourceSha256": "efe10c80ec8a9f38624cbb47103010a8cf32488a503e4b4bfe4f92307a9cefa7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:46",
+          "sourceSha256": "62f2ccfffcc5103eabb193172833e6d95db890898849ea1ce84b8d7843997539",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:47",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exact": "",
+          "reason": "blank index slot"
+        },
+        {
+          "id": "m.json:48",
+          "sourceSha256": "8f96f4a8e1eb61cf1840db3acbde70b096dd4ca63599a234e0cbe72a6c765c87",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:49",
+          "sourceSha256": "27b185a2604a9f98377a0ced2563543d0158a47454656175762459f6085af138",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:50",
+          "sourceSha256": "cf3de9c1dd27104bb6121589ab7a111615edc97c6cdf4c2f972866999bfaf74c",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:51",
+          "sourceSha256": "f7006492cfd5fea0116962174af4b32ede88c2fab8af567f70177181e1b60c6c",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "10"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "m.json:52",
+          "sourceSha256": "b2633beeb108285c6f7d2d4349d9cb941536c7b85dd07f0058603b9983d7e569",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:53",
+          "sourceSha256": "caf52512a5585e27cc61852e1ba1ae4e53fde540d4ea1066cdc21ff699189d97",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:54",
+          "sourceSha256": "2b3c05e32a349feecf2a0e7f3afeaa8d9affd0ff56e59e5f6805858550eca7e0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:55",
+          "sourceSha256": "efdd90b4f73d37f49d5a17d4ee5113ad06d81ae9ddc24cd7fa8b8404103fdddc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:56",
+          "sourceSha256": "f184e781fc285f9efa2560bd853107de221c2734d0ce5ba31160a126d78a2f25",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:57",
+          "sourceSha256": "f184e781fc285f9efa2560bd853107de221c2734d0ce5ba31160a126d78a2f25",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:58",
+          "sourceSha256": "62191fb61dc459189837c4d0964b5c92d6423518078e347fa75592fdfc496d18",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:59",
+          "sourceSha256": "29b53cf0309df6e9ca6515202d273352dc86c46d9dbe765657f1cdd62b996424",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:60",
+          "sourceSha256": "6b7b96ddf14dea4a6d3fad30997c203edfeb8a83b1fa8b44443a113ff38c6a70",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:61",
+          "sourceSha256": "f772eb0d42a535dffe1255c1eec08f91a9941dc88cf93b51c7379569c87cdefa",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:62",
+          "sourceSha256": "efe427f8932e7451a915ddb816dccbb93a57c0aa0a03f7a5cba4168c2870e347",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:63",
+          "sourceSha256": "2e8e919e81a3d9f1b9c730ec4a7101b5cf9bd4c4d37492b749fe6fb5f1773f92",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "m.json:64",
+          "sourceSha256": "c49abd5dfa148903d58ef7eb825c05df256c03ae268f84332d643ba61431c82f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "ch.json": {
+      "sha256": "95907515337cc9bd003d039d9ccbaed8837f4eb520044b28064873d1fd28f119",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "ch.json:1",
+          "sourceSha256": "db0ca38196d1abf48be258d0bc1a856b670582965f82883300110d5028147471",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "1"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:2",
+          "sourceSha256": "9241224103908192af2fe50dbfbcf715b9694b4fa941062754dadcf6b4463cc2",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2"
+          ],
+          "symbols": [
+            "II"
+          ]
+        },
+        {
+          "id": "ch.json:3",
+          "sourceSha256": "ae136fcb0a84d0616660496ede84e123fd4127b5a88d37260e5bdb089a453063",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "3"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:4",
+          "sourceSha256": "2dff70fba861520693cb5f5a81ca2ce5bf9475c9e777cd2e3caa927912282697",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "4"
+          ],
+          "symbols": [
+            "II"
+          ]
+        },
+        {
+          "id": "ch.json:5",
+          "sourceSha256": "49f875493422a49a1197ee30f8b0dd5385f68c64a214704e88423990673f80e3",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "5"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:6",
+          "sourceSha256": "b1ba8a2a62f610c4163ae74cac6a1eb245a316e9e0c055194cfa512be58f4851",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "6"
+          ],
+          "symbols": [
+            "II"
+          ]
+        },
+        {
+          "id": "ch.json:7",
+          "sourceSha256": "e71ca6c72fb7a9633ac201997bae8d3612a5b207dcb120fe4e6d1542b43a68e7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "7"
+          ],
+          "symbols": [
+            "III"
+          ]
+        },
+        {
+          "id": "ch.json:8",
+          "sourceSha256": "41a1e984cc3a1a270aba05ee45428822cc2cda44e1b3376616b62a92a91b6d2c",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "8"
+          ],
+          "symbols": [
+            "IV"
+          ]
+        },
+        {
+          "id": "ch.json:9",
+          "sourceSha256": "704c69e40014b653de3cdc77ff7395d60a95ff278c9053505c392127714588cc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "9"
+          ],
+          "symbols": [
+            "V"
+          ]
+        },
+        {
+          "id": "ch.json:10",
+          "sourceSha256": "29fcbcd2cc9948125d705f47171c1e841703de701cb9837511f856736fba38af",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "10"
+          ],
+          "symbols": [],
+          "exactTarget": "Глава 10: ???"
+        },
+        {
+          "id": "ch.json:11",
+          "sourceSha256": "da560872c960df5d0d801fdd1e471a1d0f6cc117eea5cf4b4dc9a7176f29e8bf",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "11"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:12",
+          "sourceSha256": "b81347a8958ff06ec9f853e0fd0946933908997e0c4c541e984f5e0ffd3a9e83",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "12"
+          ],
+          "symbols": [
+            "II"
+          ]
+        },
+        {
+          "id": "ch.json:13",
+          "sourceSha256": "40a8390c25d63eb04e328c47ee50145d0888c3c3b114a916fce49f9422e560fd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "13"
+          ],
+          "symbols": [
+            "III"
+          ]
+        },
+        {
+          "id": "ch.json:14",
+          "sourceSha256": "121c54a1b38105f9149abfffc001dafa61c361bb81e505e64dc205a806d303f1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:15",
+          "sourceSha256": "a45d58028b77d0e6da6d83bb34d6cf6553eac2ef80e5a150e64c5e751789a889",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "F"
+          ]
+        },
+        {
+          "id": "ch.json:16",
+          "sourceSha256": "c880f92259553d4c3e61a5dcb7d20140e6725f4e59026a7c432215efe7d30ade",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:17",
+          "sourceSha256": "5625a26d90f6935d1e1c92476c69d8eddef680948d0bf17b931baec5777bcebb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "9"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:18",
+          "sourceSha256": "56013845e76754c36db87a7400063c1faa716dd807fc67fa92d75d5318ae036f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:19",
+          "sourceSha256": "f84e025fb929d90cd4e3d34f0a47dc89d22171454d2227aecc32ea0e8cac62b6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:20",
+          "sourceSha256": "ff2c19320920df22dd9f0b61735ca6090c63f90aca91d4cf986f5e05e5990985",
+          "spaces": [
+            "",
+            " "
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:21",
+          "sourceSha256": "81df9204eb18b7c9f7b49986c33db43c63f298679ef3bb9c28eaa0d911cfa9e2",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "20"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:22",
+          "sourceSha256": "21d96265c0bef0e139c652e9550e36a8e9d8d5dbe247e4b0722573e4e7e2a5a3",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:23",
+          "sourceSha256": "ef358a98ca818044f7e6fbd9bcc636a3b97d1369bb7220b922d22a05afe200cf",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:24",
+          "sourceSha256": "6a0c86bac1774c7da47dfafb698a0ce36e056342ebcdc8255e7feed6365d0705",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "F"
+          ]
+        },
+        {
+          "id": "ch.json:25",
+          "sourceSha256": "6027a6966fa233dd05b40df52068574bc88bb3077e7747a9fc68cfafa86b19b8",
+          "spaces": [
+            "",
+            " "
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:26",
+          "sourceSha256": "10af60a517ab21af21e25e17499adbf0a6048c8685449b86e873b91b1f33df6e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "A"
+          ]
+        },
+        {
+          "id": "ch.json:27",
+          "sourceSha256": "a1f9bf35aaa6d5cd9d3bbc0f887980bfd02caf471d69d753233bf69d0a79a1e9",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "ch.json:28",
+          "sourceSha256": "baa571f93e92a3a78ae0ca4da9a6fdf8246ad3a9d0e3437f2a51ba157bee3fb6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "g.json": {
+      "sha256": "53852d5a735091221734f47eb7423ae53915f4be815a9e8240a2b51f8a06c987",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "g.json:1",
+          "sourceSha256": "14c382f2efd2df83a18cbcfc1305f1bd4e2b09fb36f85765c81f44e05cb26293",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:2",
+          "sourceSha256": "85b9efb7ceb83bb6a1f68e952e87848f34538616d2893d24d0e7c85e900b375e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:3",
+          "sourceSha256": "57ca69eb89dc7130f235fd2a6bd69e784104f2c226f9cd0eafd5374914d926e4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:4",
+          "sourceSha256": "529ba7ed3c9d26a9b2ecbc768c2ea4ee2084bb81f7fbb2d68dbcbfd3ef24394e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:5",
+          "sourceSha256": "00de7404a15773673dbae8371aeb27206046e204f4d14c2a5b24ab298a04714d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2024",
+            "2021",
+            "2023",
+            "3"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "g.json:6",
+          "sourceSha256": "f68c5faed8350d047125be2e2a5068197ef8a9c134ca03a54f122bd7c83e5e24",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:7",
+          "sourceSha256": "4f66480284e78a7ffb77de56e142fef49e05003e88ca90e9f32a238f7a8006a7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:8",
+          "sourceSha256": "52df9c927090fde2bfd47dec4c61a9c64c6133211bfa908b7db84b232940e1b0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:9",
+          "sourceSha256": "9fcf9133a8cba1ad7a1152350caf6db17cb1f4ab92e69420daccd6750dc6b9d3",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:10",
+          "sourceSha256": "f8cfdee408b6a6c99f910fdf8baf9f291a667fb281b2ceb28439dcfb0985eb14",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:11",
+          "sourceSha256": "977834e2a796d7ff5f8e0bd0f34c96f7899fd67d8965b0efce05fc537a6104a1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "F"
+          ]
+        },
+        {
+          "id": "g.json:12",
+          "sourceSha256": "88b7e98a26cd24d442edc8aa9969537719d88a24de6239f2aef2397e5838e30e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "20"
+          ],
+          "symbols": [
+            "A"
+          ]
+        },
+        {
+          "id": "g.json:13",
+          "sourceSha256": "f4554fac2d4fc694c3c034dbb5cd59d083c67374863ef77f042c8a655b200400",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:14",
+          "sourceSha256": "baa9d184edb4a0048256498456f504c9920036f9a9d8bff872af475778b880f8",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "g.json:15",
+          "sourceSha256": "42edbe93b72871136fba56cba2e29877a4e8a8a5828a7adcf3f61b4ff2459a41",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [
+            "A",
+            "F"
+          ],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:16",
+          "sourceSha256": "ba44841365ec97db2e86b7f73b0024a27f2820958f80020c6e8b1a6567f4868e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "250",
+            "60",
+            "125",
+            "3"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:17",
+          "sourceSha256": "acd5320d6c64ed57124b0e787f225b2e512ac2c1e1de107010dc34b388f932d1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:18",
+          "sourceSha256": "e2eeac5cf8d03fd3673f9abff4eea2f63d9b725327eb4f3605963576108dfd76",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:19",
+          "sourceSha256": "c8bc07895c610e40628c19b8cf0fa969a01680914fe3a9fc9f6f19e6564da2ea",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:20",
+          "sourceSha256": "8f012a186d326bde68e17af1d7d90df2aa6dabf99fceb994c5b6ebce8fe4e613",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2",
+            "200",
+            "25",
+            "15",
+            "1",
+            "1"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:21",
+          "sourceSha256": "630698ba9f2ecd60e533141d6474eb07b12128fad34479d66d17e73b4adb12f1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "1",
+            "3",
+            "2",
+            "3"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:22",
+          "sourceSha256": "29af7887320e00b0cca9c57b8f7151778341872ee92d1cf031faba26779035fb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:23",
+          "sourceSha256": "d31c5e5a6c603aa72276f70d5f4e0eecc7db7996181d79494d9e1814553b3097",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:24",
+          "sourceSha256": "cac1b565baea8c383cd923f82d3e5a84edbc3259d13707f7c03cd12d33e157c0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "10",
+            "20"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:25",
+          "sourceSha256": "0e9d3453647f1f8310364f2cf6d2a8bc24119967c81f4d9d862f210c80330be5",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:26",
+          "sourceSha256": "cade8a8ad86badeb7f0659ec4ab9d66d36786381bcee0339ba1ac10a158e3fdc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "180",
+            "25"
+          ],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        },
+        {
+          "id": "g.json:27",
+          "sourceSha256": "e86cc628e8245fd9e0c89484a9e051aec6ca4e586e1bb9bf637b2f324bc17efb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "quotationDelimiters": [
+            "«",
+            "»"
+          ]
+        }
+      ]
+    },
+    "1.json": {
+      "sha256": "dfa54ff6a43c914d2031106881b585109480eb65a5369748606ce7a50b23e056",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "1.json:1",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "1.json:2",
+          "sourceSha256": "bc49f2971c8b902f03dab3d81c39c8115336cfd24e64f8133bee1d122feaab4c",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "1.json:3",
+          "sourceSha256": "ddbe05a5745164363db47477de73a7d90badf92f06ea86cd86befeec268b8c39",
+          "spaces": [
+            "",
+            " "
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "1.json:4",
+          "sourceSha256": "3fe2a07691e51426f2a7f4c755c22535fe139c758c314ed1da4023aa70bd563a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "1.json:5",
+          "sourceSha256": "a158bce4cda6b121d5635a11be67a876b48b0f7a1f798019cf8b217f7426d715",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "2.json": {
+      "sha256": "377aa72427fdf94ba314fdf75e273ffcaf48f0621d0a7757b5a01c9f59efcfb1",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "2.json:1",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "2.json:2",
+          "sourceSha256": "553acb7d2efd45d27220b5a450f019c1c1d35d8cf1a1086fec1d56ef4aa405a7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "2.json:3",
+          "sourceSha256": "a1c59a27a7305c1432749b9a9f1e6cba2d0578b657b8e0eb974fd9febbae2487",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "2.json:4",
+          "sourceSha256": "1b4984374b9d0aaac92c51b3a809408c6a8176970ff6d483a635094876010bf9",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "3.json": {
+      "sha256": "77cdb1756572a7233bda3b92d70a895cc63d4a44102aa9486c5d1cca7ebcdbc9",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "3.json:1",
+          "sourceSha256": "af78facb2f157d0a710576b85b1cb0a21922bbc95dff1271457031e3cd44066f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "1"
+          ],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "3.json:2",
+          "sourceSha256": "5ed4c286d7f82530194e0670b47bde8d391b5ee0d40d34d6bfa32c224e1f3fa4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "3.json:3",
+          "sourceSha256": "d49ac18a38dba15c27f6b9cff2f7312822f99441355868dd62b0f8e806a677a6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "3.json:4",
+          "sourceSha256": "e66da4d5a5e5ccbc972359c338a5d39d076fd456550ac1287bd80312821bee9d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "4.json": {
+      "sha256": "3b41b318fe4bdae91b6ab25b98cd703265ad3bd6e215ff448614a364711c5366",
+      "terminalNewline": true,
+      "rows": [
+        {
+          "id": "4.json:1",
+          "sourceSha256": "e726e5270c4190f0aa22bbae770a2e750ef281c16e8dbe5e63483b1f14ab0780",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2"
+          ],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "4.json:2",
+          "sourceSha256": "af78facb2f157d0a710576b85b1cb0a21922bbc95dff1271457031e3cd44066f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "1"
+          ],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "4.json:3",
+          "sourceSha256": "8efcf1726e051a825aa7983eef5855eaa7cc4b29f2f951f3cf7e9116ca20b898",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "4.json:4",
+          "sourceSha256": "22747d335e472f0892a49ee32a1361ac5d7e6febb5be9f7aae68850935e5f6f0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "4.json:5",
+          "sourceSha256": "535727ad74776826344401e331f666938ea0fce1d3931dafcb82b5eacf29ca2e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "5.json": {
+      "sha256": "0f1caf30a5c7f2308ba72ce2f72d42e8b60258190ec74c5213c584a569602ba2",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "5.json:1",
+          "sourceSha256": "82722ba052f41137330e2feda92a0f92f5ba93773584f84be11c9bf4c3ad78bb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "5.json:2",
+          "sourceSha256": "76d84ac5c638f032c96c301c2762a99e29a8b4e000b0874d55cc58bba1392c3a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "5.json:3",
+          "sourceSha256": "c842b39b5d5f1799e1812cfdf4029e71ae40ae9812421142fb2f04e4419dbee3",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "5.json:4",
+          "sourceSha256": "b6e7d84b8db803a3895847f83b223f6880baff82d0fa16b68ce52d4b3262c2d8",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "6.json": {
+      "sha256": "8ba587b8c0185ccd59ad8e0b306397b07e5d6b176d632d342c81d14f4eb6565c",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "6.json:1",
+          "sourceSha256": "82722ba052f41137330e2feda92a0f92f5ba93773584f84be11c9bf4c3ad78bb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "6.json:2",
+          "sourceSha256": "a02af555182cdffac0cbcf21f06dd1e03d12695f83840b744221d799609c33c2",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "6.json:3",
+          "sourceSha256": "1d9353b2a9687d10a80b202ae221a0999722724c51fcbdee141dbc2c63a0766d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "6.json:4",
+          "sourceSha256": "44d3cbd7e52eb5c8b7526adee7c9a3ca4c5d898b62f7c65969f49a41a2bdc9f7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "7.json": {
+      "sha256": "49ac3cc55ba1e378a217846b9dff6a19a4383762ecb2e27a077e1f173c22a7ea",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "7.json:1",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "7.json:2",
+          "sourceSha256": "3ae0fac6fd7f7b0f32a412cf9f265cdfe8233815b759f76d33795183651a1f38",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "7.json:3",
+          "sourceSha256": "e046a711b1d65eb9531d2bef6b72c5b53f439c9b0f847190a8437cd7673a7ae2",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "7.json:4",
+          "sourceSha256": "57b0eed44db828aa1334a52c284608881384cd343449b5af74fbba2e77f14ce1",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "8.json": {
+      "sha256": "436f419e034eb49033d9ffc469b9e5d32f16ae46098841f161c9a0cb45d29232",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "8.json:1",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "8.json:2",
+          "sourceSha256": "eda04207a56865b74300c51e240aff433cf5f557ca24b558628292132cfb0a13",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "8.json:3",
+          "sourceSha256": "eaceab939f0a179064b568052be2b17dde1fd5be4952877e55282c648d92e2ed",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "8.json:4",
+          "sourceSha256": "ea69283d0d1cfe0e493cc1239dc38c82071bb137ced84eef49cf7dc50bcb0a86",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "8.json:5",
+          "sourceSha256": "ef35c3426898de6668ab70b94d685b58ce63a232958407645290608dd8940686",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "8.json:6",
+          "sourceSha256": "ea1dfd795d831140e9a0fc4e5e6b202d69fb2cd46b59f7ae01a728c5c6a23fb9",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "9.json": {
+      "sha256": "c3e01eccf75dfc8e65f20277740fbf2afbc783e87d8aa6e0ca805fa8b433fa4f",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "9.json:1",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "9.json:2",
+          "sourceSha256": "d8f0c7506b27c3c616bd3fb1267c39a3eb69754c3a87194699c6d4b30559efd1",
+          "exact": "[ ??? ]",
+          "reason": "intentional, unnamed speaker label"
+        },
+        {
+          "id": "9.json:3",
+          "sourceSha256": "abdcecc2d835e0fb7e7137249f061b04090ef049cfc8597a12078da06de2585a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:4",
+          "sourceSha256": "adfc2f188a3b303fe1dacaa663a47cfa062f74715b782c518934956c1ae87ce6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:5",
+          "sourceSha256": "8b91b0ac73142a72648ee2c19b083ae978080465b865d046ee92b5b666e69653",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:6",
+          "sourceSha256": "f02212275cedb26477c849735ab8720cc34321fa8ab8828d12a62838a4188479",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:7",
+          "sourceSha256": "08cd0dd3cdb65480976485264964780807714d1632f27add2cb08b430af81f3e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:8",
+          "sourceSha256": "524a37abaa8878839d62986ce434824d028e4b011dad92e4e130e42ced1684d6",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:9",
+          "sourceSha256": "e9d3b557d5e95bb138d6384da8ce369d208c369eaa8a50774a727fde49a0e14e",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:10",
+          "sourceSha256": "4b505301c05534416bfcb3c6e6986d3d57c60bb069f574211198a66ad84a04cc",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "9.json:11",
+          "sourceSha256": "54564bbd92acd46cd10f0bb8fddd9c691fae14fe1675a985e04d6a0bcee95a9b",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "10.json": {
+      "sha256": "48abcb0dba0ac5f574bef428de7a5dcea9260051d798f86af7bec83cb5d9e59f",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "10.json:1",
+          "sourceSha256": "48dad0c5572a075515b6189faf592cd8722fb47d73eb399288f12ee13e91e3e4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "10.json:2",
+          "sourceSha256": "82722ba052f41137330e2feda92a0f92f5ba93773584f84be11c9bf4c3ad78bb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "10.json:3",
+          "sourceSha256": "af78facb2f157d0a710576b85b1cb0a21922bbc95dff1271457031e3cd44066f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "1"
+          ],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "10.json:4",
+          "sourceSha256": "4efda45de1e9f84bde1d714ee3fea33c215f7180c9a44c3035c715987f786dcb",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "10.json:5",
+          "sourceSha256": "6f62b597705345ed17ea7cc7ea65c4c7912eb495fd3970fdaa4c72a65fecf396",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "10.json:6",
+          "sourceSha256": "ce77bc4b0d7d8447f2ad3617ea510f6e67747c27165bd4d9567118f6f5e606d4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "11.json": {
+      "sha256": "ead3581232d81a8d13fea4750a7c24e9785226898b225a7c65dd73950a32542f",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "11.json:1",
+          "sourceSha256": "5a9482a2762b1a2925bc618a1081fe73d8c0be69cfa9273d95aab3bed50f48cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "11.json:2",
+          "sourceSha256": "48dad0c5572a075515b6189faf592cd8722fb47d73eb399288f12ee13e91e3e4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "11.json:3",
+          "sourceSha256": "3208b70ddd6fab92a10c414d52b1451c863961b86c40e0e61f095c74cf53ef8a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "11.json:4",
+          "sourceSha256": "3f11d5b3fd527f1d84adfb0496b8e3bf52a6d57a8c6a6a5b911c0e3045267431",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "11.json:5",
+          "sourceSha256": "345eda2fa83ba490d1bbfafc650e3afe8d7c908f0aecfb1b323f731f27c08613",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "symbols": []
+        }
+      ]
+    },
+    "12.json": {
+      "sha256": "0cd8a759848a49530ff60ac1bb55822d7239591aa951399b51e0bf5fd2863016",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "12.json:1",
+          "sourceSha256": "5a9482a2762b1a2925bc618a1081fe73d8c0be69cfa9273d95aab3bed50f48cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "12.json:2",
+          "sourceSha256": "48dad0c5572a075515b6189faf592cd8722fb47d73eb399288f12ee13e91e3e4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "12.json:3",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "12.json:4",
+          "sourceSha256": "93f34247e5fd8470c741a912ef26876d1c0cec53b278aa8c29d1b27b6c262acd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:5",
+          "sourceSha256": "a1cd37a149d0e8bde33f23a1da76305ac99ffafbd6a9790ebb08adb5e1a704cf",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:6",
+          "sourceSha256": "ea5eaa8e99379870ce3fd9b022749d4273edb2389326b4ee25fc37a55c9bf8d7",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:7",
+          "sourceSha256": "ff5f0ae5b18cd57779f1e5db7f78b13c5d21ba9969860ceb251245c1e10ea260",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:8",
+          "sourceSha256": "3324e13766e199d585fbb5475b7da62173c52a32ffea8e22b95b59bf67acb9a4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:9",
+          "sourceSha256": "f2ea31d139ed8b68e177066d1456c44a6aa3f966160eb28590424aec3413152a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:10",
+          "sourceSha256": "504330ae0009501c4860cb7a7878278f2c60e21ce453c9cc472129ecb7a2806d",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:11",
+          "sourceSha256": "5bff7563f4d7c729f63d08450c43697b36e2e6a7bc8be40dfdcb1a9209a88443",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "12.json:12",
+          "sourceSha256": "139e04914f17b8f19fb746fcaee8a940c15eaa1fe21e4dac84a3aef7eeacf388",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    },
+    "13.json": {
+      "sha256": "4cd975b8dc108a2c5e8d5c6a494ae6a4b96e4c167dea1237f18d5939868c6f0f",
+      "terminalNewline": false,
+      "rows": [
+        {
+          "id": "13.json:1",
+          "sourceSha256": "48dad0c5572a075515b6189faf592cd8722fb47d73eb399288f12ee13e91e3e4",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "13.json:2",
+          "sourceSha256": "eca1439825ac77f604802ef7418bc255b8bed93dec2bc6b2ccff42fa740a5a57",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            "  ]"
+          ]
+        },
+        {
+          "id": "13.json:3",
+          "sourceSha256": "a3af010a5f9c3ac5a327ffd66d2b1693a81a8d454987a54ef2ef4f9b4de080cd",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": [],
+          "speakerDelimiters": [
+            "[ ",
+            " ]"
+          ]
+        },
+        {
+          "id": "13.json:4",
+          "sourceSha256": "a3b64763a07c3e7cf0c6c8716e0eda576557bb2dca23f550199a74237ccef438",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:5",
+          "sourceSha256": "38c9b1d7ecd0fbafddda7ab05c2a3c3fcdc2769750dbb1ddeedbf96b8fe7d35a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:6",
+          "sourceSha256": "89a988ac6ff5daa9fe24de2e8067c3fc9a2db2793fab886f0a9abd95d78fb9a0",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [
+            "15"
+          ],
+          "symbols": []
+        },
+        {
+          "id": "13.json:7",
+          "sourceSha256": "b01f9c3209416abe12600f614312e3b27649633fb91419ea1fe68c9cc2c6334b",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:8",
+          "sourceSha256": "293eb50e2db4a55048ec1a0ee80442571f8101e9e7b10ce0588799e4826aae4a",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:9",
+          "sourceSha256": "fdd8b7f0c2d8486ee4f694f0cf5d2c8f41c86d7bd1ed571019785174dbe14720",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:10",
+          "sourceSha256": "27839bdd42fc7016d9ec61c458d80cbd7c59efc10eeed20ad39e385f005b2484",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        },
+        {
+          "id": "13.json:11",
+          "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+          "exact": "...",
+          "reason": "intentional silent reply"
+        },
+        {
+          "id": "13.json:12",
+          "sourceSha256": "35fa4b240c0ccf1244ecd2f70566fd319fc8d66d97566fe45ec544a39816f61f",
+          "spaces": [
+            "",
+            ""
+          ],
+          "numbers": [],
+          "symbols": []
+        }
+      ]
+    }
+  }
+}

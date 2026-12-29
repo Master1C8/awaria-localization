@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sourceInventorySha256": "eb8b4fb33f6fee7c7ab5fb29b04dbae33c919d31ea97295a49e92c57677faf33",
+  "locale": "ru",
+  "discovery": {
+    "inspected": ["Native English menu rows", "Chapter titles and briefings", "Gallery and recipe lines", "All 13 cutscene tables and extracted speaker bindings"],
+    "excluded": ["Unity scene and texture overrides", "Separate Steam achievements", "DLC document"]
+  },
+  "cases": [
+    {
+      "id": "unknown-speaker",
+      "ids": ["ch.json:10", "m.json:18", "9.json:2", "9.json:3", "9.json:4", "9.json:5", "9.json:6", "9.json:7", "9.json:8", "9.json:9", "9.json:10", "9.json:11"],
+      "decision": "Retain the three question marks in both uses. The last speaker's verb is feminine, as in the official Polish line. Keep the name hidden and have Zmora claim she prevailed.",
+      "regression": "Chapter title and speaker label keep their separate shapes. Dialogue order and the game's achievement and event IDs do not change."
+    },
+    {
+      "id": "cutwire-pair",
+      "ids": ["4.json:1", "4.json:2", "4.json:3", "4.json:4", "4.json:5", "g.json:9", "g.json:11"],
+      "decision": "Use both numbered surnames and preserve the wordless howl and hum under Cutwire 2. Cutwire 1 explains the kiss and pastry box.",
+      "regression": "Keep both labels on separate indexes with preserved brackets. Do not assign the spoken explanation to Cutwire 2."
+    },
+    {
+      "id": "possession",
+      "ids": ["12.json:6", "12.json:7", "12.json:8", "12.json:9", "12.json:10", "12.json:11", "12.json:12", "13.json:4", "13.json:7", "13.json:8", "13.json:9", "13.json:10", "13.json:11", "13.json:12"],
+      "decision": "Zmora speaks when proposing possession and when challenging Striga. The plural includes Ula and Zmora. The later invitation is followed by silence and a complaint about missing the hint.",
+      "regression": "Keep the speaker indexes, the plural referents and the three-dot silent response."
+    },
+    {
+      "id": "recipe",
+      "ids": ["g.json:14", "g.json:15", "g.json:16", "g.json:17", "g.json:18", "g.json:19", "g.json:20", "g.json:21", "g.json:22", "g.json:23", "g.json:24", "g.json:25", "g.json:26", "g.json:27", "m.json:63"],
+      "decision": "Developer commentary ends before Yaga opens the show. Keep name, amounts, egg separation, temperatures, timing and the playful tunnel-equipment substitutions.",
+      "regression": "Check every number, each ingredient and unit and the order of both milk portions. Use the same show title in the introduction and sign-off."
+    },
+    {
+      "id": "occupation-and-shift",
+      "ids": ["m.json:62", "m.json:64", "ch.json:19", "ch.json:21", "ch.json:23", "ch.json:24", "ch.json:25", "ch.json:26", "10.json:4", "10.json:5", "10.json:6", "11.json:3", "g.json:6"],
+      "decision": "Keep Ula's voluntary job, Yaga's concern about losing more runners, the change of playable character and the third-person address in Chapter 11.",
+      "regression": "Keep Latin sector letters, female agreement and the workplace meaning of the opening and late-game messages."
+    }
+  ],
+  "target": "translations/ru.json",
+  "staticChecks": "tools/localize.py check",
+  "runtimeAndVisual": "not-run"
+}
