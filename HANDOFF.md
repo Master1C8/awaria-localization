@@ -1,4 +1,4 @@
-# Awaria 1.0 Russian text delivery
+# Awaria 1.0 native text delivery
 
 December 29, 2026. Standard localization for site locale `ru`.
 Canonical project: `/Users/antonkrutov/Desktop/Awaria`.
@@ -53,3 +53,30 @@ The universal prompt and audit protocol are pinned respectively to
 | `delivery` | Static local text package. In-game appearance, independent editorial acceptance and publication remain pending. |
 
 Per-phase model usage is unavailable.
+
+## Parallel CLI delivery
+
+The 15 additional locales are `zh`, `es`, `es-419`, `pt-BR`, `ja`, `de`,
+`ko`, `fr`, `tr`, `zh-TW`, `it`, `th`, `vi`, `id` and `uk`. These are the
+first 15 entries in the site catalog after excluding the English source,
+official Polish and the completed Russian locale. All use the same original
+201 slots and 190 editable lines. Locale glyph rendering remains unverified.
+
+All 15 dedicated CLI author sessions used `gpt-6.2-sol`, `medium`, provider
+`openai`, with an explicit model pin and fallback disabled. Each verified
+its 72-entry glossary, completed a full 190-row author reading and used the
+single correction and targeted-verification stages. The batch comprises
+2,850 translated rows. Independent review, installation, runtime and visual
+checks are pending. No game or engine was started.
+
+Final targets and glossary pins are in `translations/`. The results,
+artifact digests, author review summaries and per-thread usage are in
+`review/cli-batch.json`. Immutable inputs and full reading receipts are in
+`dist/cli/awaria-15-sol62-medium/`. That directory also holds the original
+Thai decision snapshot used in author review and the post-correction
+target bindings. Keeping those versions separate lets both hashes verify.
+
+The coordinator reproduced all 15 native ZIPs byte for byte. The grouped
+download is `dist/awaria-1.0-15-localizations.zip`, SHA-256
+`f5a0f0c184badf7c2595eef593eb303fa01f010b0c63ac1dcc490163c671ac3f`.
+The local project carries all 15 authored sources and the shared builder.

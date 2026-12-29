@@ -25,6 +25,20 @@ RUSSIAN = re.compile(r"[А-Яа-яЁё]")
 NUMBER = re.compile(r"[0-9]+")
 BRACKETS = re.compile(r"(?P<left>\[ +)\S(?:.*\S)?(?P<right> +\])")
 SYMBOL = re.compile(r"\b(?:A|F|II|III|IV|V|Mittsies)\b")
+WORD_LETTERS = r"A-Za-zÀ-ÖØ-öø-ɏ\u0300-\u036f\u0400-\u052f\u1e00-\u1eff"
+MULTILINGUAL_SYMBOL = re.compile(rf"(?<![{WORD_LETTERS}])(?:A|F|II|III|IV|V|Mittsies)(?![{WORD_LETTERS}])")
+SCRIPT = {
+    "zh": r"[\u3400-\u9fff]", "zh-TW": r"[\u3400-\u9fff]",
+    "ja": r"[\u3040-\u30ff\u3400-\u9fff]", "ko": r"[\uac00-\ud7af]",
+    "th": r"[\u0e00-\u0e7f]", "uk": r"[А-Яа-яІіЇїЄєҐґ]",
+}
+LOCALE_QUOTES = [("«", "»"), ("“", "”"), ("„", "“"), ("„", "”"), ('"', '"'), ("「", "」"), ("『", "』")]
+BATCH_INSTRUCTIONS = (
+    "Awaria 1.0 native text patch\n\n"
+    "Back up the game's local directory. Extract the archive next to the game executable "
+    "so that local/m.json is in the game folder. Restore your original local directory to revert.\n"
+    "Scope: menus, chapter briefings, cutscenes, gallery. Static validation only.\n"
+).encode()
 
 
 def sha256(data):
@@ -94,7 +108,8 @@ def make_inventory(source_dir, receipt_path):
     }
 
 
-def validate_target(inventory, target):
+def validate_target(inventory, target, *, alphabet=RUSSIAN, chapter_10=None,
+                    quotation_pairs=None, symbol_pattern=SYMBOL):
     files = inventory["files"]
     if list(files) != list(NAMES) or list(target) != list(NAMES):
         raise ValueError("Expected the 16 native locale files in inventory order.")
@@ -111,33 +126,40 @@ def validate_target(inventory, target):
                 if line != row["exact"]:
                     raise ValueError(f"{key}: protected line changed ({row['reason']})")
                 continue
-            if not RUSSIAN.search(line) or list(layout(line)) != row["spaces"]:
-                raise ValueError(f"{key}: Russian text or original boundary spaces missing")
-            if NUMBER.findall(line) != row["numbers"] or SYMBOL.findall(line) != row["symbols"]:
+            if not alphabet.search(line) or list(layout(line)) != row["spaces"]:
+                raise ValueError(f"{key}: target script or original boundary spaces missing")
+            if NUMBER.findall(line) != row["numbers"] or symbol_pattern.findall(line) != row["symbols"]:
                 raise ValueError(f"{key}: a protected number, Roman numeral, sector letter or credit changed")
-            if "exactTarget" in row and line != row["exactTarget"]:
+            if "exactTarget" in row and line != (chapter_10 or row["exactTarget"]):
                 raise ValueError(f"{key}: intentional title placeholder changed")
             if "speakerDelimiters" in row:
                 brackets = BRACKETS.fullmatch(line)
                 if not brackets or [brackets["left"], brackets["right"]] != row["speakerDelimiters"]:
                     raise ValueError(f"{key}: speaker delimiters changed")
             for field in ("hintDelimiters", "quotationDelimiters"):
-                if field in row and not (line.startswith(row[field][0]) and line.endswith(row[field][1])):
-                    raise ValueError(f"{key}: {field} changed")
+                if field in row:
+                    pairs = quotation_pairs if field == "quotationDelimiters" and quotation_pairs else [row[field]]
+                    if not any(line.startswith(left) and line.endswith(right) for left, right in pairs):
+                        raise ValueError(f"{key}: {field} changed")
         output[f"local/{name}"] = encode(lines, spec["terminalNewline"])
     return output
 
 
-def archive_bytes(output, instructions):
+def archive_bytes(output, instructions, instructions_name="Установка.txt"):
     stream = io.BytesIO()
     with ZipFile(stream, "w", ZIP_DEFLATED, compresslevel=9) as zf:
-        for path, data in {**output, "Установка.txt": instructions}.items():
+        for path, data in {**output, instructions_name: instructions}.items():
             member = ZipInfo(path)
             member.create_system = 3
             member.compress_type = ZIP_DEFLATED
             member.external_attr = 0o100644 << 16
             zf.writestr(member, data, compresslevel=9)
     return stream.getvalue()
+
+
+def locale_rules(locale, chapter_10):
+    return dict(alphabet=re.compile(SCRIPT.get(locale, r"[A-Za-zÀ-ž]")),
+                chapter_10=chapter_10, quotation_pairs=LOCALE_QUOTES, symbol_pattern=MULTILINGUAL_SYMBOL)
 
 
 def main():
@@ -149,8 +171,10 @@ def main():
     check = sub.add_parser("check")
     check.add_argument("--original", type=Path)
     check.add_argument("--receipt", type=Path)
+    check.add_argument("--locale", default="ru")
     build = sub.add_parser("package")
     build.add_argument("output", type=Path)
+    build.add_argument("--locale", default="ru")
     args = parser.parse_args()
     manifest_path = ROOT / "source-manifest.json"
     if args.action == "inventory":
@@ -163,12 +187,22 @@ def main():
             parser.error("--original and --receipt must be supplied together")
         if make_inventory(args.original, args.receipt) != manifest:
             raise ValueError("Original inventory drift")
-    manual = json.loads((ROOT / "translations/ru.json").read_text(encoding="utf-8"))
-    output = validate_target(manifest, manual)
+    locale = args.locale
+    rules = {}
+    instructions_name = "Установка.txt"
+    if locale != "ru":
+        locales_path = ROOT / "translations/locales.json"
+        locales = json.loads(locales_path.read_text(encoding="utf-8")) if locales_path.exists() else {}
+        if locale not in locales:
+            parser.error(f"No delivered locale configuration for {locale!r}")
+        rules = locale_rules(locale, locales[locale]["chapter10"])
+        instructions_name = "Install.txt"
+    manual = json.loads((ROOT / "translations" / f"{locale}.json").read_text(encoding="utf-8"))
+    output = validate_target(manifest, manual, **rules)
     if args.action == "package":
-        instructions = (ROOT / "Установка.txt").read_bytes()
-        data = archive_bytes(output, instructions)
-        expected = {**output, "Установка.txt": instructions}
+        instructions = (ROOT / "Установка.txt").read_bytes() if locale == "ru" else BATCH_INSTRUCTIONS
+        data = archive_bytes(output, instructions, instructions_name)
+        expected = {**output, instructions_name: instructions}
         with ZipFile(io.BytesIO(data)) as zf:
             if zf.testzip() or zf.namelist() != list(expected):
                 raise ValueError("Invalid archive or member list")

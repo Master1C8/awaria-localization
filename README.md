@@ -1,7 +1,7 @@
-# Awaria 1.0 Russian text patch
+# Awaria 1.0 native text patches
 
-A Russian translation of the sixteen native `local/` files shipped in
-Awaria 1.0 for Windows. The package follows the directory replacement
+Translations of the sixteen native `local/` files shipped in
+Awaria 1.0 for Windows. The packages follow the directory replacement
 documented by the game's developer for the official Polish patch.
 [Official Polish patch instructions](https://vanripper.itch.io/awaria-spolszczenie)
 
@@ -24,3 +24,7 @@ line indexes, exact protected values and text markers before writing
 sixteen UTF-16LE files with BOM and original CRLF boundaries. The ZIP
 includes [Russian installation instructions](Установка.txt).
 See [current verification and scope](HANDOFF.md).
+
+The 15 additional languages are recorded in `translations/locales.json`.
+To check or package one of them, pass its explicit code, for example
+`python3 -B tools/localize.py package dist/awaria-1.0-ja.zip --locale ja`.

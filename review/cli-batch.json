@@ -1,0 +1,1470 @@
+{
+  "schemaVersion": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "provider": "openai",
+  "sourceInventorySha256": "eb8b4fb33f6fee7c7ab5fb29b04dbae33c919d31ea97295a49e92c57677faf33",
+  "results": {
+    "zh": {
+      "locale": "zh",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-ca7a-7d03-ab1d-659799176923",
+      "translationSha256": "c8e414eeb7d04d190ac033a4153b820e15e9ceced583e37b01be5794d522426e",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 110,
+      "correctedUnits": 9,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-zh.zip",
+      "packageSha256": "8bc99bc1b8d81098fbb0e06374fe2690727235da2a0f909a1768bb4db318b3ab",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "1d8c42c72b8d60b6e497bfbb174602d49cd0242ea2bf8006a0c0e7fc07a0b11b",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "9dcb3ba5a226858452b8e84f68c0ecbe3d5fea23c5ce7bf9ae03cb54d84a0ce1",
+          "review-plan-receipts/packet-00002.json": "1df2221f8cad149ecc2722b50f98c314351a1e393475f3b9eaadabcb6d0bfcf7",
+          "review-plan-receipts/packet-00003.json": "f7fa2e5175e7ba6666b7a3ca94e2d07e958db129f928312475f528b258b65b85",
+          "review-plan-receipts/packet-00004.json": "cec55eeb907b76762b7c4392972c53bbabe6879f9d22723c4a6aa4c7cf3e9ff4",
+          "review-plan-receipts/packet-00005.json": "ecbb2eba0dc5130ff1ab961de791110df111b177399cec9aeaaeaac765fedfd5",
+          "review-plan-receipts/packet-00006.json": "80eaabc7ceada9b89dc59344b00806acb0e61e4a3a97fc42b11f86b17aaec850",
+          "review-plan-receipts/packet-00007.json": "173bf21eab608b07c270515e8167c530365fa043be2031a1448a4ef66cd1a012",
+          "review-plan-receipts/packet-00008.json": "9ad9e5149fc4b0602ad83aa44f780a9e1ebae46b549096137ec213231e90abdf"
+        },
+        "findings": [
+          {
+            "id": "g.json:3",
+            "current": "Awaria 里的普通工作服本来是照着蜜蜂设计的。我想象过一个蜂巢般的隧道群，由一大群可怜的工蜂维护，少了哪只都无所谓。后来我放弃了黄色工作服，好让现实事物（深紫色）和超自然事物（亮绿色）在明暗上形成鲜明对比。",
+            "proposed": "Awaria 里的普通工作服本来是照着蜜蜂设计的。我想象过一个蜂巢般的隧道群，由一大群可怜的工蜂维护，少了哪只都无所谓。后来我放弃了黄色工作服，好让实体事物（深紫色）和超自然事物（亮绿色）在明暗上形成鲜明对比。",
+            "reason": "The color contrast distinguishes physical matter from the paranormal. 现实 can imply a contrast between real and imaginary instead, and the following line explicitly discusses physical clothes."
+          },
+          {
+            "id": "g.json:7",
+            "current": "佐菲娅·兹莫拉在隧道上班的第一天就触电身亡，回来时成了电击型幽灵。这位没什么好说的，就是个戴眼镜的刻薄幽灵。原先她是游戏里唯一的幽灵，设定用火，还会召唤手下。后来，她原本的能力被其他幽灵继承了。",
+            "proposed": "佐菲娅·兹莫拉在隧道上班的第一天就触电身亡，回来时成了电击型幽灵。这位没什么好说的，就是个戴眼镜的刻薄幽灵。起初我打算让她当游戏里唯一的幽灵，设定是火属性，还会召唤手下。后来，她原本的能力被其他幽灵继承了。",
+            "reason": "The sole-ghost roster was an earlier design intention. 原先她是 presents it as an established state. The replacement keeps both planned powers and their redistribution."
+          },
+          {
+            "id": "g.json:8",
+            "current": "游戏里的故事结束后，兹莫拉和乌斯特卡成了有名的搭档，常常联手对付强大的幽魂。幽灵以人类的情绪为食，比如愤怒和痛苦，但爱意也能当饭吃。可惜，往往只有最招人嫌的家伙才会变成幽灵回来，死而复生也没让她们变得更讨人喜欢。",
+            "proposed": "游戏里的故事结束后，兹莫拉和乌斯特卡成了有名的搭档，常常联手对付强大的幽魂。幽灵以人类的情绪为食，比如愤怒和痛苦，但爱意也能当饭吃。可惜，往往只有最招人嫌的家伙死后才会变成幽灵，当了幽灵也没变得更讨人喜欢。",
+            "reason": "死而复生 can imply a return to life. The joke specifically describes continued unlikeability in an undead state and applies to generic people whose gender is unspecified."
+          },
+          {
+            "id": "g.json:13",
+            "current": "西尔维娅·斯特日加博士死于人工心脏故障，变成了罕见的废铁型幽灵。之前遇到的都是可爱的姑娘，我本想让她一出场就吓住人，可我搞砸了。她的造型本该再怪诞得多。她要是拿出全部实力，肯定会非常可怕，只是我们在游戏里没机会见到。",
+            "proposed": "西尔维娅·斯特日加博士死于人工心脏故障，变成了罕见的废铁型幽灵。之前遇到的都是可爱的姑娘，我本想让她一出场就吓住人，可我搞砸了。我本该把她的造型做得更加怪诞。她要是拿出全部实力，肯定会非常可怕，只是我们在游戏里没机会见到。",
+            "reason": "The standalone combination 再怪诞得多 is malformed and blurs the developer's active design choice. The replacement restores the speaker as the designer and retains the stronger proposed grotesqueness."
+          },
+          {
+            "id": "6.json:2",
+            "current": "哎，那个……你搬梯子干嘛？",
+            "proposed": "哎，那个……这梯子是干嘛用的？",
+            "reason": "Nikita asks the ladder's purpose. The draft introduces the addressee carrying or moving it, an action the line does not specify."
+          },
+          {
+            "id": "7.json:2",
+            "current": "都怪你，你这个一无是处的废物！我认识的蠢货里，你也就排第二烦人！",
+            "proposed": "都怪你，你这个一无是处的废物！论烦人，你在我认识的蠢货里也就排第二！",
+            "reason": "排第二烦人 puts the ranking and its criterion into a malformed predicate. The revision places the criterion first and preserves the setup for the ensuing tie."
+          },
+          {
+            "id": "8.json:4",
+            "current": "你觉得这很好笑是吧？我正想杀了你，你没看出来吗？",
+            "proposed": "你觉得这很好笑是吧？我可是动了真格要杀你的，你没看出来吗？",
+            "reason": "正想 can mean that Zmora is just considering or about to kill Ula. The source refers to her actual attempts, contrasting them with Ula's joking response."
+          },
+          {
+            "id": "12.json:4",
+            "current": "打起精神来，雅嘎。这才是我这场头目战的第一阶段。",
+            "proposed": "打起精神来，雅嘎。刚才不过是我这场头目战的第一阶段。",
+            "reason": "Striga is speaking after the first phase. 刚才不过 makes the completed phase and the impending continuation explicit, matching the past tense and taunt."
+          },
+          {
+            "id": "13.json:6",
+            "current": "道歉？跟你这个不要脸、巴不得人人都看你的贱货？你那套自以为是的鬼话，15年前就不好笑了。",
+            "proposed": "道歉？跟你这个不要脸、巴不得人人都看你的贱货？你那套异想天开的鬼话，15年前就不好笑了。",
+            "reason": "自以为是 describes smug self-assurance, while Yaga calls Striga's claims delusional. The revision restores the accusation of fanciful thinking and keeps the insult and 15-year callback."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2756633,
+        "cached_input_tokens": 2659841,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16612,
+        "reasoning_output_tokens": 3395,
+        "total_tokens": 2773245
+      },
+      "stageLedgerSha256": "41a536b07065d9574e62e947844216c697676b4ef301943c6b560387c3dbc9f8",
+      "glossarySha256": "4f636396d2556f8b9ab2b00665235349e524c6c39a2e5a76a4fddaf8cb0a857f",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:57.890622+00:00",
+      "endedAt": "2026-12-29T14:19:59.323383+00:00",
+      "elapsedSeconds": 481
+    },
+    "es": {
+      "locale": "es",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c938-7400-a03b-abab7a77bee4",
+      "translationSha256": "7604fbb02f3f3600c6dc31870a1f73edbb3f157b3ea2ebee9ab8bfdd2a8c9e46",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 126,
+      "correctedUnits": 10,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-es.zip",
+      "packageSha256": "348aa645b3d45514e92a225d60db4463a5963a62dabf71754f38ba6c90bd29eb",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "0173516cfff8e5f3bd8c3cda74d7760af1018318f48b2258af13c7ae3f428c55",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "ece1020b6880e885076e29ab4e420a35221be750d27c27c99724d1cd7c3983cc",
+          "review-plan-receipts/packet-00002.json": "af91e5744b0f26954620a5173b217780ca6490fc08ef95c4b5334ec577843b31",
+          "review-plan-receipts/packet-00003.json": "fbe9067022e8f1b1ea3ae6f2ef2c3434350f4c206f3108006d6caa124b836640",
+          "review-plan-receipts/packet-00004.json": "6676efd54b5a4a1bfdcb7041ac72892b9b181605580582456fbccfa6eb15e513",
+          "review-plan-receipts/packet-00005.json": "ed20f112ad06fd81528a7a92c1788b9f7ecd05412cef43b4952a9f6e6e0e6c16",
+          "review-plan-receipts/packet-00006.json": "9ec4ce0c3c71bde9bdc4273c9f963b4fcf7a65549e7c54006e7f597c8e548af5",
+          "review-plan-receipts/packet-00007.json": "b2b670d5bcfce5d716ac30184188c5da938c6f5da474b248c50e84da12bf2b7f",
+          "review-plan-receipts/packet-00008.json": "d6dd7326879e57de3fd1c2a987416daadc4b9fe49a09a9dc7c2479a8e88fe97d"
+        },
+        "findings": [
+          {
+            "id": "m.json:43",
+            "current": "Restablecer valores",
+            "proposed": "Restablecer valores predeterminados",
+            "reason": "The control explicitly restores default values. The shorter draft leaves the destination state unspecified."
+          },
+          {
+            "id": "g.json:2",
+            "current": "Durante mucho tiempo no me decidía por una ambientación. Como siempre tiro hacia lo que se me da bien, las chicas con trajes elegantes, mi opción favorita era el cine negro. Las aventuras de G. G. Cazafantasmas, exorcista a sueldo. Pero, conforme fue tomando forma la mecánica principal, me di cuenta de que la ambientación de cine negro no pegaba ni con cola.",
+            "proposed": "Durante mucho tiempo no me decidía por una ambientación. Como por instinto tiro hacia lo que me resulta familiar, las chicas con trajes elegantes, mi opción favorita era el cine negro. Las aventuras de G. G. Cazafantasmas, exorcista a sueldo. Pero, conforme fue tomando forma la mecánica principal, me di cuenta de que la ambientación de cine negro no pegaba ni con cola.",
+            "reason": "Comfort zone describes a familiar creative preference. The original target instead says the developer is skilled at it."
+          },
+          {
+            "id": "g.json:9",
+            "current": "Unas puertas automáticas partieron a Caroline Cutwire por la mitad, y ahora, por algún motivo, es más bajita y hay dos como ella. Quería darle a Cutwire un proyectil que fuera despacio detrás de quien jugara, pero no se me ocurría qué aspecto darle. Hasta que caí en que podía convertir el propio proyectil en otro fantasma.",
+            "proposed": "Unas puertas automáticas partieron a Caroline Cutwire por la mitad y ahora, vete a saber cómo, es más bajita y está por partida doble. Quería darle a Cutwire un proyectil que fuera despacio detrás de quien jugara, pero no se me ocurría qué aspecto darle. Hasta que caí en que podía convertir el propio proyectil en otro fantasma.",
+            "reason": "The draft’s «hay dos como ella» can imply two others in addition to Caroline. «Está por partida doble» preserves exactly two Cutwires and the comic delivery."
+          },
+          {
+            "id": "g.json:10",
+            "current": "Nikita Naprava... Ya tenía claros su diseño y sus mecánicas... pero no tenía ni idea de qué personalidad darle. Probé a hacerla una bruta violenta y una macarra insolente. La versión actual es más bien una madre chiflada. Pero, como lo decidí en el último momento, su personalidad apenas se explora en el juego.",
+            "proposed": "Nikita Naprava... Ya tenía claros su diseño y sus mecánicas... pero no tenía ni idea de qué personalidad darle. Probé a hacerla una bruta violenta y una macarra insolente. En la versión actual tiene más bien un aire de madre chiflada. Pero, como lo decidí en el último momento, su personalidad apenas se explora en el juego.",
+            "reason": "The source describes her maternal demeanor. «Es una madre» can assert literal motherhood."
+          },
+          {
+            "id": "g.json:11",
+            "current": "Nikita y las dos Cutwire siguen hoy en día merodeando sin descanso por el sector F e idean nuevas estrategias para atrapar a Usterka. Cuando se activan los escudos, se relajan en los túneles inferiores jugando al Macau. Las dos Cutwire tienen fama de tramposas y disfrutan de lo lindo machacando a su compañera.",
+            "proposed": "Nikita y las dos Cutwire siguen hoy en día merodeando sin descanso por el sector F y se les ocurren a menudo nuevas estrategias para atrapar a Usterka. Mientras están activos los escudos, se relajan en los túneles inferiores jugando al Macau. Las dos Cutwire tienen fama de tramposas y disfrutan de lo lindo machacando a su compañera.",
+            "reason": "Restore the frequency of coming up with plans and make the card-playing condition the ongoing state of the shields."
+          },
+          {
+            "id": "g.json:13",
+            "current": "La doctora Sylvia Strzyga murió al fallarle el corazón artificial y se convirtió en un raro fantasma de tipo Chatarrero. Quería que diera miedo e intimidara en comparación con las monadas a las que te habías enfrentado hasta entonces, pero la pifié. Tendría que haberla hecho mucho más grotesca. Seguro que da MUCHÍSIMO miedo cuando se emplea a fondo. Lo que pasa es que nunca llegamos a verlo en el juego.",
+            "proposed": "La doctora Sylvia Strzyga murió al fallarle el corazón artificial y se convirtió en un fantasma del poco común tipo Chatarrero. Quería que diera miedo e intimidara en comparación con las monadas a las que te habías enfrentado hasta entonces, pero la pifié. Tendría que haberla hecho mucho más grotesca. Seguro que da MUCHÍSIMO miedo cuando se emplea a fondo. Lo que pasa es que nunca llegamos a verlo en el juego.",
+            "reason": "The approved glossary identifies Scrapper as an uncommon type. «Un raro fantasma» can describe Strzyga as odd rather than locate the rarity in her type."
+          },
+          {
+            "id": "8.json:2",
+            "current": "¡Ay, por favor! ¡Venga ya! ¡No puedes hablar en serio!",
+            "proposed": "¡Ay, por favor! ¡Venga ya! ¡No irás en serio!",
+            "reason": "Zmora expresses incredulity at what is happening. «No puedes hablar» introduces speech into the silent action and reads as a literal restriction."
+          },
+          {
+            "id": "8.json:3",
+            "current": "Se supone que es el fantasma más letal del sector. Menuda broma...",
+            "proposed": "Se supone que es la más letal de todos los fantasmas del sector. Menuda broma...",
+            "reason": "The original explicitly refers to a female ghost. This construction keeps feminine agreement while retaining the full comparison set."
+          },
+          {
+            "id": "9.json:3",
+            "current": "¡Lo he dado todo y aun así te niegas a morir! Se te da bien esto, Ula, te lo reconozco.",
+            "proposed": "¡Lo he dado todo y aun así te has negado a morir! Se te da bien esto, Ula, te lo reconozco.",
+            "reason": "The refusal belongs to the fight Zmora has just finished recounting. The draft shifts it to the present."
+          },
+          {
+            "id": "11.json:5",
+            "current": "¡2 días, Sylvia! ¡Solo tengo 2 días libres al año! ¡SE SUPONE QUE AHORA NO TENGO QUE ESTAR TRABAJANDO!",
+            "proposed": "¡2 días, Sylvia! ¡Solo tengo 2 días libres al año! ¡De verdad que no debería estar trabajando ahora mismo!",
+            "reason": "Yaga insists it is wrong for her to be working right now. «No tengo que» can merely mean there is no obligation to work. Sentence case preserves the intended emphasis through «De verdad» and avoids a false sector-letter match on the uppercase accented word."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2312094,
+        "cached_input_tokens": 2222037,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14412,
+        "reasoning_output_tokens": 2804,
+        "total_tokens": 2326506
+      },
+      "stageLedgerSha256": "48a06f45948ee5453690cf9e3460a100050e57afd18038bd3e0b775f7871fb55",
+      "glossarySha256": "da55124f3538960384130185fa4faed60b7d99c0c0d212f7a22229a63033fc9d",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:57.923450+00:00",
+      "endedAt": "2026-12-29T14:19:23.268239+00:00",
+      "elapsedSeconds": 445
+    },
+    "es-419": {
+      "locale": "es-419",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c9a9-72b0-901c-a44c74f2112e",
+      "translationSha256": "62e1cd7b00b1b54411823f941c922a213320752770b88c9e9164f679ce21b02a",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 99,
+      "correctedUnits": 10,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-es-419.zip",
+      "packageSha256": "eba6d97a75ec08b29523d464ba15109b32aef72241d54a8e0f03620ecbb9ba89",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "79641cf420cc1008273f4554b126bed92c706efa1e869b69e8c6533932cd2a03",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "71a2090c343318cc160f6608a6ff432df7255f974b1f03dd4cfd5ede2fd40a5d",
+          "review-plan-receipts/packet-00002.json": "450a00d7b371b5746f2b4604c66a01d3b6a267378a17255553a25cc46f532d06",
+          "review-plan-receipts/packet-00003.json": "3805f40d77eb738e95bde7716ad3bb3c19e28916a49f660056df733d216c286f",
+          "review-plan-receipts/packet-00004.json": "2cf4a48a2bbd10b5041c01aef081819f106d78ac2e0346102e3e26927b2460f1",
+          "review-plan-receipts/packet-00005.json": "dfae9426cd9cc1bb4f98994031f491740604cee7b7887585465de0f149a3a6cc",
+          "review-plan-receipts/packet-00006.json": "c6d2501e7ac19e18bfe36279ae03c38ed5f613603a2e3ea5dd172def8d188039",
+          "review-plan-receipts/packet-00007.json": "36f6df6c5c457828fab93e659e70fb2a8da6890dffb7e93f1be14d08c51b2c1c",
+          "review-plan-receipts/packet-00008.json": "983989d06974f991bbb900f32f885215cf67c3373c3510a8909242ecfbfa7e66"
+        },
+        "findings": [
+          {
+            "id": "m.json:63",
+            "current": "BEBER ALCOHOL DESNATURALIZADO PUEDE MATARTE",
+            "proposed": "BEBER ALCOHOL DESNATURALIZADO ES MORTAL",
+            "reason": "Restore the categorical warning in this intertitle. The developer commentary separately describes potential outcomes."
+          },
+          {
+            "id": "ch.json:25",
+            "current": "¡¿Qué hizo qué?! ¡¿No puede quedarse quieta un solo maldito día?! ¡¿Qué demonios le pasa?! ",
+            "proposed": "¡¿Que hizo qué?! ¡¿No puede quedarse quieta un solo maldito día?! ¡¿Qué demonios le pasa?! ",
+            "reason": "The first que introduces the reported action in an echo question. Only the second qué asks what she did and takes an accent."
+          },
+          {
+            "id": "g.json:10",
+            "current": "Nikita Naprava... Ya tenía resueltos su diseño y su forma de pelear... pero no tenía idea de qué personalidad darle. Probé con una bruta violenta y con una rebelde insolente. La versión actual es más bien la de una mamá medio loca. Como fue una decisión de último minuto, su personalidad apenas se explora en el juego.",
+            "proposed": "Nikita Naprava... Ya tenía resueltos su diseño y cómo funcionaría en el juego... pero no tenía idea de qué personalidad darle. Probé con una bruta violenta y con una rebelde insolente. La versión actual es más bien de tipo maternal y medio trastornada. Como fue una decisión de último minuto, su personalidad apenas se explora en el juego.",
+            "reason": "Gameplay includes more than how Nikita fights, and the personality comparison describes a maternal manner without establishing that she is a mother."
+          },
+          {
+            "id": "g.json:11",
+            "current": "Hasta hoy, Nikita y las dos Cutwire siguen acechando sin descanso en el sector F y se las ingenian para dar con nuevas formas de atrapar a Usterka. Cuando los escudos están activos, se relajan en los túneles inferiores jugando Macau. Las dos Cutwire tienen fama de tramposas y disfrutan muchísimo molestando a su compañera.",
+            "proposed": "Hasta hoy, Nikita y las dos Cutwire siguen rondando sin descanso el sector F y a menudo inventan nuevas formas de atrapar a Usterka. Cuando los escudos están activos, se relajan en los túneles inferiores jugando Macau. Las dos Cutwire tienen fama de tramposas y disfrutan muchísimo atormentando a su compañera.",
+            "reason": "Restore the stated frequency of the new strategies and the force of bullying their colleague. Rounding the sector also preserves the ghost-haunting sense."
+          },
+          {
+            "id": "g.json:21",
+            "current": "«En un vaso, mezclamos 1/3 de la leche con la harina, la fécula y las yemas. Para que no se formen grumos de harina, mezclen con el taladro neumático industrial que hay en cada sector (o con un simple tenedor). Mientras tanto, calienten los 2/3 restantes de la leche con el azúcar avainillada.»",
+            "proposed": "«En un vaso, mezclamos 1/3 de la leche con la harina, la fécula y las yemas. Para que no se formen grumos de harina, mezclen con el taladro neumático industrial que hay en cada sector (o con un simple tenedor). Mientras tanto, pongan a cocer los 2/3 restantes de la leche con el azúcar avainillada.»",
+            "reason": "The second milk portion goes on the heat to cook with the sugar, and stays there for the next step. Simply warming the milk weakens that procedural instruction."
+          },
+          {
+            "id": "4.json:5",
+            "current": "¿Ves? Te dije que te daría un beso si intentabas matarla. Mira, hasta nos dio una caja de pastelitos de pudín.",
+            "proposed": "¿Ves? Te dije que te daría un beso si intentabas matarla. Mira, hasta conseguimos una caja de pastelitos de pudín.",
+            "reason": "The source explicitly credits Ula with the kiss and leaves the pastry box's giver implicit in this line."
+          },
+          {
+            "id": "9.json:7",
+            "current": "¡Bah, olvídalo! ¡No me importa un carajo quién seas!",
+            "proposed": "¡Bah, olvídalo! ¡No necesito saber quién carajo eres!",
+            "reason": "Zmora insists she does not need to know after trying to remember. The draft instead denies caring, changing her stated position."
+          },
+          {
+            "id": "9.json:11",
+            "current": "Me dejaste helada... No puedo creer que hayas hecho eso.",
+            "proposed": "Me dejaste helada... No puedo creer lo que acabas de hacer...",
+            "reason": "Restore the immediacy and trailing pause of the reaction to the kiss while keeping the approved feminine agreement and anonymity."
+          },
+          {
+            "id": "12.json:4",
+            "current": "Espabila, Yaga. Esta fue apenas la primera fase de mi combate de jefa.",
+            "proposed": "Despierta, Yaga. Esta fue apenas la primera fase de mi combate de jefa.",
+            "reason": "The draft uses a verb less broadly current in Latin American colloquial address. Despierta preserves the taunt telling Yaga to perk up."
+          },
+          {
+            "id": "13.json:12",
+            "current": "¡Vuelve acá, pedazo de mierda presumida! ¡Te voy a enseñar a entender la indirecta!",
+            "proposed": "¡Vuelve acá, creída de mierda! ¡Te voy a enseñar a entender la indirecta!",
+            "reason": "Anchor the feminine insult directly to the addressee. In the draft, presumida has an awkward attachment to mierda rather than clearly insulting the person as smug."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2402695,
+        "cached_input_tokens": 2316039,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14053,
+        "reasoning_output_tokens": 2381,
+        "total_tokens": 2416748
+      },
+      "stageLedgerSha256": "065f51dc3f40b4404ce6c5addeb0f91ca9551801812e392582f5bec558941035",
+      "glossarySha256": "18eb2cc73b594fc27a57e867985275a97e0e368eb5e8570ad3804f5d5f71022e",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:57.962186+00:00",
+      "endedAt": "2026-12-29T14:18:56.028054+00:00",
+      "elapsedSeconds": 418
+    },
+    "pt-BR": {
+      "locale": "pt-BR",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-cb32-7532-92ec-5f7bcafd1036",
+      "translationSha256": "39bc2a7b9bdf3ca519e5f6f139d221460bec5e1b772baa984926ad888fd75c27",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 102,
+      "correctedUnits": 9,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-pt-BR.zip",
+      "packageSha256": "9705209b3d57f10471980bb8cb5ba91ffc78e77cd4c828ef003cdc18cfa0377b",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "01f7d539c4595ba3b41d28e725f18008b3c913641fa74d8941dc38d009d5c756",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "51b7f42996bec55f04502f3137a92fe0bfe6b63dd1861c7136cc6b9f47342762",
+          "review-plan-receipts/packet-00002.json": "6695df434cf69c8a11d1f9c1c1880ac1750763cca7fe5f5fe9500857f3570d0b",
+          "review-plan-receipts/packet-00003.json": "b157d0aec6a4b3eb7699f02466143b9bafd4c979b782145d71496682ef394ff1",
+          "review-plan-receipts/packet-00004.json": "eb334ac10c691ce54c705e8bb826f48afffad5e0b0ecbe3a4815680dc506d54b",
+          "review-plan-receipts/packet-00005.json": "8b43d9f35f0a576ea86a16a3d3a76d4700434af19944ee2dd53f0d5bb3882424",
+          "review-plan-receipts/packet-00006.json": "8fad9725f7d1539ba867accf3cf1a87d89d196afa6dab8042c0115ffb6a7239b",
+          "review-plan-receipts/packet-00007.json": "c0ce62078bd42944195f714c695061929ef8283e70f82720d8bf6978d462deac",
+          "review-plan-receipts/packet-00008.json": "c14b9c985d936d3284ab871be7e32a2e2de8dba845a1800b5c10fd54e3c5ee20"
+        },
+        "findings": [
+          {
+            "id": "m.json:53",
+            "current": "Sem drone, e os geradores falham mais rápido. Boa sorte.",
+            "proposed": "Você fica sem drone e os geradores falham mais rápido. Boa sorte.",
+            "reason": "The comma leaves a verbless fragment awkwardly coordinated with a full clause. The full sentence makes the two difficulty conditions parallel."
+          },
+          {
+            "id": "ch.json:26",
+            "current": "Foi mal, filhote. Normalmente consigo manter meus fantasmas no setor A.",
+            "proposed": "Foi mal, filhote. Normalmente consigo manter meus fantasmas confinados no setor A.",
+            "reason": "The source describes restraining the ghosts within the sector. The draft only states where she keeps them and weakens the confinement that explains the apology."
+          },
+          {
+            "id": "g.json:3",
+            "current": "Os uniformes comuns de Awaria deviam lembrar abelhas. Imaginei uma colmeia de túneis mantida por uma multidão de pobres operárias descartáveis. Mais tarde, descartei as roupas amarelas pra deixar bem marcado o contraste de luminosidade entre o mundo físico (roxo-escuro) e o paranormal (verde brilhante).",
+            "proposed": "Os uniformes comuns de Awaria deviam lembrar abelhas. Imaginei uma colmeia de túneis mantida por uma multidão de pobres abelhas operárias descartáveis. Mais tarde, descartei as roupas amarelas pra deixar bem marcado o contraste de luminosidade entre o mundo físico (roxo-escuro) e o paranormal (verde brilhante).",
+            "reason": "The concept explicitly casts the workers as worker bees. Naming only the workers leaves half of the uniform and hive metaphor implicit."
+          },
+          {
+            "id": "g.json:11",
+            "current": "Até hoje, Nikita e as Cutwire não dão sossego no setor F e vivem inventando novas estratégias pra pegar Usterka. Quando os escudos estão ativos, elas relaxam nos túneis inferiores jogando Macau. As Cutwire têm fama de trapaceiras e adoram atormentar a colega.",
+            "proposed": "Até hoje, Nikita e as Cutwire assombram o setor F sem trégua e vivem inventando novas estratégias pra pegar Usterka. Quando os escudos estão ativos, elas relaxam nos túneis inferiores jogando Macau. As Cutwire têm fama de trapaceiras e adoram atormentar a colega.",
+            "reason": "Use the explicit haunting action documented for sector F. The draft only states that they cause trouble there."
+          },
+          {
+            "id": "g.json:15",
+            "current": "\"Este é o Programa de Culinária da Corredora de Túneis. Sou Jagoda Jęczyduch, mas talvez você me conheça como Baba Yaga do setor A. Aqui comigo está Ula Usterka, do setor F. Ela vai mostrar como faz suas famosas tortinhas de pudim.\"",
+            "proposed": "\"Este é o Programa de Culinária da Corredora de Túneis. Sou Jagoda Jęczyduch, mas talvez você me conheça como Baba Yaga do setor A. Aqui comigo está Ula Usterka, do setor F. Ela vai mostrar como faz sua especialidade: tortinhas de pudim.\"",
+            "reason": "The pies are Ula’s personal specialty. The draft substitutes a claim about their fame."
+          },
+          {
+            "id": "g.json:26",
+            "current": "\"Agora é só levar ao forno a 180 graus por 25 minutos ou contratar um fantasma do tipo Fundidor pra assar tudo por pirocinese. Só lembre que eles costumam passar do ponto. Mande parar antes que as bordas das tortinhas comecem a escurecer visivelmente.\"",
+            "proposed": "\"Agora é só levar ao forno a 180 graus por 25 minutos ou contratar um fantasma do tipo Fundidor pra assar tudo por pirocinese. Só lembre que os Fundidores costumam passar do ponto. Mande o fantasma parar antes que as bordas das tortinhas comecem a escurecer visivelmente.\"",
+            "reason": "The plural pronoun has no plural antecedent in the draft. State the class-wide tendency explicitly, then direct the player to stop the individual ghost."
+          },
+          {
+            "id": "6.json:4",
+            "current": "Mas aposto que você pega fogo que é uma beleza. Vamos achar um forno que funcione e a mamãe te assa direitinho.",
+            "proposed": "Mas aposto que você pega fogo que é uma beleza. Vamos achar uma fornalha que funcione e a mamãe te assa direitinho.",
+            "reason": "The source calls for a working furnace. Fornalha keeps the industrial fixture distinct from the conventional cooking oven elsewhere."
+          },
+          {
+            "id": "8.json:3",
+            "current": "E ela era pra ser a fantasma mais letal do setor. Que piada...",
+            "proposed": "E era pra ela ser a fantasma mais letal do setor. Que piada...",
+            "reason": "Place the ghost as the subject of ser inside the impersonal era pra construction. The draft puts ela in the position of the subject of era."
+          },
+          {
+            "id": "13.json:12",
+            "current": "Volta aqui, sua merdinha convencida! Vou te ensinar a perceber o clima!",
+            "proposed": "Volta aqui, sua convencida de merda! Vou te ensinar a perceber o clima!",
+            "reason": "The diminutive softens Zmora’s sharp insult at the point where embarrassment turns to anger. The emphatic insult keeps the abrupt register change and the approved final idiom."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2167474,
+        "cached_input_tokens": 2073781,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14451,
+        "reasoning_output_tokens": 2919,
+        "total_tokens": 2181925
+      },
+      "stageLedgerSha256": "2b787626776d58351e26ebd2339a99c3075d2e3a2d6e1434040b15f312dd8f01",
+      "glossarySha256": "f50890d7934fbca0c4e0b062a8f0e969c23bacd2c30fcce13653d7876628c60a",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.028576+00:00",
+      "endedAt": "2026-12-29T14:19:11.242819+00:00",
+      "elapsedSeconds": 433
+    },
+    "ja": {
+      "locale": "ja",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-cb5e-7262-84d0-25b5c505d45b",
+      "translationSha256": "393dfa7d4fbb0377acb8f459d03581be74838dd274114d4706de239b7a5f50b7",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 99,
+      "correctedUnits": 5,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-ja.zip",
+      "packageSha256": "d6dd4c873a437e43058a9dddac56bbae66ede34b1a682a0d95163e984abb8d1a",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "a0d5c7061ea21a8016ce3e6162a477a1c47d64368257398137373af352c5998d",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "0e1162f6a4ed865699db5c845f63444b7f2c4f96cdbd41e36045bf4fb6c4c5de",
+          "review-plan-receipts/packet-00002.json": "6effc3dde0580341bd4dff7957401505b2db2694755f4c994cdc38409f478fe1",
+          "review-plan-receipts/packet-00003.json": "af118709b161dbcfb008d1fc8a1de011a5cbad37ddf5d0f9e0d4fd2353048c56",
+          "review-plan-receipts/packet-00004.json": "3857bfb40d86568ca5a886c09fb4f92c8c097146986170a25784990f626a278c",
+          "review-plan-receipts/packet-00005.json": "5e4b0b8b48835ed4dc6a9a019bc7d28806d271eee84982baaf2ca19c9fbf0bee",
+          "review-plan-receipts/packet-00006.json": "0ed3a67b0b07b94287ea4431c90a5b23c10ab669aa6c4a33863a6422b748bf0b",
+          "review-plan-receipts/packet-00007.json": "3acc676772d55b08799f51321f81dfede625c7aeb1810adae938eaf3774a902e",
+          "review-plan-receipts/packet-00008.json": "d56cecf61854bf257424948dabf4b66fb15c6b7d15206a7c8368cffd5c2e626f"
+        },
+        "findings": [
+          {
+            "id": "m.json:40",
+            "current": "調べる",
+            "proposed": "アクション",
+            "reason": "This binds general interaction. The current label restricts the action to examining something, which does not cover interacting with the player's surroundings."
+          },
+          {
+            "id": "g.json:8",
+            "current": "ゲームの後、ズモラとウステルカは有名なコンビになり、よく手を組んで強力な亡霊に立ち向かいました。幽霊は怒りや痛みといった人間の感情を糧にしますが、愛情でもお腹を満たせます。残念ながら、幽霊になって戻ってくるのはとびきり嫌な人間ばかりで、死んでよみがえったからって好かれるようになるわけでもありません。",
+            "proposed": "本編の出来事のあと、ズモラとウステルカは有名なコンビになり、よく手を組んで強力な亡霊に立ち向かいました。幽霊は怒りや痛みといった人間の感情を糧にしますが、愛情でもお腹を満たせます。残念ながら、幽霊になって戻ってくるのはとびきり嫌な人間ばかりで、死んでよみがえったからって好かれるようになるわけでもありません。",
+            "reason": "Specify the in-story chronology. The existing opening can also refer to the player finishing a play session."
+          },
+          {
+            "id": "8.json:3",
+            "current": "この区画でいちばんヤバい幽霊って話でしょ。笑わせる……",
+            "proposed": "この区画でいちばん危険な幽霊だっていうのに。笑わせる……",
+            "reason": "The colloquial adjective is ambiguous about what makes the ghost stand out. The source explicitly ranks her by danger."
+          },
+          {
+            "id": "12.json:5",
+            "current": "こんなクソみたいなことに付き合う気力はないよ。",
+            "proposed": "疲れてんだよ。こんなクソみたいなことに付き合ってられるか。",
+            "reason": "Say explicitly that Yaga is tired. Her fatigue is the reason she gives for resisting the doctor's invitation, beyond a simple lack of interest."
+          },
+          {
+            "id": "13.json:6",
+            "current": "謝る？ 目立ちたがりの恥知らずなあんたにか？ あんたの妄想に付き合って面白がってたのは15年前までだよ。",
+            "proposed": "謝る？ 目立ちたがりの恥知らずなあんたにか？ あんたのくだらない妄想が面白かったのは15年前までだよ。",
+            "reason": "Remove the added claim that Yaga played along with the doctor's delusions. The source says she stopped finding them amusing and explicitly dismisses them as bullshit."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1646234,
+        "cached_input_tokens": 1563956,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12870,
+        "reasoning_output_tokens": 1944,
+        "total_tokens": 1659104
+      },
+      "stageLedgerSha256": "808692361d1df8d04391f9290c2c93cd3a24074ba767dabbd883902fa17032f2",
+      "glossarySha256": "049e76a339690076b09d806c5d220a297d33c7d012a51be4fb3003f4f94252b4",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.067321+00:00",
+      "endedAt": "2026-12-29T14:18:22.839278+00:00",
+      "elapsedSeconds": 385
+    },
+    "de": {
+      "locale": "de",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c9ad-7ed3-9d5c-be8d4c9bb2b5",
+      "translationSha256": "2a18c7d21985bb488b0d906f55246038102a95ca348f100a0fb49180b78a0ce9",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 94,
+      "correctedUnits": 6,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-de.zip",
+      "packageSha256": "6bc2c2a3c968f2a3fdacb90c15495d3a0d82538cf6818d030885490ba9304ec6",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "bc1670832ac27a5362604bd5d5ad52af050f09c14be545eb4b56d41c92d1c862",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "904ec804b255b4b4775db8332afa502cc23ebb2bd4d49279d38ab7937ce88437",
+          "review-plan-receipts/packet-00002.json": "67d9a1538deaef42d24ad8ee13d26e94251f891cab489690d09baef714d49f1e",
+          "review-plan-receipts/packet-00003.json": "4fe8aa86ec9df0a4cf26d3fc4ace2d584e5255af7909175472f6bfca038938e1",
+          "review-plan-receipts/packet-00004.json": "4ba16ef227fcacfcef2ff28bea38f79cdc5088f3f4d851013513dd3b535e3178",
+          "review-plan-receipts/packet-00005.json": "2a90dce8a6434c855e267e348ade61275c9d61b5b0736cb1db26fcd376da5d5b",
+          "review-plan-receipts/packet-00006.json": "0d1529085d0a635ee49bd20f8bb3151bf8bf5c2072e138474100ecce40959c45",
+          "review-plan-receipts/packet-00007.json": "a4e23c84f1c18c321d5b8d3acab19d994b32e4adad2aedb5b25e1564fd188688",
+          "review-plan-receipts/packet-00008.json": "deb55116f7808014a630b91a29cb3b6bf5d59c963bfd9608fef440ae585c4873"
+        },
+        "findings": [
+          {
+            "id": "ch.json:17",
+            "current": "Von den 9 Neuen, die wir gestern bekommen haben, bist du die Einzige, die noch lebt. Weiter so.",
+            "proposed": "Von den 9 neuen Tunnelläuferinnen, die wir gestern bekommen haben, bist du die Einzige, die noch lebt. Weiter so.",
+            "reason": "The plural Neuen leaves the recruits' gender open in German. The English explicitly says all nine were girls, and the briefing establishes their tunnel assignment."
+          },
+          {
+            "id": "g.json:17",
+            "current": "„Zuerst trennen wir das Eigelb vom Eiweiß. Das Eiweiß brauchen wir für dieses Rezept überhaupt nicht. Das stellen wir in den Kühlschrank und machen am nächsten Morgen Rührei daraus.“",
+            "proposed": "„Zuerst trennen wir das Eigelb vom Eiweiß. Das Eiweiß brauchen wir für dieses Rezept überhaupt nicht. Das stellen wir in den Kühlschrank und machen am nächsten Morgen Rührei zum Frühstück daraus.“",
+            "reason": "The original explicitly reserves the whites for breakfast. The draft keeps the following morning but omits the meal."
+          },
+          {
+            "id": "g.json:19",
+            "current": "„Wenn ihr fertig seid, könnt ihr den Teig dem nächstbesten Spalter vor die Nase werfen. Der kann gar nicht anders, als ihn in zwei Hälften zu schneiden. Beide Hälften ruhen im Kühlschrank, während wir den Pudding machen.“",
+            "proposed": "„Wenn ihr fertig seid, könnt ihr den nächstbesten Spalter mit dem Teig bewerfen. Der kann gar nicht anders, als ihn in zwei Hälften zu schneiden. Beide Hälften ruhen im Kühlschrank, während wir den Pudding machen.“",
+            "reason": "The joke has the ghost as the target of the throw. Vor die Nase werfen can instead mean that the dough lands in front of the ghost."
+          },
+          {
+            "id": "g.json:24",
+            "current": "„Mit einem leeren Glas können wir immer gleich große Teigstücke ausstechen. Dann drücken wir den Teig in die Törtchenförmchen. Je nach Größe und Tiefe eurer Backförmchen, bekommt ihr zwischen 10 und 20 Törtchen heraus.“",
+            "proposed": "„Mit einem leeren Glas können wir immer gleich große Teigstücke ausstechen. Dann drücken wir den Teig in die Törtchenförmchen. Je nach Größe und Tiefe eurer Backförmchen bekommt ihr zwischen 10 und 20 Törtchen heraus.“",
+            "reason": "The opening prepositional phrase in the final sentence takes no comma before the verb."
+          },
+          {
+            "id": "12.json:10",
+            "current": "Hey, komm schon. Kannst du nicht einmal ein bisschen Begeisterung zeigen? Ich hab so viel Zeit in meine neuen Angriffsmuster gesteckt.",
+            "proposed": "Hey, komm schon. Kannst du nicht einmal ein bisschen Begeisterung zeigen? Ich hab so viel Zeit damit verbracht, mir meine neuen Angriffsmuster auszudenken.",
+            "reason": "Striga takes credit for devising the attack patterns. The draft credits her with time spent on them without specifying what she did."
+          },
+          {
+            "id": "13.json:6",
+            "current": "Entschuldigen? Bei einer schamlosen Rampensau wie dir? Dein irrer Schwachsinn war schon vor 15 Jahren nicht mehr lustig.",
+            "proposed": "Entschuldigen? Bei einer schamlosen, geltungssüchtigen Schlampe wie dir? Dein irrer Schwachsinn hat schon vor 15 Jahren aufgehört, lustig zu sein.",
+            "reason": "Rampensau can be admiring and suggests a stage performer. Yaga uses a vulgar insult about craving attention. The second sentence restores the explicit point when Striga's behavior stopped amusing her."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2761356,
+        "cached_input_tokens": 2674261,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14706,
+        "reasoning_output_tokens": 1728,
+        "total_tokens": 2776062
+      },
+      "stageLedgerSha256": "1c9e536d502ce3598d9b31daae0f8648e45f5ab507f8303021743f87ef6ef682",
+      "glossarySha256": "ae1ac1ee5eb7fce736a55086007975edf51cccd2f7c75d2811f08733a11e15e6",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.116394+00:00",
+      "endedAt": "2026-12-29T14:19:32.277795+00:00",
+      "elapsedSeconds": 454
+    },
+    "ko": {
+      "locale": "ko",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c9ae-7830-8edc-293dcb7e922b",
+      "translationSha256": "9a931c2323e5849a279976080c4b063ad5b2177e839e1e6432a168e5076396ed",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 106,
+      "correctedUnits": 8,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-ko.zip",
+      "packageSha256": "541aee87120576cbec0028ce8cf0ce013ac0c1bd78f733250709279582fc56af",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "40613adcf053d4e83dd358d1b4b8aca306826b91c8a787274809c1989fd0f004",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "49a43644b39e569e1ea24a97e1ad1f9584bd9972e3463a320b2a8030b7c20a61",
+          "review-plan-receipts/packet-00002.json": "ca15a9879181de711b692a6c68ce2d2cafba5028ab2060b35090eb9c7539b6ce",
+          "review-plan-receipts/packet-00003.json": "5d7b883e0e640cdb495da585f6b60c0a3fd2366814f88152853faef525a8ebe2",
+          "review-plan-receipts/packet-00004.json": "5f0133ff043a82bdde7d1120e5c8045cd13840047dddbd8e686ce84b18d268a6",
+          "review-plan-receipts/packet-00005.json": "dfcbbc8d06c43201cc7b848d2313ca96220215c577e2ce5f3d41aee1cb166bfd",
+          "review-plan-receipts/packet-00006.json": "e0c2bc4fa42a96306c0f9e711a7dc9250a1b1d841eddaa725253911c3e61391c",
+          "review-plan-receipts/packet-00007.json": "f904d62f162f4b207eec475120a1fb3a8b00c29dc8eb1364a4fcbff0cf61bd55",
+          "review-plan-receipts/packet-00008.json": "dd27acc939062e57c00761931d17eac37bb19c8aa65a33605c810a9f7a7ae551"
+        },
+        "findings": [
+          {
+            "id": "ch.json:17",
+            "current": "어제 들어온 신참 9명 중에 아직 살아 있는 건 너뿐이야. 계속 그렇게 해.",
+            "proposed": "어제 들어온 신참 여자애 9명 중에 아직 살아 있는 건 너뿐이야. 계속 그렇게 해.",
+            "reason": "The source explicitly identifies all nine recruits as girls. Preserve that information in Yaga’s informal voice."
+          },
+          {
+            "id": "g.json:6",
+            "current": "윗선에서 눈엣가시를 치우고 싶을 때면 터널로 보내 일을 시킵니다. 울라 우스테르카는 언데드가 된 친구를 다시 만나려고 터널 정비반에 들어온 보기 드문 자원 터널 러너죠. 어려움 모드도 있고 제가 그리기 귀찮기도 해서 컷신에는 울라의 드론이 나오지 않습니다.",
+            "proposed": "윗선에서 눈엣가시를 치우고 싶을 때면 터널로 내쫓아 일을 시킵니다. 울라 우스테르카는 자원해서 터널 러너가 된 드문 사례죠. 언데드가 된 친구를 다시 만나려고 터널 정비반에 들어왔어요. 어려움 모드도 있고 제가 그리기 귀찮기도 해서 컷신에는 울라의 드론이 나오지 않습니다.",
+            "reason": "The developer describes punitive exile, which the neutral 보내 leaves implicit. The following sentences explicitly retain voluntary service and her motive."
+          },
+          {
+            "id": "g.json:13",
+            "current": "실비아 스트시가 박사는 인공 심장의 고장으로 죽어 희귀한 스크래퍼 유령이 됐습니다. 지금껏 마주친 귀여운 여자들과 달리 섬뜩하고 위압적으로 보이게 하고 싶었는데 실패했어요. 훨씬 더 기괴하게 만들었어야 했죠. 제 힘을 완전히 발휘할 때는 정말 무섭게 생겼을 게 틀림없어요. 게임에서는 그 모습을 볼 일이 없었지만요.",
+            "proposed": "실비아 스트시가 박사는 인공 심장의 고장으로 죽어 희귀한 스크래퍼 유령이 됐습니다. 지금껏 마주친 귀여운 여자들과 달리 섬뜩하고 위압적으로 보이게 하고 싶었는데 실패했어요. 훨씬 더 기괴하게 만들었어야 했죠. 박사가 온 힘을 발휘할 때는 정말 무시무시한 모습일 거예요. 게임에서는 그 모습을 볼 일이 없었지만요.",
+            "reason": "In first-person developer commentary, 제 힘 can point to the narrator. The source assigns the full power and the frightening appearance to the doctor."
+          },
+          {
+            "id": "3.json:4",
+            "current": "걱정 마. 그림자 속에서 네 뒤통수를 찌를 절호의 순간을 기다리고 있을 테니까. 언제나.",
+            "proposed": "걱정 마. 그림자 속에서 네 등에 칼을 꽂을 절호의 순간을 기다리고 있을 테니까. 언제나.",
+            "reason": "뒤통수 changes the physical target to the back of the head. 등에 칼을 꽂다 preserves both the literal threat and the betrayal idiom."
+          },
+          {
+            "id": "8.json:6",
+            "current": "아, 됐어! 나도 포기야! 이게 다 장난이라면 마지막에 웃는 건 나여야지!",
+            "proposed": "아, 됐어! 나도 포기야! 이게 다 장난이라면 적어도 마지막엔 내가 웃어야지!",
+            "reason": "Preserve the fallback expressed by at least. Zmora gives up on getting Ula to take her seriously and settles for getting the last laugh."
+          },
+          {
+            "id": "9.json:5",
+            "current": "마치… 그 일이 있기 전부터 널 알았던 것 같아…",
+            "proposed": "마치… 널 예전부터 알았던 것 같아. 그… 전부터…",
+            "reason": "The source interrupts Zmora before she identifies the earlier time. 그 일이 supplies a definite event, so leave the time reference incomplete."
+          },
+          {
+            "id": "9.json:11",
+            "current": "네가 진짜 그럴 줄은 몰랐어…",
+            "proposed": "네가 방금 진짜로 그랬다니…",
+            "reason": "This is immediate disbelief at the act that just happened. The draft instead frames the line as a statement about what the speaker previously expected."
+          },
+          {
+            "id": "13.json:8",
+            "current": "우리 호흡, 생각보다 잘 맞았지?",
+            "proposed": "같이 싸워 보니까 우리 호흡, 생각보다 잘 맞지 않았어?",
+            "reason": "Zmora explicitly refers to fighting together. Keep that referent clear before her invitation to repeat it."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1523431,
+        "cached_input_tokens": 1445194,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13995,
+        "reasoning_output_tokens": 2314,
+        "total_tokens": 1537426
+      },
+      "stageLedgerSha256": "0c51cb2a04207a954caede8c85ea3bb39dced7091aad0afbb5262d98e65bbdba",
+      "glossarySha256": "0cf930869ba29deb70ba4ddf2d8ca205524ed1510da21c55f1242a506fe8d628",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.140905+00:00",
+      "endedAt": "2026-12-29T14:18:50.011897+00:00",
+      "elapsedSeconds": 412
+    },
+    "fr": {
+      "locale": "fr",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c963-7c80-b1b6-91b8c995bd34",
+      "translationSha256": "b7b23b23633685ddbbb9a0350987b53745cbaf66493c228f6833b885d9758047",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 94,
+      "correctedUnits": 3,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-fr.zip",
+      "packageSha256": "3e989a05d8a8a34853177277b1cdb041ff3206df0f5ed996dca199c6dfcfc981",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "5515f3d8d25b4c9f53ad3dc76a6ed46214c3bcb5310848ee7d4a494e7a2e4761",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "916d672f7e044aa9559f8a0be66f29bf5423bf672eb91948e29b84cb9630b479",
+          "review-plan-receipts/packet-00002.json": "04a906f0013c07945174898833d2017f6022f0619c2e9ea1bb17864eebddc60c",
+          "review-plan-receipts/packet-00003.json": "c7a11db6652d84ff3198ecf8d564d8cbdce98ccc71d349cad97556fa395b62f5",
+          "review-plan-receipts/packet-00004.json": "2b85f2f9f33bc0c2e1e3b2bf92871db8762af5da76e05d1383b90d634ce76eb8",
+          "review-plan-receipts/packet-00005.json": "c875ba5dc64d392a57c69d860c9f3b708178fcbebbb0fc2fdcc4fb703ae29b86",
+          "review-plan-receipts/packet-00006.json": "7d2308ae6e6027ac274e7425f43dbf1cdbfe4f882e6ff53c9975f33dbe15d1ef",
+          "review-plan-receipts/packet-00007.json": "85cbb41b3dd5d92a6bc4e4cc7ac1196ca432feaced94fc6369bd3dadc90139e5",
+          "review-plan-receipts/packet-00008.json": "f0d5db745f28b2719d018e5994781e7fd3f63992a36c6d6249998545e73a027b"
+        },
+        "findings": [
+          {
+            "id": "g.json:3",
+            "current": "À l’origine, les tenues ordinaires d’Awaria devaient imiter les abeilles. J’imaginais une ruche faite de tunnels, entretenue par des cohortes de pauvres ouvrières sacrifiables. J’ai fini par abandonner les tenues jaunes pour bien marquer la différence de luminosité entre le monde physique (violet sombre) et le paranormal (vert vif).",
+            "proposed": "À l’origine, les tenues ordinaires d’Awaria devaient imiter les abeilles. J’imaginais une ruche faite de tunnels, entretenue par des nuées de pauvres abeilles ouvrières qu’on pouvait sacrifier. J’ai fini par abandonner les tenues jaunes pour bien marquer la différence de luminosité entre le monde physique (violet sombre) et le paranormal (vert vif).",
+            "reason": "Specify worker bees in the hive metaphor. The draft calls them workers without explicitly identifying them as bees."
+          },
+          {
+            "id": "7.json:2",
+            "current": "C’est ta faute, espèce de sous-merde ! T’es à peine la deuxième idiote la plus chiante que je connaisse !",
+            "proposed": "C’est entièrement ta faute, espèce de sous-merde ! T’es seulement la deuxième idiote la plus chiante que je connaisse !",
+            "reason": "Restore the emphasis in 'all your fault' and make the ranking unambiguous. Zmora places her second, and the next lines revise that ranking to a tie."
+          },
+          {
+            "id": "13.json:6",
+            "current": "M’excuser ? Auprès d’une allumeuse sans vergogne qui crève d’envie qu’on la regarde ? Tes délires à la con ont arrêté de me faire rire il y a 15 ans.",
+            "proposed": "M’excuser ? À une garce sans vergogne comme toi, qui ferait n’importe quoi pour qu’on la remarque ? Tes délires à la con ont arrêté de me faire rire il y a 15 ans.",
+            "reason": "In this insult Yaga is accusing Striga of craving attention. Allumeuse adds an accusation of sexually leading someone on."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1536932,
+        "cached_input_tokens": 1458786,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11097,
+        "reasoning_output_tokens": 1441,
+        "total_tokens": 1548029
+      },
+      "stageLedgerSha256": "4fbd27f7ae3aecebc352c12aba08da8e7fa2f2495a7683b78922404fdf335e8f",
+      "glossarySha256": "5b0cd438c68d09fd3d7e603a7003414c1a3f43fdce11c8214acfcb83e47e4723",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.171098+00:00",
+      "endedAt": "2026-12-29T14:17:52.772616+00:00",
+      "elapsedSeconds": 355
+    },
+    "tr": {
+      "locale": "tr",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c975-7aa1-9366-0b3cb0918f5c",
+      "translationSha256": "ddc1c8eb15a7f5b62127aa2e66f470ad2abf35623f4fec8055e46ee0120a428b",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 95,
+      "correctedUnits": 4,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-tr.zip",
+      "packageSha256": "81dcc33c27dcf9d06bd786333d61fb973719bc068dd68d1ec9d7fb919333e3b4",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "cdc054e73c8b77084d8bd8b1d1e5618032a73129e6101daa78556273e67a278d",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "95bcf5325f0954d6c84da0938f68a2adeda09dfdc387f8a9c74b6818e0008466",
+          "review-plan-receipts/packet-00002.json": "deb3a8364130127817c2930e089acaaa537402168ba91751d7b7fcd85abf8772",
+          "review-plan-receipts/packet-00003.json": "336f5118f2df213c020ff0dbe36fb2926609414e1432019dbe700c6213eef7bb",
+          "review-plan-receipts/packet-00004.json": "6e63bee86034c49e880747ca27f181cea164be55f8f72bd41afcbf9ffc9212c0",
+          "review-plan-receipts/packet-00005.json": "bb2ab86d958a6e07bd7545eb89620b0dd4887d02b44609e699c05ff2862fdd5f",
+          "review-plan-receipts/packet-00006.json": "5a56008fa00e0aff865f0edb6bef4a0c00897a917cf2b4dc5527f477da48c019",
+          "review-plan-receipts/packet-00007.json": "5d49b9eaf3324a18b632f12fd23aea932cdc78306c8a3b5b0f623cdce1b0c7a6",
+          "review-plan-receipts/packet-00008.json": "ca0e8d1a788c6a2a2dad3efd2d10fc65c66c60438eb70c3f779ed22aa74cd998"
+        },
+        "findings": [
+          {
+            "id": "ch.json:18",
+            "current": "İnanmayacaksın, minik yavru. Denatüre alkol stoğumuzu daha yeni doldurdular. Bu hafta eğlenceli geçecek.",
+            "proposed": "İnanmayacaksın, minik yavru. Denatüre alkol stokumuzu az önce yenilediler. Bu hafta eğlenceli geçecek.",
+            "reason": "Use the standard unsoftened stem stok before a vowel suffix and describe replenishing a supply with the natural collocation stok yenilemek."
+          },
+          {
+            "id": "g.json:7",
+            "current": "Zofia Zmora tünellerdeki ilk gününde elektrik çarpmasından öldü ve bir Şoklayıcı hayalet olarak geri döndü. Anlatacak pek bir şey yok. Gözlüklü, fena hâlde huysuz bir hayalet işte. Oyundaki tek hayalet olması planlanırken elementi ateş olacaktı ve yardakçılar çağırıyordu. Sonunda ilk güçleri öteki hayaletlere kaldı.",
+            "proposed": "Zofia Zmora tünellerdeki ilk gününde elektrik çarpmasından öldü ve bir Şoklayıcı hayalet olarak geri döndü. Anlatacak pek bir şey yok. Gözlüklü, şirret mi şirret bir hayalet işte. Oyundaki tek hayalet olması planlanırken elementi ateş olacaktı ve yardakçılar çağırıyordu. Sonunda ilk güçleri öteki hayaletlere kaldı.",
+            "reason": "Mean describes Zmora’s antagonistic behavior toward others. Huysuz describes irritability, while şirret restores the deliberately nasty characterization."
+          },
+          {
+            "id": "g.json:10",
+            "current": "Nikita Naprava... Tasarımını ve oynanışını çözmüştüm ama nasıl bir kişiliği olacağına dair hiçbir fikrim yoktu. Hem şiddet düşkünü bir kaba saba tipi hem de küstah bir serseriyi denedim. Şimdiki hâli daha çok kaçık, anaç bir tip. Ama bu kararı son anda verdiğim için oyunda kişiliğini pek işleyemedim.",
+            "proposed": "Nikita Naprava... Tasarımını ve oynanışını çözmüştüm ama nasıl bir kişiliği olacağına dair hiçbir fikrim yoktu. Hem şiddet düşkünü, kaba saba bir tipi hem de küstah bir serseriyi denedim. Şimdiki hâli daha çok kaçık, anaç bir tip. Ama bu kararı son anda verdiğim için oyunda kişiliğini pek işleyemedim.",
+            "reason": "Place both modifiers before bir tipi so the first tested personality reads as a grammatical Turkish noun phrase."
+          },
+          {
+            "id": "6.json:4",
+            "current": "Ama sen de ne güzel alev alırsın, eminim. Hadi çalışan bir fırın bulalım da anneciğin seni adam akıllı pişirsin.",
+            "proposed": "Ama sen de ne güzel alev alırsın, eminim. Hadi çalışan bir fırın bulalım da anneciğin seni adamakıllı pişirsin.",
+            "reason": "The Turkish adverb adamakıllı is written as one word."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2372702,
+        "cached_input_tokens": 2275232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13641,
+        "reasoning_output_tokens": 2202,
+        "total_tokens": 2386343
+      },
+      "stageLedgerSha256": "d80cc63776c7f271fedda8504667ed715bf157a497a0021ef42894203a585f69",
+      "glossarySha256": "152d0b362f3bef0ea6e61a95de11640d403130448bb93f2c34eedaf05e504456",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.212587+00:00",
+      "endedAt": "2026-12-29T14:18:46.995321+00:00",
+      "elapsedSeconds": 409
+    },
+    "zh-TW": {
+      "locale": "zh-TW",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-cb50-7a11-bddb-02354534d9c1",
+      "translationSha256": "0df4221b0c9b62dd7236fbc604e3fd203095ede4233ea8ea2315e85736c2f161",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 117,
+      "correctedUnits": 15,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-zh-TW.zip",
+      "packageSha256": "bdc1d5c55e9db6cd7f0da9b9eb8a91bdde1d84aaac37b5a76ddc56366231e93e",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "03a9f8a360d103dffce508a843246a7b378a87f9283c1ac187e9611903cb1572",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "54e8e52e4fc3289dab4d487fe44b6408d94ef6da79d475b82b3c013ef24f639a",
+          "review-plan-receipts/packet-00002.json": "d6ee66315640e3e1220f025eba9d223969a95a83b9f9ed2b012defe4263e9993",
+          "review-plan-receipts/packet-00003.json": "46450b55ee453d4d073e2f862357d487519fb8799ba7961960e341499f238600",
+          "review-plan-receipts/packet-00004.json": "71289e67910cd9cbe05b6564d482b4f0239a0112d3b2e0ac9f5c7d52683b5b53",
+          "review-plan-receipts/packet-00005.json": "458d81fdb7db51d3cfe11ad8def79890bc2ba63b147c21c38c9b6bc3e8990c38",
+          "review-plan-receipts/packet-00006.json": "aaeffe4acada8eade3037e197ce2fc2e09e2138390eb8ceeee7578c4e50d69fa",
+          "review-plan-receipts/packet-00007.json": "5d97ac1fb8606be674d52ce6b51ace16695177c5198e095ada8ade55577f5b7d",
+          "review-plan-receipts/packet-00008.json": "5c0e83faf454ffe6d62c5976d0f657b9d2db82eb0f13ae46526a0c16190229c9"
+        },
+        "findings": [
+          {
+            "id": "ch.json:17",
+            "current": "昨天來了 9 個新人，當中就只剩妳還活著。繼續保持啊。",
+            "proposed": "昨天來了 9 個新來的姑娘，現在就只剩妳還活著。繼續保持啊。",
+            "reason": "The English explicitly identifies all nine recruits as women."
+          },
+          {
+            "id": "ch.json:20",
+            "current": "謝啦，小狗，布丁小派很好吃。妳哪弄來的？妳媽是在 VIP 倉庫上班還是怎樣？ ",
+            "proposed": "謝謝妳送的布丁小派啊，小狗。妳哪弄來的？妳媽是在 VIP 倉庫上班還是怎樣？ ",
+            "reason": "Yaga thanks Ula for the pies without separately commenting on their taste."
+          },
+          {
+            "id": "g.json:6",
+            "current": "上頭的人要是想把妳踢走，就會把妳流放到隧道工作。烏拉·烏斯特卡是少數自願當隧道跑者的人。她加入隧道維修班，是為了和她那位不死的朋友重逢。她的無人機沒出現在過場裡，一來是為了配合困難模式，二來是我懶得畫。",
+            "proposed": "上頭想把誰踢走，就會把那人流放到隧道工作。烏拉·烏斯特卡是少數自願當隧道跑者的人。她加入隧道維修班，是為了和她那位不死的朋友重逢。她的無人機沒出現在過場裡，一來是為了配合困難模式，二來是我懶得畫。",
+            "reason": "The developer describes a general exile policy before introducing Ula as an exception. The feminine second person can imply the first sentence addresses Ula or another specific woman."
+          },
+          {
+            "id": "g.json:10",
+            "current": "妮基塔·娜普拉瓦……她的造型和玩法我早就想好了……但性格完全沒頭緒。我試過暴力莽漢，也試過沒大沒小的小混混。現在這版比較像個瘋媽媽。不過這是最後一刻才定下來的，所以遊戲裡沒能好好刻畫她。",
+            "proposed": "妮基塔·娜普拉瓦……她的造型和玩法我早就想好了……但性格完全沒頭緒。我試過讓她當個粗暴的狠角色，也試過沒大沒小的小混混。現在這版比較像個瘋媽媽。不過這是最後一刻才定下來的，所以遊戲裡沒能好好刻畫她。",
+            "reason": "Brute describes an abandoned personality for Nikita. 莽漢 explicitly makes that version male without support."
+          },
+          {
+            "id": "g.json:15",
+            "current": "「歡迎收看隧道跑者的料理節目。我是雅戈達·耶奇杜赫，不過妳可能比較熟悉我在 A 區的名號，芭芭雅嘎。今天和我一起的是 F 區的烏拉·烏斯特卡。她要來示範她的招牌布丁小派怎麼做。」",
+            "proposed": "「歡迎收看隧道跑者的料理節目。我是雅戈達·耶奇杜赫。不過說到 A 區的芭芭雅嘎，大家可能比較熟悉。今天和我一起的是 F 區的烏拉·烏斯特卡。她要來示範她的招牌布丁小派怎麼做。」",
+            "reason": "Yaga addresses the show's audience at large. Use gender-neutral address and retain both sector assignments."
+          },
+          {
+            "id": "g.json:18",
+            "current": "「把所有材料放進碗裡，用手揉成麵糰。看過『和《地獄把妹王》一起下廚，第 2 集：蘋果派』的話，做派皮麵糰的過程妳早就熟得不能再熟了。」",
+            "proposed": "「把所有材料放進碗裡，用手揉成麵糰。看過『和《地獄把妹王》一起下廚，第 2 集：蘋果派』的話，做派皮麵糰的過程肯定早就熟得不能再熟了。」",
+            "reason": "Keep the recipe advice addressed to the general audience introduced at the start of the show."
+          },
+          {
+            "id": "g.json:19",
+            "current": "「揉好之後，可以把麵糰朝妳那一區的切割者幽靈丟過去。牠一定會忍不住把麵糰一切為二。兩半都放進冰箱醒一下，這時候我們來做布丁。」",
+            "proposed": "「揉好之後，可以把麵糰朝自己那一區的切割者幽靈丟過去。牠一定會忍不住把麵糰一切為二。兩半都放進冰箱醒一下，這時候我們來做布丁。」",
+            "reason": "Your local refers generically to each viewer's sector, with no restriction to female viewers."
+          },
+          {
+            "id": "g.json:21",
+            "current": "「取 1/3 的牛奶倒入杯中，和麵粉、澱粉及蛋黃混合。為了避免麵粉結塊，就用每區都有的重型氣動電鑽攪拌（用普通叉子也行）。同時把剩下的 2/3 牛奶和香草糖一起煮。」",
+            "proposed": "「取 1/3 的牛奶倒入玻璃杯，和麵粉、澱粉及蛋黃混合。為了避免麵粉結塊，就用每區都有的重型氣動鑽攪拌（用普通叉子也行）。同時把剩下的 2/3 牛奶和香草糖一起煮。」",
+            "reason": "Restore the glass mixing vessel and identify the drill as pneumatic without the contradictory electric-drill label."
+          },
+          {
+            "id": "g.json:23",
+            "current": "「接下來要把麵糰擀平。要不是每區都有這台好用的液壓機，我就會這麼說。第一半麵糰拿來做派底，第二半拿來蓋在上面封口。」",
+            "proposed": "「接下來要把麵糰擀平。要不是每區都有這台好用的液壓機，我就會這麼說。先用一半麵糰做派底，另一半拿來蓋在上面封口。」",
+            "reason": "Replace the nonidiomatic ordinal counting of halves while retaining the order and the use of each half."
+          },
+          {
+            "id": "g.json:27",
+            "current": "「小派一出爐就脫模，會碎得一塌糊塗。先放一會兒，等它們冷卻變硬。以上就是隧道跑者的料理節目。下次記得收看，我會教妳怎麼用一整條麵包從產生器燃料裡提取酒精。」",
+            "proposed": "「小派一出爐就脫模，會碎得一塌糊塗。先放一會兒，等它們冷卻變硬。以上就是隧道跑者的料理節目。下次記得收看，我會教大家怎麼用一整條麵包從產生器燃料裡提取酒精。」",
+            "reason": "The sign-off invites the whole audience back and should match the show's gender-neutral address."
+          },
+          {
+            "id": "3.json:3",
+            "current": "哎唷，妳也玩得很開心，對吧？",
+            "proposed": "哎唷，妳也挺喜歡的，對吧？",
+            "reason": "The line is reused in two events. Avoid restricting the intentionally open referent of liked it to having fun while playing."
+          },
+          {
+            "id": "7.json:3",
+            "current": "又來？！妳們兩個都來？！",
+            "proposed": "又來？！妳們兩個都這樣？！",
+            "reason": "Both of you picks up the repeated behavior and does not indicate that both have arrived."
+          },
+          {
+            "id": "8.json:6",
+            "current": "妳知道嗎？！我不管了！既然一切都是在開玩笑，那至少我要笑到最後！",
+            "proposed": "算了！我放棄了！如果這一切都是笑話，那至少我要笑到最後！",
+            "reason": "Restore Zmora's explicit giving up and the conditional setup of the last-laugh joke."
+          },
+          {
+            "id": "13.json:7",
+            "current": "她們還有得吵呢……",
+            "proposed": "她們還得鬧上一陣子呢……",
+            "reason": "Keep the activity open across the preceding invitation to fight and the pair's argument. The source does not commit to verbal bickering alone."
+          },
+          {
+            "id": "13.json:12",
+            "current": "妳這得意洋洋的混帳給我回來！我來教教妳怎麼看一下氣氛！",
+            "proposed": "妳這得意洋洋的混帳給我回來！我來教妳什麼叫「看一下氣氛」！",
+            "reason": "The original wording reads like instruction on how to glance at the atmosphere. The mock lesson restores the social rebuke and preserves the approved expression."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1623772,
+        "cached_input_tokens": 1538465,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13475,
+        "reasoning_output_tokens": 1357,
+        "total_tokens": 1637247
+      },
+      "stageLedgerSha256": "f83354432a2151e39fa9888601d0c17fdef82e1aeba4a5f79605287cf9f1be98",
+      "glossarySha256": "74ee89bc10dd49fb0cb61e1b95d75f70cbad32c22a60d2af8efcd5495ff334e5",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.258582+00:00",
+      "endedAt": "2026-12-29T14:18:43.985545+00:00",
+      "elapsedSeconds": 406
+    },
+    "it": {
+      "locale": "it",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c979-7183-a02f-552442e56ca0",
+      "translationSha256": "54be036f7de75b985b9f9f80c94709a55566858eee6409c15388dd4f65703c24",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 116,
+      "correctedUnits": 9,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-it.zip",
+      "packageSha256": "acc5afb7a0fc991cfda73ffa5dc30bf9f5c26eae0b40f1d213c41fc2e7d918d1",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "df727f49e1b288a33a517b90758ba930c52321b36a75a5fdd0ec4d89783bad24",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "38000e1dba4da7dff0f320738c845f44be4456287bf0297b8a5a6615d58a98c7",
+          "review-plan-receipts/packet-00002.json": "a552b0a045d012c83e140369a56675f174d0a37d86af84f3b7642c070ad2a162",
+          "review-plan-receipts/packet-00003.json": "5b340ae3c6c64315f15e12e469e741ec174d8c5f4816e25e1956a8b7154f3e5f",
+          "review-plan-receipts/packet-00004.json": "f4dbfba2ee0edd1a6099c9fd392a0763fc4af2581cd173fd7468ce994c3a8929",
+          "review-plan-receipts/packet-00005.json": "78eb7c916d33cd5258cbea63cdda6d58b3dfe955a4a030891213034f05148965",
+          "review-plan-receipts/packet-00006.json": "8242845a41e76633c253472dea999b2e4dd7bbfa8370e9b3c47c3ee906f8607e",
+          "review-plan-receipts/packet-00007.json": "3699ed89cdab80cbb8361a5fb14bbe91ecbbcf7e7df65c0afa1ae2dbe4ad27ab",
+          "review-plan-receipts/packet-00008.json": "a196a77355efd5faca59b0da5c7f6a26676afc8c06580c17ceb7685c89778715"
+        },
+        "findings": [
+          {
+            "id": "m.json:43",
+            "current": "Ripristina predefiniti",
+            "proposed": "Ripristina valori predefiniti",
+            "reason": "The Italian command omits the noun that predefiniti qualifies, making the object of the reset unclear in a standalone settings label."
+          },
+          {
+            "id": "ch.json:19",
+            "current": "Quasi tutti i fantasmi un tempo facevano il tuo stesso lavoro: correvano nei tunnel. Purtroppo la morte gli ha portato via i ricordi.",
+            "proposed": "La maggior parte dei fantasmi faceva il tuo stesso lavoro: correva nei tunnel. Purtroppo la morte ha cancellato i loro ricordi.",
+            "reason": "Quasi tutti makes a stronger numerical claim than most. The corrected wording preserves the majority and the shared job."
+          },
+          {
+            "id": "ch.json:26",
+            "current": "Scusa per il casino, cucciola. Di solito me la cavo meglio a tenere a bada i miei fantasmi nel settore A.",
+            "proposed": "Scusa per il casino, cucciola. Di solito me la cavo meglio a tenere i miei fantasmi confinati nel settore A.",
+            "reason": "Tenere a bada describes restraining the ghosts in general. Confinati restores Yaga’s specific point that she normally keeps the ghosts inside her sector."
+          },
+          {
+            "id": "g.json:2",
+            "current": "Per un bel po’ non sono riuscito a decidermi sull’ambientazione. Visto che torno sempre a quello che mi riesce più naturale, le ragazze in abiti eleganti, la mia opzione preferita era il noir. Le avventure di G.G. Acchiappafantasmi, esorcista a pagamento. Ma quando le meccaniche di base hanno iniziato a prendere forma, mi sono reso conto che l’ambientazione noir non c’entrava proprio niente.",
+            "proposed": "Per un bel po’ non sono riuscito a decidermi sull’ambientazione. Visto che torno sempre a quello che mi riesce più naturale, le ragazze in completi eleganti, la mia opzione preferita era il noir. Le avventure di G.G. Acchiappafantasmi, esorcista a pagamento. Ma quando le meccaniche di base hanno iniziato a prendere forma, mi sono reso conto che l’ambientazione noir non c’entrava proprio niente.",
+            "reason": "Abiti eleganti can mean dresses or smart clothing in general. Completi eleganti retains the specific suit silhouette in the developer’s noir concept."
+          },
+          {
+            "id": "g.json:8",
+            "current": "Dopo gli eventi del gioco, Zmora e Usterka sono diventate un duo famoso e spesso uniscono le forze contro spettri potenti. I fantasmi si nutrono di emozioni umane come rabbia e dolore, ma possono nutrirsi anche d’amore. Purtroppo a tornare come fantasmi di solito è solo la gente più insopportabile, e diventare non morti non la rende più simpatica.",
+            "proposed": "Dopo gli eventi del gioco, Zmora e Usterka sono diventate un duo famoso e spesso uniscono le forze contro spettri potenti. I fantasmi si nutrono di emozioni umane come rabbia e dolore, ma possono nutrirsi anche d’amore. Purtroppo a tornare come fantasmi di solito sono solo le persone più insopportabili, e da non morte non diventano certo più simpatiche.",
+            "reason": "The final clause shifts from singular gente to the masculine plural non morti. The replacement aligns the grammatical number and agreement while preserving the generic referent and the joke."
+          },
+          {
+            "id": "6.json:3",
+            "current": "Oh, piantala di provocarmi. Lo sai che non posso fare fuoco quando gli scudi sono attivi.",
+            "proposed": "Oh, piantala di provocarmi. Lo sai che non posso evocare il fuoco quando gli scudi sono attivi.",
+            "reason": "Fare fuoco normally means to shoot. Evocare il fuoco identifies the ability suppressed by the shields and restores the setup for the fire joke on the next line."
+          },
+          {
+            "id": "12.json:8",
+            "current": "Questo barattolo è protetto da una specie di scudo. Non riesco a superarlo. Ma forse, se io...",
+            "proposed": "Questo barattolo è protetto da uno scudo, chissà come. Non riesco ad aggirarlo. Ma forse, se io...",
+            "reason": "The uncertainty concerns how the jar is shielded. The draft instead casts doubt on whether it is really a shield, and superarlo weakens Zmora’s specific attempt to bypass it."
+          },
+          {
+            "id": "12.json:9",
+            "current": "Senti, non ci credo che te lo sto proponendo, ma se prendessi possesso del tuo corpo, forse unendo le nostre forze ce la faremmo.",
+            "proposed": "Senti, non ci credo che te lo sto proponendo, ma se prendessi possesso del tuo corpo, forse unendo i nostri poteri ce la faremmo.",
+            "reason": "Poteri makes clear that the proposed possession combines their abilities to get past the shield. Unire le forze can suggest ordinary cooperation, which is already possible before possession."
+          },
+          {
+            "id": "13.json:9",
+            "current": "Quello che abbiamo fatto là dentro... È stato forte. Mi è piaciuto. Quindi...",
+            "proposed": "Quello che abbiamo fatto poco fa... È stato forte. Mi è piaciuto. Quindi...",
+            "reason": "Là dentro places the action inside a specific enclosure and can point back to the jar. Poco fa keeps the reference to the recent shared action and leaves the invitation implicit."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1891004,
+        "cached_input_tokens": 1804033,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13453,
+        "reasoning_output_tokens": 2602,
+        "total_tokens": 1904457
+      },
+      "stageLedgerSha256": "4a82bf49a1967f87c4eae31df8da614fbfae83a1fe57f4a028b851d627016ed0",
+      "glossarySha256": "85fcd050e3764156c7adab9c1735ef5298102b3706049fe17e51757db852bd50",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.279612+00:00",
+      "endedAt": "2026-12-29T14:18:25.842891+00:00",
+      "elapsedSeconds": 388
+    },
+    "th": {
+      "locale": "th",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c9a4-7cd1-9c7d-4f31929f74cb",
+      "translationSha256": "ad0aa6d9a6b9a2f98cd35b6f518e88d394ab047fed52286a705bbdb2f3dd69e0",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 106,
+      "correctedUnits": 7,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-th.zip",
+      "packageSha256": "9f395dd436db4d74fc48ef21ad6403890c7685f70203610d2e58fad4f7da393c",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "353f665112a1787386893579ef8bf7337349288d85dc56e5e06e1a4d50656cc9",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "29809f1b6b391de5624dbe296b577e019ae6eca83323ea6aa588828e6880a2c1",
+          "review-plan-receipts/packet-00002.json": "49d4679fe1a72256910c5da0f7407f18cb168928cb367be54f0be735af045300",
+          "review-plan-receipts/packet-00003.json": "2995bcfdfd192871705a4acefae9e92d5f1deb3fb8f1d240461b37acbe34be13",
+          "review-plan-receipts/packet-00004.json": "8f3bfbdd24e17d10b42cd6188c8c87bd32d23ddfe860a99184235e8cc791a4d2",
+          "review-plan-receipts/packet-00005.json": "5bf3098dc1bcf250340288ab6e69762f6f36015b906e4a2ba32459347879b7a5",
+          "review-plan-receipts/packet-00006.json": "50799789e626ffb8005a94a013083a2c65870b29bafa5939d1c2e27cc8078ad2",
+          "review-plan-receipts/packet-00007.json": "83f67d0ad6caeaff28e5fcb2e19e5390531e87c312c5d011ee4bc25aa17e4080",
+          "review-plan-receipts/packet-00008.json": "72c9a1a4c6f81a8718420ec7631abafec1097dccd3593dae3fcc6c7a95b19b5d",
+          "review-plan-receipts/packet-00009.json": "2e786d1e905f30c1f9d22e1954ceb2d2329713cb54c8d1a418ed0ab70add4611"
+        },
+        "findings": [
+          {
+            "id": "m.json:22",
+            "current": "[ปุ่มเริ่มต้น: สเปซบาร์]",
+            "proposed": "[ปุ่มที่ตั้งไว้เป็นค่าเริ่มต้น: สเปซบาร์]",
+            "reason": "Make clear that Space is the default binding for Dash. The draft can read as the Start button."
+          },
+          {
+            "id": "ch.json:17",
+            "current": "เด็กใหม่ที่มาเมื่อวาน 9 คน เหลือเธอรอดอยู่คนเดียว ทำดีแล้ว ทำต่อไป",
+            "proposed": "ในบรรดาสาว ๆ ที่เพิ่งเข้ามาเมื่อวาน 9 คน มีเธอรอดอยู่คนเดียว ทำดีแล้ว ทำต่อไป",
+            "reason": "Preserve that all nine new recruits described in this briefing are women."
+          },
+          {
+            "id": "ch.json:18",
+            "current": "ไม่อยากเชื่อแน่ ลูกหมาตัวน้อย เขาเพิ่งเติมแอลกอฮอล์แปลงสภาพให้เราเต็มคลัง อาทิตย์นี้สนุกแน่",
+            "proposed": "เธอไม่เชื่อแน่ ลูกหมาตัวน้อย เขาเพิ่งเติมแอลกอฮอล์แปลงสภาพเข้าสต็อกให้เรา อาทิตย์นี้สนุกแน่",
+            "reason": "The source says the supply was replenished and gives no volume or warehouse size."
+          },
+          {
+            "id": "6.json:4",
+            "current": "แต่หนูน่าจะติดไฟได้ดีเลยล่ะ ไปหาเตาที่ใช้ได้กัน เดี๋ยวแม่จะปรุงให้สุกดี ๆ",
+            "proposed": "แต่หนูน่าจะติดไฟได้ดีเลยล่ะ ไปหาเตาหลอมที่ยังใช้ได้กัน เดี๋ยวแม่จะปรุงให้สุกดี ๆ",
+            "reason": "Restore the furnace as the specific industrial heat source in the cooking threat."
+          },
+          {
+            "id": "8.json:3",
+            "current": "ไหนว่าเธอเป็นผีที่อันตรายที่สุดในเขตนี้ไง น่าขำชะมัด...",
+            "proposed": "ไหนว่ายัยนั่นเป็นผีที่อันตรายที่สุดในเขตนี้ไง น่าขำชะมัด...",
+            "reason": "Zmora refers to the other ghost in the third person. The draft uses the same second-person form as the surrounding lines addressed to Ula."
+          },
+          {
+            "id": "11.json:3",
+            "current": "ดูสิ คนดี นั่นบาบา ยากา นักวิ่งอุโมงค์ในตำนานใช่ไหม? วันนี้เธอมีวันหยุดนี่นา",
+            "proposed": "ดูสิ คนดี นั่นบาบา ยากา นักวิ่งอุโมงค์ในตำนานใช่ไหม? วันนี้ยากาน่าจะหยุดงานอยู่นี่นา",
+            "reason": "Preserve the off-duty expectation and make explicit that Striga is talking about Yaga in the third person, distinct from the immediate endearment."
+          },
+          {
+            "id": "12.json:8",
+            "current": "ขวดโหลนี่มีโล่ป้องกันอยู่ ฉันผ่านเข้าไปไม่ได้ แต่ถ้าฉันลอง...",
+            "proposed": "ไม่รู้ว่าขวดโหลนี่มีโล่ป้องกันได้ยังไง ฉันฝ่าโล่ไม่ได้ แต่ถ้าฉันลอง...",
+            "reason": "Remove the introduced implication that Zmora is trying to enter the jar. She is already speaking as one of the two trapped participants and cannot bypass its shield. Restore her uncertainty about the shielding."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1863991,
+        "cached_input_tokens": 1783668,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13507,
+        "reasoning_output_tokens": 1801,
+        "total_tokens": 1877498
+      },
+      "stageLedgerSha256": "09ba6a9458c57684f58c3fac35925ce2156dc9f477a62158c605322e8d869998",
+      "glossarySha256": "727a9be2f6ef7c64a3b81a852380135ef5e85e2da1bb75e6403d07b27d163bcc",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.300201+00:00",
+      "endedAt": "2026-12-29T14:18:40.977531+00:00",
+      "elapsedSeconds": 403,
+      "snapshotReconciliation": {
+        "historicalDecisionSha256": "447239e022414247d730699265203d3bf64d98c0b1747c8600494cd6cd3466c7",
+        "finalDecisionSha256": "0b5a614b8ea5c08b3806f89848e8b65dd74b5c4ab5618d7bfa32094c75f47554",
+        "reason": "The author kept the exact reviewed decision snapshot. Restore its binding and preserve the post-correction target bindings separately."
+      }
+    },
+    "vi": {
+      "locale": "vi",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-cbf6-7473-b730-7859817872f1",
+      "translationSha256": "0d71501a8c036d3b6e6efe767a89fda3aa67d52b6cfb44c4ba836979ee26af3f",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 104,
+      "correctedUnits": 5,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-vi.zip",
+      "packageSha256": "bbada8fdf9f1ef3044cd729eaffac2e99e16eb9419873d2ac5e799495c0f6c59",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "bd96392e42bcd02bf1b7aaf5ceee316c381db42dc381eb664a563438f7ef5f27",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "2509f1a37c94aa9dbb7208cb3f9465f4f92af3245410ddc66db43e1caa0d34b3",
+          "review-plan-receipts/packet-00002.json": "f377b2d3ae889961aac6997ebf994ab34399b3a998515474daf322739b73634f",
+          "review-plan-receipts/packet-00003.json": "66652cd670469ae0cc42d1dac357e9842dff9e84f23e32e41c297d467d7361d1",
+          "review-plan-receipts/packet-00004.json": "6990f4b4d1a0b3c73248ea4ec40ed60b04b19e749508a91852fde3bf627200ef",
+          "review-plan-receipts/packet-00005.json": "dfb0fdda726b07bd8d0e93f00c3d49e319d3f918257e6ff83826689a8504e7ad",
+          "review-plan-receipts/packet-00006.json": "79f38341d92ef20e2bae47b405d689082b45b185e5293e010b0d6f5738aa5a2e",
+          "review-plan-receipts/packet-00007.json": "b3ee24bbb68bbcfe7d0c77acc2045791a7a5f80c63133a959aa959b49125d77a",
+          "review-plan-receipts/packet-00008.json": "ca59acb7261f878914e79faa9db7a5e5db26ee058e43176db1a99d52073dd3dc"
+        },
+        "findings": [
+          {
+            "id": "m.json:51",
+            "current": "Drone sẽ cứu bạn khỏi một đòn chí mạng rồi cần 10 giây để hồi.",
+            "proposed": "Drone giúp bạn sống sót khi trúng đòn chí mạng. Thời gian hồi là 10 giây.",
+            "reason": "The player does take the hit. State that the drone prevents an otherwise lethal hit from killing the player, rather than implying that the drone prevents the hit."
+          },
+          {
+            "id": "ch.json:15",
+            "current": "Cô là lính mới nhỉ. Muốn phụ trách khu F à? Giao cô đấy. Sửa máy phát đi, đừng để lũ khốn đó giết.",
+            "proposed": "Cô là lính mới nhỉ. Muốn phụ trách khu F à? Giao cô đấy. Sửa máy phát đi, đừng để lũ khốn đó lấy mạng cô.",
+            "reason": "Identify the recruit as the intended victim in Yaga’s warning. The draft leaves the target of the killing implicit."
+          },
+          {
+            "id": "g.json:2",
+            "current": "Suốt một thời gian dài, tôi chẳng chốt được bối cảnh. Do cứ vô thức quay về món sở trường là các cô gái mặc vest bảnh bao, tôi khoái nhất phương án noir: Cuộc phiêu lưu của G.G. Bắt Ma, chuyên nhận việc trừ tà. Nhưng khi lối chơi cốt lõi dần thành hình, tôi nhận ra bối cảnh noir chẳng hợp chút nào.",
+            "proposed": "Suốt một thời gian dài, tôi chẳng chốt được bối cảnh. Tôi cứ vô thức quay về với thứ mình quen thuộc nhất: các cô gái mặc vest bảnh bao. Thế nên tôi khoái nhất phương án noir: Cuộc phiêu lưu của G.G. Bắt Ma, người chuyên trừ tà thuê. Nhưng khi lối chơi cốt lõi dần thành hình, tôi nhận ra bối cảnh noir chẳng hợp chút nào.",
+            "reason": "Comfort zone means familiar creative subject matter, whereas món sở trường presents the girls as a personal skill. The replacement also makes the exorcist’s for-hire work explicit."
+          },
+          {
+            "id": "g.json:3",
+            "current": "Trang phục phổ thông trong Awaria ban đầu được thiết kế theo hình con ong. Tôi hình dung cả một tổ đường hầm do từng đàn ong thợ khốn khổ bảo trì, mất con này thì có con khác thay. Sau đó tôi bỏ đồ màu vàng để tạo tương phản độ sáng rõ rệt giữa vật chất (tím sẫm) và siêu nhiên (xanh lục sáng).",
+            "proposed": "Ban đầu tôi định thiết kế trang phục phổ thông trong Awaria sao cho trông giống ong. Tôi hình dung cả một tổ đường hầm do từng đàn ong thợ khốn khổ bảo trì, mất con này thì có con khác thay. Sau đó tôi bỏ đồ màu vàng để tạo tương phản độ sáng rõ rệt giữa vật chất (tím sẫm) và siêu nhiên (xanh lục sáng).",
+            "reason": "The draft presents a bee-shaped design as already realized. The source describes the original intent to evoke bees before the visual concept was altered."
+          },
+          {
+            "id": "g.json:13",
+            "current": "Tiến sĩ Sylvia Strzyga chết vì tim nhân tạo ngừng hoạt động và trở thành một Ma Phế Liệu hiếm gặp. Tôi muốn cô trông ghê rợn và đáng sợ so với các cô gái dễ thương mà bạn đã gặp từ đầu tới giờ, nhưng tôi làm hỏng mất. Lẽ ra tôi phải làm cô trông quái dị hơn nhiều. Tôi chắc khi tung hết sức, cô trông CỰC KỲ đáng sợ. Chỉ là ta chưa được thấy cảnh đó trong game.",
+            "proposed": "Doctor Sylvia Strzyga chết vì tim nhân tạo ngừng hoạt động và trở thành một Ma Phế Liệu hiếm gặp. Tôi muốn cô trông ghê rợn và đáng sợ so với các cô gái dễ thương mà bạn đã đối đầu từ đầu tới giờ, nhưng tôi làm hỏng mất. Lẽ ra tôi phải làm cô trông quái dị hơn nhiều. Tôi chắc khi tung hết sức, cô trông CỰC KỲ đáng sợ. Chỉ là ta chưa được thấy cảnh đó trong game.",
+            "reason": "Apply the glossary approval’s distinct gallery form Doctor Sylvia Strzyga. The player faced the earlier characters as opponents, which gặp alone reduces to having met them."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 2815343,
+        "cached_input_tokens": 2715332,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17313,
+        "reasoning_output_tokens": 4122,
+        "total_tokens": 2832656
+      },
+      "stageLedgerSha256": "ee376eb5a390a34336a939a6d0dacbb8cd619c876f3fb22000ab646e3ddf714e",
+      "glossarySha256": "2c3839c46361527b361b15cf187948fc860b396ca51231a36cef1e9fc1238fd7",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.331613+00:00",
+      "endedAt": "2026-12-29T14:20:29.366017+00:00",
+      "elapsedSeconds": 511
+    },
+    "id": {
+      "locale": "id",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-cc2c-7760-8574-ee9a37d139f4",
+      "translationSha256": "c0ba1146f4acca5423d42326eb893a894de02eeba2e219e85daec74533222585",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 113,
+      "correctedUnits": 13,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-id.zip",
+      "packageSha256": "c515e963dc0a5606d8fd8cbd42918c7c21867791d5af3a07a84cedf512413d06",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "77db32052c2cace03f3c15ce2686d025987819dcdb984e77e5977a72f55774b5",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "bac7ebc6274595506ed6534965416c8071f1cda119281849443ba8d57b4c8139",
+          "review-plan-receipts/packet-00002.json": "57be99aeb55007b13b2f4ef26eb5af4438b47ea6e7999b3671305c276c12e4b2",
+          "review-plan-receipts/packet-00003.json": "226cc70244ec5586067476095f07504e726ea8e3d84e1260ea44a32d36f191a9",
+          "review-plan-receipts/packet-00004.json": "07d93fe93d59d921a5077e430c874043180f836cf1dc5694ed7617de051d44f3",
+          "review-plan-receipts/packet-00005.json": "f8ac76a8763d8484c3afb418ba801f0306a31f94e4ce721909bee209d59eed6d",
+          "review-plan-receipts/packet-00006.json": "29aac4b3172d7544381f0ad1a934fc6c83d72ae304845533e248ce6b42e3de53",
+          "review-plan-receipts/packet-00007.json": "019d391b600ded03b6bfcf3852e32bebb7ac7e84351f6811a449fc53190d3e5a",
+          "review-plan-receipts/packet-00008.json": "4c56d83481e609a716771b2101a4ad899c165f76620934990536af61b3091646"
+        },
+        "findings": [
+          {
+            "id": "m.json:49",
+            "current": "Tanpa batas waktu, dan jeda pemulihan drone jauh lebih singkat.",
+            "proposed": "Batas waktu dihapus dan jeda pemulihan drone jauh lebih singkat.",
+            "reason": "Give the removed time limit a complete predicate so it coordinates cleanly with the reduced cooldown."
+          },
+          {
+            "id": "m.json:53",
+            "current": "Tanpa drone, dan generator lebih cepat rusak. Semoga berhasil.",
+            "proposed": "Drone ditiadakan dan generator lebih cepat rusak. Semoga berhasil.",
+            "reason": "Use a parallel statement of the mode's two rules instead of joining an elliptical prepositional phrase to a full clause with a comma."
+          },
+          {
+            "id": "m.json:63",
+            "current": "MINUM ALKOHOL TERDENATURASI BISA BERUJUNG MAUT",
+            "proposed": "MINUM ALKOHOL TERDENATURASI BERUJUNG MAUT",
+            "reason": "The standalone warning states the lethal consequence categorically. Preserve that force; the developer's separate warning supplies the conditional medical detail."
+          },
+          {
+            "id": "ch.json:17",
+            "current": "Dari 9 anak baru perempuan yang datang kemarin, cuma kau yang masih hidup. Pertahankan kerjamu.",
+            "proposed": "Dari 9 perempuan yang baru masuk kemarin, cuma kau yang masih hidup. Kerjamu bagus. Teruskan.",
+            "reason": "The closing encouragement praises continued good performance. Pertahankan kerjamu can instead mean to keep her job."
+          },
+          {
+            "id": "ch.json:23",
+            "current": "Hei! Kudengar kau masuk terowongan atas kemauan sendiri. Serius?",
+            "proposed": "Hei! Kudengar kau sendiri yang mendaftar buat kerja di terowongan. Serius?",
+            "reason": "Specify volunteering for the tunnel job, since entering the tunnels of one's own accord could describe physical movement alone."
+          },
+          {
+            "id": "g.json:6",
+            "current": "Kalau para petinggi ingin menyingkirkanmu, kau dibuang untuk bekerja di terowongan. Ula Usterka termasuk pelari terowongan yang langka: dia sukarela bergabung dengan regu pemeliharaan terowongan untuk bertemu lagi dengan temannya yang sudah mati tapi masih bergentayangan. Drone-nya nggak muncul di adegan cerita karena Mode Sulit dan karena aku malas menggambarnya.",
+            "proposed": "Kalau para petinggi ingin menyingkirkanmu, kau dibuang untuk bekerja di terowongan. Ula Usterka termasuk segelintir pelari terowongan yang bekerja secara sukarela. Dia bergabung dengan regu pemeliharaan terowongan untuk bertemu lagi dengan temannya yang sudah mati tapi masih bergentayangan. Drone-nya nggak muncul di adegan cerita karena Mode Sulit dan karena aku malas menggambarnya.",
+            "reason": "Attach the rarity directly to volunteering for the job, as the English does. The current clause makes Ula herself sound rare before giving the reason."
+          },
+          {
+            "id": "g.json:9",
+            "current": "Caroline Cutwire terbelah dua gara-gara pintu otomatis. Entah bagaimana, sekarang dia lebih pendek dan jadi dua orang. Aku ingin memberi Cutwire proyektil yang pelan-pelan membuntuti pemain, tapi aku bingung seperti apa wujudnya. Sampai akhirnya aku sadar, proyektilnya bisa kujadikan hantu kedua.",
+            "proposed": "Caroline Cutwire terbelah dua gara-gara pintu otomatis. Entah bagaimana, sekarang dia lebih pendek dan ada dua versi dirinya. Aku ingin memberi Cutwire proyektil yang pelan-pelan membuntuti pemain, tapi aku bingung seperti apa wujudnya. Sampai akhirnya aku sadar, proyektilnya bisa kujadikan hantu kedua.",
+            "reason": "Preserve the joke that there are two versions of Caroline after her death. Dua orang can imply two ordinary living people and blur the identity shared by the ghosts."
+          },
+          {
+            "id": "g.json:19",
+            "current": "\"Setelah selesai, lempar saja adonannya ke hantu jenis Pembelah di sekitar kalian. Dia pasti nggak tahan ingin membelahnya jadi dua. Simpan kedua bagian adonan di kulkas selagi kita membuat puding.\"",
+            "proposed": "\"Setelah selesai, lempar saja adonannya ke hantu jenis Pembelah di sekitar kalian. Dia pasti nggak bisa menahan diri untuk membelahnya jadi dua. Simpan kedua bagian adonan di kulkas selagi kita membuat puding.\"",
+            "reason": "Make the compulsion unambiguous. Nggak tahan ingin is an awkward attachment that can suggest an inability to tolerate the desire itself."
+          },
+          {
+            "id": "g.json:24",
+            "current": "\"Pakai gelas kosong untuk mencetak potongan adonan yang ukurannya sama. Lalu tekan adonan ke dalam cetakan pai. Jumlahnya bisa antara 10 sampai 20 pai, tergantung ukuran dan kedalaman cetakan.\"",
+            "proposed": "\"Pakai gelas kosong untuk mencetak potongan adonan yang ukurannya sama. Lalu tekan adonan ke dalam cetakan pai. Jumlahnya bisa 10 sampai 20 pai, tergantung ukuran dan kedalaman cetakan.\"",
+            "reason": "Use a single grammatical range construction while retaining both quantities and their dependency on mold size and depth."
+          },
+          {
+            "id": "g.json:25",
+            "current": "\"Selanjutnya, isi pai dengan sesendok-sesendok puding, lalu tutup dengan adonan. Tekan pinggirannya dengan ibu jari sampai rapat dan buang adonan berlebih dari tepinya. Bakal ada banyak sisa adonan. Satukan lagi dan buat pai tambahan kalau pudingnya masih ada.\"",
+            "proposed": "\"Selanjutnya, isi pai dengan puding sesendok demi sesendok, lalu tutup dengan adonan. Tekan pinggirannya dengan ibu jari sampai rapat dan sisihkan semua adonan berlebih dari tepinya. Bakal ada banyak sisa adonan. Satukan lagi dan buat pai tambahan kalau pudingnya masih ada.\"",
+            "reason": "Set trimmed dough aside for reuse. Buang suggests throwing away the same excess dough the next instruction uses."
+          },
+          {
+            "id": "g.json:26",
+            "current": "\"Sekarang panggang dalam oven bersuhu 180 derajat selama 25 menit, atau suruh hantu jenis Pelebur memanggangnya dengan kekuatan pengendali apinya. Ingat, mereka suka memanggang terlalu lama. Hentikan sebelum pinggiran pai mulai terlihat lebih gelap.\"",
+            "proposed": "\"Sekarang panggang dalam oven bersuhu 180 derajat selama 25 menit, atau suruh hantu jenis Pelebur memanggangnya dengan kekuatan mereka mengendalikan api. Ingat, mereka suka memanggang terlalu lama. Hentikan mereka sebelum pinggiran pai mulai terlihat lebih gelap.\"",
+            "reason": "Attach the fire-control power and the instruction to stop clearly to the Smelters. The current wording leaves Hentikan without its object and can be read as referring to either cooking option."
+          },
+          {
+            "id": "7.json:2",
+            "current": "Ini semua salahmu, bangsat nggak guna! Kau itu idiot paling menyebalkan nomor dua yang kukenal!",
+            "proposed": "Ini semua salahmu, bangsat nggak guna! Kau itu baru nomor dua di antara idiot paling menyebalkan yang kukenal!",
+            "reason": "Restore the limiting force of only, which sets up Zmora's reversal from second place to a tie after the two-person interruption."
+          },
+          {
+            "id": "8.json:6",
+            "current": "Sudah, tahu nggak?! Aku nyerah! Kalau ini semua cuma lelucon, setidaknya aku masih bisa jadi yang tertawa terakhir!",
+            "proposed": "Tahu nggak?! Aku nyerah! Kalau ini semua cuma lelucon, setidaknya aku masih bisa jadi yang tertawa terakhir!",
+            "reason": "Keep the abrupt conversational lead-in. Sudah before tahu nggak instead suggests Zmora is asking whether Ula knows already."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1661006,
+        "cached_input_tokens": 1576273,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13497,
+        "reasoning_output_tokens": 2642,
+        "total_tokens": 1674503
+      },
+      "stageLedgerSha256": "277250845087f4d179ad565122d0d97b1e706f3794d46a1bb48db341f2afbbf5",
+      "glossarySha256": "23ad7ceeb1533d243e0b57754f49172af40671205cc6e3b58a27087e2f5a63ce",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.457702+00:00",
+      "endedAt": "2026-12-29T14:18:37.924260+00:00",
+      "elapsedSeconds": 399
+    },
+    "uk": {
+      "locale": "uk",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "thread": "01a2c224-c983-7de0-9701-ffcf3a7ad76a",
+      "translationSha256": "eff7a8b46a96bc0f4eaaa46e845b9975cb3df10e30bf4d92aafb9066c0ce9030",
+      "verifiedTranslationUnits": 190,
+      "reviewedUnits": 190,
+      "targetedUnits": 131,
+      "correctedUnits": 12,
+      "independentReview": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "package": "awaria-1.0-uk.zip",
+      "packageSha256": "a44b156a6d89e810ec901f0416f582ac84ee2870961b4d26b70d5011714abadc",
+      "unresolved": [],
+      "authorReview": {
+        "plan_sha256": "ba149972270762623660389233c356c3f7505cfda3f8b2df012babfcf489f8ed",
+        "packet_sha256": {
+          "review-plan-receipts/packet-00001.json": "7093ec2f868752198485441aab8f5ea33b74ee7f4069207d4155fc9d5167d670",
+          "review-plan-receipts/packet-00002.json": "746d47c619c11602e5ab9ccef439b54d79530287a7b168e9afcd0854af375cb1",
+          "review-plan-receipts/packet-00003.json": "ad1286c2a61f3c80032510dae5ff58c4bbd56070fc9e279dfa63ad0fddf0d0aa",
+          "review-plan-receipts/packet-00004.json": "543be172f7927a7659978ae01029b1f644403338bc0107788996196a95f046dc",
+          "review-plan-receipts/packet-00005.json": "ab5d2b7cdcef0586bb361b728cd3792e567e3592431a956ab07feebfebf9490a",
+          "review-plan-receipts/packet-00006.json": "57f70eb2ec88513c35570e258427035c1b8b75ce7fdedf93ea31c1a78f269c90",
+          "review-plan-receipts/packet-00007.json": "5ee7b6bb4ce69f2270b0c0e7dccac70061cacd2a34280834f2e9da53442f62a1",
+          "review-plan-receipts/packet-00008.json": "07a0512a9b821745b5ab58ec79b8428b963e87a901d5b5760fdd0b48e3795b6c"
+        },
+        "findings": [
+          {
+            "id": "m.json:22",
+            "current": "[типова клавіша: ПРОБІЛ]",
+            "proposed": "[клавіша за замовчуванням: ПРОБІЛ]",
+            "reason": "Explicitly identifies the configured default key, as opposed to a typical key, while retaining the original bracket boundaries."
+          },
+          {
+            "id": "g.json:2",
+            "current": "Я довго не міг визначитися зі світом гри. Мене мимоволі тягне до того, в чому я почуваюся як удома, — дівчат у стильних костюмах, — тож найбільше мені подобався нуар. Пригоди Джі-Джі Ловця привидів, екзорциста за наймом. Та коли основні механіки гри почали набувати форми, я зрозумів, що нуар сюди геть не пасує.",
+            "proposed": "Я довго не міг визначитися зі світом гри. Мене мимоволі тягне до звичного й улюбленого — до дівчат у стильних костюмах, — тож найбільше мені подобався нуар. Пригоди Джі-Джі Ловця привидів, екзорциста за наймом. Та коли основні механіки гри почали набувати форми, я зрозумів, що нуар сюди геть не пасує.",
+            "reason": "Repairs the broken apposition after the comfort-zone phrase and makes the object of the developer's familiar preference explicit."
+          },
+          {
+            "id": "g.json:5",
+            "current": "Дівчата-привиди у 2024 ще актуальні? У сиву давнину, у 2021, вони були доволі круті. Як можна так довго робити таку крихітну гру? Тепер думаю, що, може, варто було випустити гру у 2023 з самою лише Зморою, а потім додавати нові рівні й привидів у безплатних оновленнях. Замкнутися в кімнаті на 3 роки було не найкращою моєю ідеєю.",
+            "proposed": "Дівчата-привиди у 2024 році ще актуальні? У сиву давнину, у 2021 році, вони були доволі круті. Як можна так довго робити таку крихітну гру? Тепер думаю, що, може, варто було випустити гру у 2023 році з самою лише Зморою, а потім додавати нові рівні й привидів у безплатних оновленнях. Замкнутися в кімнаті на 3 роки було не найкращою моєю ідеєю.",
+            "reason": "Supplies the missing locative year noun in the three running-prose date expressions while retaining all four original numeric tokens."
+          },
+          {
+            "id": "g.json:13",
+            "current": "Докторка Сильвія Стшиґа померла, коли відмовило її штучне серце, і стала рідкісним привидом типу Збирач брухту. Я хотів, щоб поруч із милими дівчатами, яких ви зустрічали досі, вона виглядала моторошно й загрозливо, але облажався. Треба було зробити її куди гротескнішою. Упевнений, що на повну силу вона виглядає ДУЖЕ страшно, просто в грі нам так і не вдалося цього побачити.",
+            "proposed": "Докторка Сильвія Стшиґа померла, коли відмовило її штучне серце, і стала рідкісним привидом типу Збирач брухту. Я хотів, щоб на тлі милих дівчат, з якими ви досі билися, вона виглядала моторошно й загрозливо, але облажався. Треба було зробити її куди гротескнішою. Упевнений, що, коли вона застосовує всю свою силу, виглядає ДУЖЕ страшно. Просто в грі нам так і не вдалося цього побачити.",
+            "reason": "Restores the earlier girls' role as opponents and makes the use of Striga's full power the explicit condition of her scarier appearance."
+          },
+          {
+            "id": "g.json:17",
+            "current": "«Спочатку відділимо жовтки від білків. Білки для цього рецепта не потрібні, тож поставимо їх у холодильник, а наступного дня приготуємо з них яєчню на сніданок.»",
+            "proposed": "«Спочатку відділимо жовтки від білків. Білки для цього рецепта не потрібні, тож поставимо їх у холодильник, а наступного дня приготуємо з них яєчню-бовтанку на сніданок.»",
+            "reason": "Specifies scrambled eggs instead of the broader яєчня, which could be interpreted as fried eggs."
+          },
+          {
+            "id": "g.json:19",
+            "current": "«Коли впораєтеся, можете жбурнути тісто в місцевого привида типу Різак. Йому так і кортітиме розітнути його навпіл. Обидві половини відпочинуть у холодильнику, поки ми займемося пудингом.»",
+            "proposed": "«Коли впораєтеся, можете жбурнути тісто в місцевого привида типу Різак. Такий привид не встоїть перед спокусою розітнути тісто навпіл. Обидві половини відпочинуть у холодильнику, поки ми займемося пудингом.»",
+            "reason": "Restores the irresistible impulse to cut the dough and unambiguously names the object being cut."
+          },
+          {
+            "id": "g.json:26",
+            "current": "«Тепер можна поставити їх у духовку, розігріту до 180 градусів, на 25 хвилин або доручити привиду типу Плавильник спекти їх за допомогою пірокінезу. Тільки майте на увазі: Плавильники люблять усе перепікати. Зупиніть свого, перш ніж краї тістечок помітно потемніють.»",
+            "proposed": "«Тепер можна поставити їх у духовку, розігріту до 180 градусів, на 25 хвилин або доручити привиду типу Плавильник спекти їх за допомогою пірокінезу. Тільки майте на увазі: Плавильники схильні перетримувати все, що печуть. Зупиніть свого, перш ніж краї тістечок помітно потемніють.»",
+            "reason": "Clarifies that Smelters bake things for too long, avoiding the possible sense of baking them a second time."
+          },
+          {
+            "id": "3.json:4",
+            "current": "Не хвилюйся. Я завжди буду поруч, у тіні, чекатиму слушної миті, щоб ударити тебе в спину.",
+            "proposed": "Не хвилюйся. Я завжди буду поруч, у тіні, чекатиму слушної миті, щоб штрикнути тебе в спину.",
+            "reason": "Retains Cutwire's threat of a literal stab, where ударити alone could mean a generic blow or betrayal."
+          },
+          {
+            "id": "6.json:4",
+            "current": "Хоча я певна, що ти б чудово зайнялася. Знайдімо справну піч, і матуся приготує тебе як слід.",
+            "proposed": "Хоча я певна, що ти б чудово зайнялася полум’ям. Знайдімо справну піч, і матуся приготує тебе як слід.",
+            "reason": "Makes catching fire explicit and excludes the competing reading of зайнялася as taking up an activity."
+          },
+          {
+            "id": "8.json:2",
+            "current": "Та годі! Ну серйозно! Ти ж не можеш говорити це всерйоз!",
+            "proposed": "Та годі! Ну що таке! Ти ж не серйозно!",
+            "reason": "Preserves Zmora's incredulity without inventing a spoken line from Ula."
+          },
+          {
+            "id": "13.json:4",
+            "current": "Оце було круто. А далі я сама. А ви двоє йдіть відпочиньте.",
+            "proposed": "Оце було круто. А далі я сама. А ви обидві йдіть відпочивати.",
+            "reason": "Makes feminine plural agreement explicit for Yaga's joint address to the two women, Ula and Zmora."
+          },
+          {
+            "id": "13.json:6",
+            "current": "Вибачатися? Перед такою безсоромною шльондрою, що тільки й жадаєш уваги? Твої маячні вибрики перестали мене веселити ще 15 років тому.",
+            "proposed": "Вибачатися? Перед такою безсоромною шльондрою, що тільки й жадає уваги? Твоя маячна херня перестала мене веселити ще 15 років тому.",
+            "reason": "Repairs the relative clause's third-person agreement with шльондрою and restores the explicit profanity and dismissive sense of bullshit."
+          }
+        ],
+        "count": 190
+      },
+      "modelUsage": {
+        "input_tokens": 1937676,
+        "cached_input_tokens": 1844972,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16309,
+        "reasoning_output_tokens": 2327,
+        "total_tokens": 1953985
+      },
+      "stageLedgerSha256": "dad145516096a94445b93fc8e23ff4d4681a33eeb29646d10e304db56c956f1c",
+      "glossarySha256": "aea4270f71b37343eae9151a34422c93ad8bf0581cdf9df712783a4817a383b5",
+      "sourceSha256": "dbab2f5d94d86cadc342d6f44c6b9f9d55685c4f442a220b515c03f6b7fcfa5c",
+      "startedAt": "2026-12-29T14:11:58.500194+00:00",
+      "endedAt": "2026-12-29T14:19:20.261435+00:00",
+      "elapsedSeconds": 442
+    }
+  }
+}
