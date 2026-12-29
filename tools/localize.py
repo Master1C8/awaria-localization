@@ -31,8 +31,12 @@ SCRIPT = {
     "zh": r"[\u3400-\u9fff]", "zh-TW": r"[\u3400-\u9fff]",
     "ja": r"[\u3040-\u30ff\u3400-\u9fff]", "ko": r"[\uac00-\ud7af]",
     "th": r"[\u0e00-\u0e7f]", "uk": r"[А-Яа-яІіЇїЄєҐґ]",
+    "ar": r"[\u0621-\u064a]", "fa": r"[\u0621-\u06d3]",
+    "he": r"[\u05d0-\u05ea]", "hi": r"[\u0904-\u0939]",
+    "bg": r"[\u0400-\u052f]", "sr": r"[\u0400-\u052f]",
+    "el": r"[\u0370-\u03ff\u1f00-\u1fff]",
 }
-LOCALE_QUOTES = [("«", "»"), ("“", "”"), ("„", "“"), ("„", "”"), ('"', '"'), ("「", "」"), ("『", "』")]
+LOCALE_QUOTES = [("«", "»"), ("“", "”"), ("„", "“"), ("„", "”"), ('"', '"'), ("「", "」"), ("『", "』"), ("״", "״")]
 BATCH_INSTRUCTIONS = (
     "Awaria 1.0 native text patch\n\n"
     "Back up the game's local directory. Extract the archive next to the game executable "
@@ -128,10 +132,11 @@ def validate_target(inventory, target, *, alphabet=RUSSIAN, chapter_10=None,
                 continue
             if not alphabet.search(line) or list(layout(line)) != row["spaces"]:
                 raise ValueError(f"{key}: target script or original boundary spaces missing")
-            if NUMBER.findall(line) != row["numbers"] or symbol_pattern.findall(line) != row["symbols"]:
+            if "exactTarget" in row:
+                if line != (chapter_10 or row["exactTarget"]):
+                    raise ValueError(f"{key}: intentional title placeholder changed")
+            elif NUMBER.findall(line) != row["numbers"] or symbol_pattern.findall(line) != row["symbols"]:
                 raise ValueError(f"{key}: a protected number, Roman numeral, sector letter or credit changed")
-            if "exactTarget" in row and line != (chapter_10 or row["exactTarget"]):
-                raise ValueError(f"{key}: intentional title placeholder changed")
             if "speakerDelimiters" in row:
                 brackets = BRACKETS.fullmatch(line)
                 if not brackets or [brackets["left"], brackets["right"]] != row["speakerDelimiters"]:

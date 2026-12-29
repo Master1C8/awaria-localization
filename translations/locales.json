@@ -58,5 +58,57 @@
   "uk": {
     "chapter10": "Розділ 10: ???",
     "glossarySha256": "aea4270f71b37343eae9151a34422c93ad8bf0581cdf9df712783a4817a383b5"
+  },
+  "ar": {
+    "chapter10": "الفصل 10: ???",
+    "glossarySha256": "8674b7b180214dc6ebb60c0267e40997ab1b6b4baecd51862fd86849c5f1e5a2"
+  },
+  "cs": {
+    "chapter10": "Kapitola 10: ???",
+    "glossarySha256": "c93c443a4dd5567b2caa819e08bcb383a39cc1fdf5891043796c47d5c90040da"
+  },
+  "hu": {
+    "chapter10": "10. fejezet: ???",
+    "glossarySha256": "d4a68405b6bebef85151d24efa2937736963e77c528ec228d90bd62874fdb444"
+  },
+  "nl": {
+    "chapter10": "Hoofdstuk 10: ???",
+    "glossarySha256": "88a74dbeadc81779308a4b003f1fe1c036ed1696718f6c8763d41917afb65ddc"
+  },
+  "fa": {
+    "chapter10": "فصل ۱۰: ???",
+    "glossarySha256": "4f516954a62d5f51cdf045dd60874e07c50d7501ab2b38a990a3c862072b5c6a"
+  },
+  "ro": {
+    "chapter10": "Capitolul 10: ???",
+    "glossarySha256": "c14cc8af13337b82aaa4fd98ee7541c0e159d857298f12966f37c0b403b62b46"
+  },
+  "hi": {
+    "chapter10": "अध्याय 10: ???",
+    "glossarySha256": "8b7055e8dcc248214e3bda0e2ce0e7f708b6e17d3d99850cf77f85f841c71cb5"
+  },
+  "fil": {
+    "chapter10": "Kabanata 10: ???",
+    "glossarySha256": "0568d0d4e013195d731a34c51331b3dbbc315c3364006d965ef12e563055a644"
+  },
+  "el": {
+    "chapter10": "Κεφάλαιο 10: ???",
+    "glossarySha256": "df460674cb42dc96cbbb550b8524fb698cec71e4d38f8ef65b98ee7ca45bc62a"
+  },
+  "bg": {
+    "chapter10": "Глава 10: ???",
+    "glossarySha256": "7492ec6d4dc2f88147f0ec60df785a3e9baa778b0eb37d0ddd7465aaae049b2c"
+  },
+  "sr": {
+    "chapter10": "Поглавље 10: ???",
+    "glossarySha256": "982fdf8024008be16d6fc7375e6908da87704ae3a2e0351c5c7e4897655e8536"
+  },
+  "sw": {
+    "chapter10": "Sura ya 10: ???",
+    "glossarySha256": "e484201aef8b962fb4dd91660a845fc959fc4529957c887e29ea235254f22146"
+  },
+  "he": {
+    "chapter10": "פרק 10: ???",
+    "glossarySha256": "7a8fe7bdd6f04e7a6b2c835821efdfd7afa21113d197fa6c12cb8ecca1ca27ce"
   }
 }

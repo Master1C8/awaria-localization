@@ -80,3 +80,23 @@ The coordinator reproduced all 15 native ZIPs byte for byte. The grouped
 download is `dist/awaria-1.0-15-localizations.zip`, SHA-256
 `f5a0f0c184badf7c2595eef593eb303fa01f010b0c63ac1dcc490163c671ac3f`.
 The local project carries all 15 authored sources and the shared builder.
+
+## Remaining locales
+
+The second CLI batch completed `ar`, `cs`, `hu`, `nl`, `fa`, `ro`, `hi`,
+`fil`, `el`, `bg`, `sr`, `sw` and `he`. All 13 dedicated sessions used
+`gpt-6.2-sol`, `medium`, provider `openai`. Author reviews covered all 190
+editable rows for each language and bound their final correction receipts.
+Static native ZIP checks reproduced every archive byte for byte. Runtime,
+visual and independent editorial checks remain pending.
+
+`review/cli-remaining.json` holds per-locale source, glossary, review and
+archive evidence. `dist/cli/awaria-13-sol62-medium/` holds the full run
+receipts. The Greek lane used a pinned Greek-script validator before author
+review. The other lanes kept their original validator snapshot. The exact
+glossary title for chapter 10 permits the Persian digits in that title.
+
+The grouped download is `dist/awaria-1.0-13-localizations.zip`, SHA-256
+`9038dd1e7488830204995f24f7ae81ac006432911f2e57d1280ae67b9666e4c0`.
+The project now carries 29 eligible translations, including Russian,
+with 5,510 translated rows across all native text packages.

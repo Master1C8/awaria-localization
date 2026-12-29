@@ -18,9 +18,6 @@ MODEL = "gpt-6.2-sol"
 EFFORT = "medium"
 PROVIDER = "openai"
 LOCALES = ("zh","es","es-419","pt-BR","ja","de","ko","fr","tr","zh-TW","it","th","vi","id","uk")
-LANGUAGES = ("Simplified Chinese","European Spanish","Latin American Spanish","Brazilian Portuguese",
-             "Japanese","German","Korean","French","Turkish","Traditional Chinese (Taiwan)",
-             "Italian","Thai","Vietnamese","Indonesian","Ukrainian")
 EVIDENCE = MASTER / "outputs/glossary-source-evidence/awaria"
 
 BRIEF = """Produce the Awaria 1.0 native text localization for {language} ({locale}). This is your only locale and assignment.
@@ -64,14 +61,41 @@ def configure():
     return codex
 
 
-def setup(run):
-    codex = configure()
+def select_locales(remaining):
     locales_ts = (MASTER / "lib/language-data/site-locales.ts").read_text(encoding="utf-8")
     catalog = re.findall(r'"([a-zA-Z0-9-]+)"', locales_ts.split("] as const;", 1)[0])
     card = load(MASTER / "data/game-drafts/awaria.json")
-    expected = tuple(c for c in catalog if c not in {*card["officialLocales"], "ru"})[:15]
-    if card["sourceLanguage"] != "en" or expected != LOCALES:
+    eligible = tuple(c for c in catalog if c not in {*card["officialLocales"], "ru"})
+    if card["sourceLanguage"] != "en" or eligible[:15] != LOCALES:
         raise ValueError("Roster differs from the canonical locale catalog.")
+    if not remaining:
+        return LOCALES, locales_ts
+    delivered = load(PROJECT / "translations/locales.json")
+    receipts = {}
+    for file in sorted((PROJECT / "review").glob("cli-*.json")):
+        receipts.update(load(file)["results"])
+    if not set(delivered).issubset(eligible):
+        raise ValueError("Delivered locale catalog contains an ineligible language.")
+    for code, config in delivered.items():
+        receipt = receipts[code]
+        if (receipt["verifiedTranslationUnits"] != 190 or receipt["unresolved"] or
+                config["glossarySha256"] != receipt["glossarySha256"] or
+                digest(PROJECT / "translations" / (code + ".json")) != receipt["translationSha256"]):
+            raise ValueError(f"Cannot establish delivery for {code}.")
+    for code in eligible:
+        if code not in delivered and (PROJECT / "translations" / (code + ".json")).exists():
+            raise ValueError(f"Reconcile the existing source for {code} before creating a new task.")
+    pending = tuple(c for c in eligible if c not in delivered)
+    if not pending:
+        raise ValueError("Every eligible language already has a verified delivery.")
+    return pending, locales_ts
+
+
+def setup(run, remaining=False):
+    codex = configure()
+    locales, locales_ts = select_locales(remaining)
+    display_section = locales_ts.split("export const SITE_LOCALE_NAMES:", 1)[1].split("};", 1)[0]
+    names = dict(re.findall(r'^\s*"?([a-zA-Z0-9-]+)"?:\s*"([^"]+)"', display_section, re.M))
     source = MASTER / "data/games/awaria/glossary.json"
     if digest(source) != "36122611f2a702a2dc0c8aa53d1976f4a4736e981e73ba165de4e7f27957de24":
         raise ValueError("Canonical English source changed.")
@@ -84,7 +108,7 @@ def setup(run):
         source_lines[name] = p.read_bytes().decode("utf-16").splitlines()
     layers = load(source.with_name("glossary-translations.json"))
     accepted = {}
-    for locale in LOCALES:
+    for locale in locales:
         layer = layers[locale]
         data = json.dumps(layer, ensure_ascii=False, separators=(",", ":")).encode()
         review = source.parent / f"glossary-review/locales/{locale}.md"
@@ -111,7 +135,8 @@ def setup(run):
         shutil.copyfile(path, shared / path.name)
     write(shared / "source.json", source_lines)
     tasks = []
-    for locale, language in zip(LOCALES, LANGUAGES):
+    for locale in locales:
+        language = names[locale]
         lane = run / locale
         lane.mkdir()
         data, pin, review, heading = accepted[locale]
@@ -122,15 +147,16 @@ def setup(run):
         (lane / "brief.txt").write_text(BRIEF.format(locale=locale, language=language), encoding="utf-8")
         tasks.append(dict(locale=locale, language=language, output=str(lane.relative_to(PROJECT))))
     write(run / "roster.json", dict(model=MODEL, reasoningEffort=EFFORT, modelProvider=PROVIDER,
-                                   fallbackAllowed=False, tasks=tasks, approvedAt=stamp(), codex=codex,
+                                   fallbackAllowed=False, remaining=remaining, tasks=tasks, approvedAt=stamp(), codex=codex,
                                    inputsSha256={str(x.relative_to(run)):digest(x) for x in
-                                                 [*shared.iterdir(), *(run / k / x for k in LOCALES for x in
+                                                 [*shared.iterdir(), *(run / k / x for k in locales for x in
                                                   ["glossary.json","glossary-approval.md","lane.json","brief.txt"])]}))
 
 
 def start(run):
     roster = load(run / "roster.json")
-    exact = (MODEL, EFFORT, PROVIDER, False, LOCALES)
+    locales, _ = select_locales(roster.get("remaining", False))
+    exact = (MODEL, EFFORT, PROVIDER, False, locales)
     actual = (roster["model"], roster["reasoningEffort"], roster["modelProvider"], roster["fallbackAllowed"],
               tuple(t["locale"] for t in roster["tasks"]))
     if exact != actual or roster["codex"] != configure():
@@ -161,7 +187,7 @@ def start(run):
                                             startedAt=stamp(), argumentList=args))
         except OSError as exc:
             write(lane / "terminal.json", dict(state="launch-error", error=str(exc), endedAt=stamp()))
-    print(f"Started {len(jobs)}/{len(LOCALES)} dedicated workers.", flush=True)
+    print(f"Started {len(jobs)}/{len(locales)} dedicated workers.", flush=True)
     while jobs:
         for locale, proc in tuple(jobs.items()):
             code = proc.poll()
@@ -224,12 +250,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("action",choices=["prepare","start","status"])
     p.add_argument("run",type=Path)
+    p.add_argument("--remaining", action="store_true", help="Prepare only languages without a verified local delivery.")
     a=p.parse_args()
     run=a.run.resolve()
     if (PROJECT/"dist").resolve() not in run.parents:
         raise ValueError("Run must be owned by Awaria's dist directory.")
     if a.action=="prepare":
-        setup(run)
+        setup(run, a.remaining)
         print(run)
     elif a.action=="start":
         start(run)
