@@ -28,3 +28,6 @@ See [current verification and scope](HANDOFF.md).
 The 28 additional languages are recorded in `translations/locales.json`.
 To check or package one of them, pass its explicit code, for example
 `python3 -B tools/localize.py package dist/awaria-1.0-ja.zip --locale ja`.
+
+The current editable text includes the independent review. See the
+[review and archive digests](review/independent.json) for all 29 languages.

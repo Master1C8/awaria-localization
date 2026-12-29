@@ -6,7 +6,7 @@ Delivery scope: native `local/` replacement. The owner requested
 static preparation with no game launch. The loader reads a single active
 `local/` directory.
 
-## Sources and result
+## Original Russian delivery
 
 - English source: official Windows itch.io upload `12467562`, Awaria 1.0,
   Unity `2020.3.48f1`. Verified all original file hashes against the archive
@@ -45,12 +45,12 @@ The universal prompt and audit protocol are pinned respectively to
 | `source` | `tools/localize.py inventory` verified every input file against its original hash. `source-manifest.json` binds every line, preserved values, numbers, speaker brackets, terminal breaks and the chapter placeholder. `source-cases.json` records the local-text scenes and their adaptations. |
 | `glossary` | Used the approved canon from SiteForMods `data/games/awaria/`, including the two distinct Striga spellings, Cutwire pair and female agreement for the unnamed Chapter 9 speaker. |
 | `translate-edit` | Passed for all 190 editable lines. The corresponding authored resources and all protected lines are in `translations/ru.json`. |
-| `editorial` | One complete author read across 8 packets, one batch of 6 corrections and one targeted review of 140 affected and regression rows. See `review/ru-cycle-1.json` and the immutable local evidence in `dist/audit/ru/`, including the validator snapshot bound to the read. Independent review is pending. |
+| `editorial` | One complete author read across 8 packets, one batch of 6 corrections and one targeted review of 140 affected and regression rows. See `review/ru-cycle-1.json` and the immutable local evidence in `dist/audit/ru/`, including the validator snapshot bound to the read. |
 | `resources` | Native text payload only. Uses the stock fonts and textures. Steam achievements, the separate DLC document and scene-embedded strings such as `READY TO KISS` are outside the native file overlay. |
 | `package` | Passed for the static ZIP. `tools/localize.py check` validated exact coverage against the original files. Two package builds matched byte for byte. ZIP extraction into a temporary folder recovered all 16 exact validated files. Five negative checks rejected a changed sentinel, speaker delimiters, recipe quantity, hidden title and line spacing. |
 | `runtime` | Not run. No game, engine, installer or runtime probe was launched. The package was not installed into a game directory. |
 | `screenshot-upload`, `screenshot-review` | Not run. |
-| `delivery` | Static local text package. In-game appearance, independent editorial acceptance and publication remain pending. |
+| `delivery` | Static local text package. In-game appearance and publication remain pending. |
 
 Per-phase model usage is unavailable.
 
@@ -66,8 +66,8 @@ All 15 dedicated CLI author sessions used `gpt-6.2-sol`, `medium`, provider
 `openai`, with an explicit model pin and fallback disabled. Each verified
 its 72-entry glossary, completed a full 190-row author reading and used the
 single correction and targeted-verification stages. The batch comprises
-2,850 translated rows. Independent review, installation, runtime and visual
-checks are pending. No game or engine was started.
+2,850 translated rows. Installation, runtime and visual checks are pending.
+No game or engine was started.
 
 Final targets and glossary pins are in `translations/`. The results,
 artifact digests, author review summaries and per-thread usage are in
@@ -87,8 +87,8 @@ The second CLI batch completed `ar`, `cs`, `hu`, `nl`, `fa`, `ro`, `hi`,
 `fil`, `el`, `bg`, `sr`, `sw` and `he`. All 13 dedicated sessions used
 `gpt-6.2-sol`, `medium`, provider `openai`. Author reviews covered all 190
 editable rows for each language and bound their final correction receipts.
-Static native ZIP checks reproduced every archive byte for byte. Runtime,
-visual and independent editorial checks remain pending.
+Static native ZIP checks reproduced every archive byte for byte. Runtime
+and visual checks remain pending.
 
 `review/cli-remaining.json` holds per-locale source, glossary, review and
 archive evidence. `dist/cli/awaria-13-sol62-medium/` holds the full run
@@ -100,3 +100,24 @@ The grouped download is `dist/awaria-1.0-13-localizations.zip`, SHA-256
 `9038dd1e7488830204995f24f7ae81ac006432911f2e57d1280ae67b9666e4c0`.
 The project now carries 29 eligible translations, including Russian,
 with 5,510 translated rows across all native text packages.
+
+## Independent editorial review
+
+Separate `gpt-6.2-sol` CLI reviewers at medium reasoning compared the
+authors' changed lines, connected dialogue, and mandatory regression cases
+with the original English text and each approved glossary. The first
+independent pass read 3,215 rows across 29 locales. Follow-up reviews in
+the same sessions covered 1,685 rows. The final text differs from the
+authored versions in 250 distinct rows, including 20 in Russian.
+The complete author readings are recorded in the original author receipts.
+
+The canonical translations and the individual reviewed ZIPs are bound to
+`review/independent.json`. It also records the grouped ZIP digest, per-locale
+review cycles, relevant input digests and measured reviewer usage. Packet and
+adjudication evidence is in `dist/editorial/awaria-29-diff/`. The reviewed
+grouped download is `dist/awaria-1.0-29-reviewed.zip`.
+
+The normal package command rebuilt all 29 archives byte for byte. Static
+checks cover all 201 slots and 16 files per locale, protected values,
+delimiters and the native encoding. Installation, runtime and visual checks
+remain unrun. The game, engine and installer were never started during review.

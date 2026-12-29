@@ -105,10 +105,10 @@
     "Zofia Zmora murió electrocutada en su primer día en los túneles y volvió como fantasma de tipo Electrocutador. No hay mucho que contar. Es un fantasma con gafas y muy mala leche. Cuando iba a ser el único fantasma del juego, su elemento iba a ser el fuego e invocaba esbirros. Al final, otros fantasmas heredaron sus habilidades originales.",
     "Después de lo que ocurre en el juego, Zmora y Usterka se convirtieron en un dúo famoso y a menudo se aliaban para enfrentarse a espectros poderosos. Los fantasmas se alimentan de emociones humanas como la rabia y el dolor, aunque también pueden alimentarse del amor. Por desgracia, solo la gente más insoportable suele volver como fantasma, y regresar de entre los muertos no la hace más simpática.",
     "Unas puertas automáticas partieron a Caroline Cutwire por la mitad y ahora, vete a saber cómo, es más bajita y está por partida doble. Quería darle a Cutwire un proyectil que fuera despacio detrás de quien jugara, pero no se me ocurría qué aspecto darle. Hasta que caí en que podía convertir el propio proyectil en otro fantasma.",
-    "Nikita Naprava... Ya tenía claros su diseño y sus mecánicas... pero no tenía ni idea de qué personalidad darle. Probé a hacerla una bruta violenta y una macarra insolente. En la versión actual tiene más bien un aire de madre chiflada. Pero, como lo decidí en el último momento, su personalidad apenas se explora en el juego.",
+    "Nikita Naprava... Ya tenía claros su diseño y sus mecánicas... pero no tenía ni idea de qué personalidad darle. Probé dos versiones: una bruta violenta y una macarra insolente. En la versión actual tiene más bien un aire de madre chiflada. Pero, como lo decidí en el último momento, su personalidad apenas se explora en el juego.",
     "Nikita y las dos Cutwire siguen hoy en día merodeando sin descanso por el sector F y se les ocurren a menudo nuevas estrategias para atrapar a Usterka. Mientras están activos los escudos, se relajan en los túneles inferiores jugando al Macau. Las dos Cutwire tienen fama de tramposas y disfrutan de lo lindo machacando a su compañera.",
     "Un día, Yaga se despertó con un sueño: un harén lleno de chicas fantasma. Al principio fue un éxito glorioso, pero, al cabo de 20 años, el sueño se le torció. Según la leyenda, en su harén del sector A están todos los fantasmas de rango ultra más peligrosos, con los que no puede lidiar ningún otro corredor de túneles. En un principio, iba a ser un tío enorme y musculoso llamado Wraithtaker.",
-    "La doctora Sylvia Strzyga murió al fallarle el corazón artificial y se convirtió en un fantasma del poco común tipo Chatarrero. Quería que diera miedo e intimidara en comparación con las monadas a las que te habías enfrentado hasta entonces, pero la pifié. Tendría que haberla hecho mucho más grotesca. Seguro que da MUCHÍSIMO miedo cuando se emplea a fondo. Lo que pasa es que nunca llegamos a verlo en el juego.",
+    "La doctora Sylvia Strzyga murió al fallarle el corazón artificial y se convirtió en un fantasma de tipo Chatarrero, poco común. Quería que diera miedo e intimidara en comparación con las chicas monas a las que te habías enfrentado hasta entonces, pero la pifié. Tendría que haberla hecho mucho más grotesca. Seguro que da MUCHÍSIMO miedo cuando usa todo su poder. Lo que pasa es que nunca llegamos a verlo en el juego.",
     "Al final, Yaga y Striga hicieron las paces (por un tiempo) gracias a su afición común al alcohol desnaturalizado. Por si no ha quedado claro: NO bebas alcohol desnaturalizado. Un solo vaso puede causar ceguera permanente o la muerte. Yaga es un personaje ficticio y, de todos modos, lleva un hígado artificial trasplantado ilegalmente. Striga ya está muerta.",
     "«Esto es El programa de cocina de la corredora de túneles. Soy Jagoda Jęczyduch, aunque puede que me conozcáis como Baba Yaga, del sector A. Está conmigo Ula Usterka. Viene del sector F y nos va a enseñar a preparar su especialidad: pastelitos de pudin.»",
     "«Para la masa nos harán falta unos 250 g de harina, 60 g de azúcar glas, 125 g de mantequilla y 3 huevos. Un saludo a la madre de Ula, que ha tenido la generosidad de robarlo todo de la lujosa despensa de la mismísima zorra de la reina Albina Awaria.»",
@@ -182,11 +182,11 @@
     "¡Lo he dado todo y aun así te has negado a morir! Se te da bien esto, Ula, te lo reconozco.",
     "Un momento, ¿Ula? Así te llamas... Ula Usterka, ¿verdad? Pero ¿cómo lo sé...?",
     "Es como si... Es como si te recordara de antes de...",
-    "Te conozco... Tú eres... Eh... Lo tengo ahí, en el fondo de la cabeza...",
+    "Te conozco... Tú eres... Eh... Lo tengo ahí, en algún rincón de la memoria...",
     "¡Bah, olvídalo! ¡No me hace falta saber quién coño eres!",
     "¡Algún día cometerás un error y por fin te mataré! Lo haré despacio, te arrancaré los brazos y las piernas uno a uno.",
     "Claro. Ahí va.",
-    "¡Ja! Ya no te haces tanto la dura, ¿eh? Al final parece que esta vez he salido ganando.",
+    "¡Ja! Ya no eres tan dura, ¿eh? Al final parece que esta vez he salido ganando.",
     "Estoy alucinada con lo que acabas de hacer..."
   ],
   "10.json": [
@@ -202,7 +202,7 @@
     "[ Yaga ]",
     "Mira, cariño. ¿No es Baba Yaga, la legendaria corredora de túneles? Se supone que hoy libra.",
     "¡Sylvia, zorra imbécil! ¡Teníamos un trato!",
-    "¡2 días, Sylvia! ¡Solo tengo 2 días libres al año! ¡De verdad que no debería estar trabajando ahora mismo!"
+    "¡2 días, Sylvia! ¡Solo tengo 2 días libres al año! ¡DE VERDAD QUE NO DEBERÍA ESTAR TRABAJANDO AHORA MISMO!"
   ],
   "12.json": [
     "[ Dra. Striga ]",
@@ -215,7 +215,7 @@
     "Este tarro está protegido por algún tipo de escudo. No puedo atravesarlo. Pero a lo mejor si yo...",
     "Mira que no me creo ni yo que vaya a proponerte esto, pero a lo mejor, si poseyera tu cuerpo, entre las dos tendríamos fuerza suficiente.",
     "Venga, anda. ¿No puedes ponerle un poco de entusiasmo por una vez? He dedicado mucho tiempo a diseñar mis nuevos patrones de ataque.",
-    "¿Y SI PRUEBAS TUS PATRONES DE ATAQUE CON NOSOTRAS, BRUJA?",
+    "¿Y SI PRUEBAS TUS PATRONES DE ATAQUE CONTRA NOSOTRAS, BRUJA?",
     "¿¡Qué coño es esto!? ¡Esbirros! ¡Quitadme de en medio a esta abominación!"
   ],
   "13.json": [

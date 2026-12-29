@@ -97,11 +97,11 @@
   ],
   "g.json": [
     "Salut ! Merci d’avoir joué à Awaria. Mon jeu précédent, Helltaker, s’est pour ainsi dire fait tout seul. Ça m’a donné l’illusion que créer des jeux était facile et que je pouvais faire tout ce que je voulais sans effort. Avec Awaria, ça a été tout l’inverse. Ce jeu ne voulait pas voir le jour et il m’a tenu tête à chaque étape. Je me rends compte qu’il me reste beaucoup à apprendre.",
-    "J’ai longtemps hésité sur l’univers du jeu. Comme je reviens toujours à ce que je connais, les filles en costard impeccable, j’avais un faible pour le polar noir. Les aventures de G.G. Chasse-Fantômes, exorciste à louer. Sauf qu’en voyant les mécaniques de base prendre forme, j’ai compris que cet univers noir ne collait pas du tout.",
+    "J’ai longtemps hésité sur l’univers du jeu. Comme je reviens toujours à ce que je connais, les filles en costard impeccable, j’avais un faible pour le polar noir. Les aventures de G.G. Chasse-Fantômes, exorciste à gages. Sauf qu’en voyant les mécaniques de base prendre forme, j’ai compris que cet univers noir ne collait pas du tout.",
     "À l’origine, les tenues ordinaires d’Awaria devaient imiter les abeilles. J’imaginais une ruche faite de tunnels, entretenue par des nuées de pauvres abeilles ouvrières qu’on pouvait sacrifier. J’ai fini par abandonner les tenues jaunes pour bien marquer la différence de luminosité entre le monde physique (violet sombre) et le paranormal (vert vif).",
     "Je me suis accroché aussi longtemps que possible à l’idée que les fantômes portent des vêtements bien matériels. Au final, ça n’a pas tenu en jeu. Il me fallait des silhouettes ennemies bien lisibles, ce qui imposait une luminosité uniforme. Ces déchirures qui brillaient de mille feux sur les combinaisons et tranchaient avec le reste me manquent quand même...",
     "Les filles fantômes, c’est encore à la mode en 2024 ? C’était plutôt cool dans la lointaine antiquité de 2021. Comment un jeu aussi petit peut-il prendre autant de temps à faire ? Avec le recul, j’aurais peut-être dû sortir le jeu en 2023 avec juste Zmora, puis ajouter des niveaux et des fantômes dans des mises à jour gratuites. M’enfermer dans une pièce pendant 3 ans, c’était pas l’idée du siècle.",
-    "Quand les chefs veulent se débarrasser de vous, ils vous exilent dans les tunnels pour y travailler. Ula Usterka fait partie des rares coureuses des tunnels à s’être portées volontaires. Elle a rejoint l’équipe d’entretien des tunnels pour retrouver son amie morte-vivante. Son drone n’apparaît pas dans les cinématiques à cause du mode difficile et parce que j’ai la flemme de le dessiner.",
+    "Quand les chefs veulent se débarrasser de vous, ils vous exilent dans les tunnels pour y travailler. Ula Usterka est l’une des rares personnes à s’être portées volontaires pour le métier de coureur des tunnels. Elle a rejoint l’équipe d’entretien des tunnels pour retrouver son amie morte-vivante. Son drone n’apparaît pas dans les cinématiques à cause du mode difficile et parce que j’ai la flemme de le dessiner.",
     "Zofia Zmora est morte électrocutée dès son premier jour dans les tunnels et elle est revenue sous la forme d’un fantôme de type Électrocuteur. Pas grand-chose à dire sur elle. C’est juste un fantôme très méchant avec des lunettes. À l’époque où elle devait être le seul fantôme du jeu, son élément devait être le feu et elle invoquait des sbires. D’autres fantômes ont fini par hériter de ses pouvoirs d’origine.",
     "Après les événements du jeu, Zmora et Usterka sont devenues un duo célèbre et font souvent équipe pour affronter de puissants spectres. Les fantômes se nourrissent d’émotions humaines comme la colère et la douleur, mais ils peuvent aussi se nourrir d’amour. Malheureusement, ce sont en général les gens les plus insupportables qui reviennent sous forme de fantômes, et la non-mort ne les rend pas plus sympathiques.",
     "Caroline Cutwire s’est fait couper en deux par des portes automatiques. Et voilà que, d’une façon ou d’une autre, elle est plus petite et qu’il y en a deux. Je voulais donner à Cutwire un projectile qui suivrait lentement le joueur, mais je n’arrivais pas à lui trouver une apparence. Jusqu’à ce que je me dise que je pouvais tout simplement faire du projectile un deuxième fantôme.",
@@ -121,7 +121,7 @@
     "« Ensuite, il faut étaler la pâte au rouleau. C’est ce que je dirais si on n’avait pas cette bonne vieille presse hydraulique dans chaque secteur. La première moitié de la pâte servira de fond aux tartelettes et l’autre moitié servira à les refermer. »",
     "« Avec un verre vide, on peut découper des ronds de pâte tous de la même taille. Ensuite, on fonce les moules à tartelettes avec la pâte. Selon la taille et la profondeur de vos moules, vous obtiendrez entre 10 et 20 tartelettes. »",
     "« Ensuite, on garnit les tartelettes de quelques cuillerées de pudding et on les recouvre de pâte. Appuyez du pouce sur les bords pour bien les souder et retirez toute la pâte qui dépasse. Il vous restera beaucoup de chutes de pâte. Rassemblez-les et faites d’autres tartelettes s’il vous reste du pudding. »",
-    "« On peut maintenant les enfourner à 180 degrés pour 25 minutes ou demander à un fantôme de type Fondeur de les cuire par pyrokinésie. Sachez simplement que ces fantômes ont tendance à trop cuire les choses. Arrêtez-les avant que les bords des tartelettes commencent à foncer franchement. »",
+    "« On peut maintenant les enfourner à 180 degrés pour 25 minutes ou demander à un fantôme de type Fondeur de les cuire par pyrokinésie. Sachez simplement que ces fantômes ont tendance à trop cuire les choses. Arrêtez-les avant qu’on voie les bords des tartelettes foncer. »",
     "« Les tartelettes s’effriteront si vous essayez de les démouler dès la sortie du four. Laissez-les refroidir et durcir un peu. C’était L’émission de cuisine de la coureuse des tunnels. Revenez la prochaine fois et je vous apprendrai à extraire l’alcool du carburant des générateurs avec une miche de pain. »"
   ],
   "1.json": [
@@ -187,7 +187,7 @@
     "Un jour, tu feras une erreur et je te tuerai enfin ! Je prendrai mon temps et je t’arracherai les membres un par un.",
     "Bien sûr. Tiens.",
     "Ha ! Tu fais moins la maligne, hein ? On dirait que cette fois, j’ai quand même pris le dessus.",
-    "J’en reviens pas... Je suis sidérée que tu aies fait ça..."
+    "Je suis sidérée que tu viennes de faire ça..."
   ],
   "10.json": [
     "[ Yaga ]",
@@ -224,9 +224,9 @@
     "[ Zmora ]",
     "C’était du beau boulot, mais je prends le relais. Allez vous reposer, toutes les deux.",
     "Nous revoilà en tête-à-tête, Yaga. On reprend notre combat ou tu comptes t’excuser de la façon dont tu me traites ces derniers temps ?",
-    "M’excuser ? À une garce sans vergogne comme toi, qui ferait n’importe quoi pour qu’on la remarque ? Tes délires à la con ont arrêté de me faire rire il y a 15 ans.",
+    "M’excuser ? Auprès d’une garce sans vergogne comme toi, qui ferait n’importe quoi pour qu’on la remarque ? Tes délires à la con ont arrêté de me faire rire il y a 15 ans.",
     "Elles en ont encore pour un moment...",
-    "On se débrouille étonnamment bien quand on se bat ensemble, tu trouves pas ?",
+    "On s’est étonnamment bien battues ensemble, tu trouves pas ?",
     "Ce qu’on a fait tout à l’heure... C’était plutôt chouette. Ça m’a plu. Alors...",
     "Tu sais... Ça me déplairait pas de remettre ça un de ces jours.",
     "...",

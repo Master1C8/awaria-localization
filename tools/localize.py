@@ -113,7 +113,8 @@ def make_inventory(source_dir, receipt_path):
 
 
 def validate_target(inventory, target, *, alphabet=RUSSIAN, chapter_10=None,
-                    quotation_pairs=None, symbol_pattern=SYMBOL):
+                    quotation_pairs=None, quoted_period=True, symbol_pattern=SYMBOL,
+                    extra_symbols=None):
     files = inventory["files"]
     if list(files) != list(NAMES) or list(target) != list(NAMES):
         raise ValueError("Expected the 16 native locale files in inventory order.")
@@ -135,16 +136,23 @@ def validate_target(inventory, target, *, alphabet=RUSSIAN, chapter_10=None,
             if "exactTarget" in row:
                 if line != (chapter_10 or row["exactTarget"]):
                     raise ValueError(f"{key}: intentional title placeholder changed")
-            elif NUMBER.findall(line) != row["numbers"] or symbol_pattern.findall(line) != row["symbols"]:
-                raise ValueError(f"{key}: a protected number, Roman numeral, sector letter or credit changed")
+            else:
+                symbols = symbol_pattern.findall(line)
+                extra = (extra_symbols or {}).get(key)
+                if NUMBER.findall(line) != row["numbers"] or (
+                    symbols != row["symbols"] and (not extra or symbols != row["symbols"] + extra)
+                ):
+                    raise ValueError(f"{key}: a protected number, Roman numeral, sector letter or credit changed")
             if "speakerDelimiters" in row:
                 brackets = BRACKETS.fullmatch(line)
                 if not brackets or [brackets["left"], brackets["right"]] != row["speakerDelimiters"]:
                     raise ValueError(f"{key}: speaker delimiters changed")
             for field in ("hintDelimiters", "quotationDelimiters"):
                 if field in row:
-                    pairs = quotation_pairs if field == "quotationDelimiters" and quotation_pairs else [row[field]]
-                    if not any(line.startswith(left) and line.endswith(right) for left, right in pairs):
+                    is_quote = field == "quotationDelimiters"
+                    pairs = quotation_pairs if is_quote and quotation_pairs else [row[field]]
+                    boundary = line.removesuffix(".") if is_quote and quoted_period else line
+                    if not any(boundary.startswith(left) and boundary.endswith(right) for left, right in pairs):
                         raise ValueError(f"{key}: {field} changed")
         output[f"local/{name}"] = encode(lines, spec["terminalNewline"])
     return output
@@ -163,8 +171,11 @@ def archive_bytes(output, instructions, instructions_name="Установка.tx
 
 
 def locale_rules(locale, chapter_10):
+    # In the approved Italian success banner, A is a preposition.
+    extra_symbols = {"m.json:18": ["A"]} if locale == "it" else {}
     return dict(alphabet=re.compile(SCRIPT.get(locale, r"[A-Za-zÀ-ž]")),
-                chapter_10=chapter_10, quotation_pairs=LOCALE_QUOTES, symbol_pattern=MULTILINGUAL_SYMBOL)
+                chapter_10=chapter_10, quotation_pairs=LOCALE_QUOTES, quoted_period=locale in ("ru", "uk"),
+                symbol_pattern=MULTILINGUAL_SYMBOL, extra_symbols=extra_symbols)
 
 
 def main():

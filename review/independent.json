@@ -1,0 +1,1844 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoningEffort": "medium",
+  "modelProvider": "openai",
+  "sourceManifestSha256": "eb8b4fb33f6fee7c7ab5fb29b04dbae33c919d31ea97295a49e92c57677faf33",
+  "groupArchive": "awaria-1.0-29-reviewed.zip",
+  "groupArchiveSha256": "17293577fafe0a3facdb7429c496aba8e847c22ad32fc89c437f1796a21ca69c",
+  "runtime": "not-run",
+  "visualReview": "not-run",
+  "locales": {
+    "zh": {
+      "reviewer": "01a2c243-ebbe-7641-b867-7a793c3486fb",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 110,
+          "planSha256": "23e42f195b015bc8b53d6c0f02a39fd8c0d2a9ab622d898b1b91b567e3d5fc54",
+          "resultSha256": "8631f1160e603f3243e3fe3cfa43f15c72c43455752b186e3809db615971ec60",
+          "targetSha256": "c8e414eeb7d04d190ac033a4153b820e15e9ceced583e37b01be5794d522426e",
+          "requiredRows": 110,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "59f81c7987e136e0ee3b629f3947bc83a22588c7d108d85181b7e7de8ab49123",
+          "accepted": [
+            "12.json:10",
+            "12.json:5",
+            "13.json:12",
+            "13.json:6",
+            "8.json:4",
+            "9.json:5",
+            "g.json:13",
+            "g.json:19",
+            "g.json:24",
+            "g.json:5"
+          ],
+          "rejected": {
+            "g.json:27": "The source sign-off uses a shortened form, generator fuel. Bare 发生器 retains that form naturally in this context. The glossary long form remains required for shield generator."
+          }
+        },
+        {
+          "cycle": 2,
+          "readRows": 61,
+          "planSha256": "87b01b64100076d9fdfe97ee442d5f7157097556194d812ca5347ed06ef72cd0",
+          "resultSha256": "78ecb8bbc80cc3888fbe027ec88bbeaa2e977581fd25ddf2cebb014fa3cfffda",
+          "targetSha256": "8dcaf621904f3a556f637d3fbeb85b575ea12562733a5be8564f19576ae5ada9",
+          "requiredRows": 116,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1370198,
+        "cached_input_tokens": 1300968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6827,
+        "reasoning_output_tokens": 2273,
+        "total_tokens": 1377025
+      },
+      "author": "01a2c224-ca7a-7d03-ab1d-659799176923",
+      "originalTranslationSha256": "c8e414eeb7d04d190ac033a4153b820e15e9ceced583e37b01be5794d522426e",
+      "glossarySha256": "4f636396d2556f8b9ab2b00665235349e524c6c39a2e5a76a4fddaf8cb0a857f",
+      "translationSha256": "8dcaf621904f3a556f637d3fbeb85b575ea12562733a5be8564f19576ae5ada9",
+      "package": "awaria-1.0-zh.zip",
+      "packageSha256": "103bd5b0789b17dbbef8e6788c0b3b7cb7e3bf15ea4b8ce1124b9ebb0844a8a2",
+      "changedRows": [
+        "g.json:5",
+        "g.json:13",
+        "g.json:19",
+        "g.json:24",
+        "8.json:4",
+        "9.json:5",
+        "12.json:5",
+        "12.json:10",
+        "13.json:6",
+        "13.json:12"
+      ]
+    },
+    "es": {
+      "reviewer": "01a2c243-ecc1-72c3-b320-5abdb58e6582",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 126,
+          "planSha256": "62bca41e9f8c781406a499fc08e40a7be35ca2b5978ce5e1992a01f3aa9dd9c6",
+          "resultSha256": "e0b06c9aba03c1a3f00342fbaf3c474b32b360775fd0cf0e17cc49957df114a7",
+          "targetSha256": "7604fbb02f3f3600c6dc31870a1f73edbb3f157b3ea2ebee9ab8bfdd2a8c9e46",
+          "requiredRows": 126,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "49497d99a3eea1c04d5dc0f5602d792e4d43ec93d180b529f794208b44f983e2",
+          "accepted": [
+            "11.json:5",
+            "12.json:11",
+            "9.json:10",
+            "9.json:6",
+            "g.json:10",
+            "g.json:13"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 41,
+          "planSha256": "a28c85ced1c88f2894372e9ad7c74d588b55709561b0d743b55c296a481e02f3",
+          "resultSha256": "7dfad2044ada331a7ff264e75ee0b9f92dd78bb1ee26f3f943080e6dcf6043ae",
+          "targetSha256": "d99f9d10b1f9ff2271f6053a4e5ddbcf7faff802b8cbe41d953921fbe79b252b",
+          "requiredRows": 130,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1134227,
+        "cached_input_tokens": 1069613,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6222,
+        "reasoning_output_tokens": 1877,
+        "total_tokens": 1140449
+      },
+      "author": "01a2c224-c938-7400-a03b-abab7a77bee4",
+      "originalTranslationSha256": "7604fbb02f3f3600c6dc31870a1f73edbb3f157b3ea2ebee9ab8bfdd2a8c9e46",
+      "glossarySha256": "da55124f3538960384130185fa4faed60b7d99c0c0d212f7a22229a63033fc9d",
+      "translationSha256": "d99f9d10b1f9ff2271f6053a4e5ddbcf7faff802b8cbe41d953921fbe79b252b",
+      "package": "awaria-1.0-es.zip",
+      "packageSha256": "3e82a22a34e9c397ebb6db81a2e47f58ba8908d8d05fe475e7f75681c60e496b",
+      "changedRows": [
+        "g.json:10",
+        "g.json:13",
+        "9.json:6",
+        "9.json:10",
+        "11.json:5",
+        "12.json:11"
+      ]
+    },
+    "es-419": {
+      "reviewer": "01a2c243-ed59-7230-87fd-3aeb24d79d58",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 99,
+          "planSha256": "6b265c58ac96507d61fe0c28c8ceb6835bdc53971ffb0bde3adaff563ac7ce0e",
+          "resultSha256": "b2097100b5e25c33a5c9296608b50d24b0c93395f95794efc17baa908f5f1355",
+          "targetSha256": "62e1cd7b00b1b54411823f941c922a213320752770b88c9e9164f679ce21b02a",
+          "requiredRows": 99,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "9ea3739b66fa6d1a3e5b909d05e89816b1bf817c87caee3c7dfd1d5880f44b77",
+          "accepted": [
+            "12.json:8",
+            "9.json:10",
+            "g.json:19",
+            "g.json:22",
+            "g.json:26",
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 60,
+          "planSha256": "fae84ea66f156ac976538399a012f4ff250cba46c98e4f266981102470f35701",
+          "resultSha256": "ddc6979a2efd560f7fc47449e425ab8b3d6e165918f2857f90a361ddd3d9a1aa",
+          "targetSha256": "10a31be7d71ad18fe2964f4aa7758322dd0792319e05fc36070d9952f305c11a",
+          "requiredRows": 105,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1335357,
+        "cached_input_tokens": 1281714,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5505,
+        "reasoning_output_tokens": 1189,
+        "total_tokens": 1340862
+      },
+      "author": "01a2c224-c9a9-72b0-901c-a44c74f2112e",
+      "originalTranslationSha256": "62e1cd7b00b1b54411823f941c922a213320752770b88c9e9164f679ce21b02a",
+      "glossarySha256": "18eb2cc73b594fc27a57e867985275a97e0e368eb5e8570ad3804f5d5f71022e",
+      "translationSha256": "10a31be7d71ad18fe2964f4aa7758322dd0792319e05fc36070d9952f305c11a",
+      "package": "awaria-1.0-es-419.zip",
+      "packageSha256": "c93214790695ed0e8b569e6674de41d63903cc6cbed351abe9207163d40df354",
+      "changedRows": [
+        "g.json:6",
+        "g.json:19",
+        "g.json:22",
+        "g.json:26",
+        "9.json:10",
+        "12.json:8"
+      ]
+    },
+    "pt-BR": {
+      "reviewer": "01a2c243-ec64-7630-a57c-149abbe12f62",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 102,
+          "planSha256": "1e7bcd5724322c540f313e02ef28e0623d0ccdaed031bb507e93045fd45515af",
+          "resultSha256": "2089c8b6d14585c89b362c9835d1931d65db71b0f16a7fcbf07c7923ff214372",
+          "targetSha256": "39bc2a7b9bdf3ca519e5f6f139d221460bec5e1b772baa984926ad888fd75c27",
+          "requiredRows": 102,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "7f51e0481a6861a58e3f68c106915009e7c83235220629d629aa1d309910fd90",
+          "accepted": [
+            "ch.json:23",
+            "ch.json:25",
+            "g.json:16",
+            "g.json:23",
+            "g.json:27",
+            "g.json:4",
+            "m.json:41"
+          ],
+          "rejected": {
+            "g.json:9": "Fantasma can take masculine grammatical gender when the referent is a woman. This indefinite generic reference preserves the wording of another ghost without changing Cutwire’s gender."
+          }
+        },
+        {
+          "cycle": 2,
+          "readRows": 35,
+          "planSha256": "877226ca75f9d67f6ee8ec970a404d0a49122070ab68aadf42eb8938ba9eff64",
+          "resultSha256": "808e03849f6983c9b665563c2a5baacc16ce4d49be832adb8846fb9e7ff11af2",
+          "targetSha256": "96e11c1facf554f023d2493f85483f6b9a5b97fa2db1639eefac9482674bf966",
+          "requiredRows": 104,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1080312,
+        "cached_input_tokens": 1023648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7088,
+        "reasoning_output_tokens": 2119,
+        "total_tokens": 1087400
+      },
+      "author": "01a2c224-cb32-7532-92ec-5f7bcafd1036",
+      "originalTranslationSha256": "39bc2a7b9bdf3ca519e5f6f139d221460bec5e1b772baa984926ad888fd75c27",
+      "glossarySha256": "f50890d7934fbca0c4e0b062a8f0e969c23bacd2c30fcce13653d7876628c60a",
+      "translationSha256": "96e11c1facf554f023d2493f85483f6b9a5b97fa2db1639eefac9482674bf966",
+      "package": "awaria-1.0-pt-BR.zip",
+      "packageSha256": "df321f594d89c6bfa6d1a499f23e085451c5f47968ab1c4cbca9ca5d15cf11cf",
+      "changedRows": [
+        "m.json:41",
+        "ch.json:23",
+        "ch.json:25",
+        "g.json:4",
+        "g.json:16",
+        "g.json:23",
+        "g.json:27"
+      ]
+    },
+    "ja": {
+      "reviewer": "01a2c243-eb5b-7802-ab29-e8ce9dd7c71d",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 99,
+          "planSha256": "49189e9ef7b85902d6042390b7c8f1e4b4e2209c9dcfab1c4e2029f58c68a00a",
+          "resultSha256": "cd37bfb4780b669970cb99632e8fe25c56cfb1aaeebf3cf459caf67b5e7cdb30",
+          "targetSha256": "393dfa7d4fbb0377acb8f459d03581be74838dd274114d4706de239b7a5f50b7",
+          "requiredRows": 99,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "119eacaeb79062acd6ef65d977114a63faf5823d920977469418957e60e19725",
+          "accepted": [
+            "13.json:12",
+            "13.json:6",
+            "13.json:8",
+            "9.json:5",
+            "ch.json:19",
+            "g.json:7"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 47,
+          "planSha256": "1055b4b6190099e8754b7c4895f7c97b817f869f62186298603b4cb38e4c7156",
+          "resultSha256": "043584b03836b3e24f4fc737129fc1b6c7c28e04cc8ff1d570ada16fca0c5b31",
+          "targetSha256": "b1eb49ef830c7a58370f55b07b4bd70725e7a3a6c32d2e0c927ca7ce7f31923b",
+          "requiredRows": 105,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1248296,
+        "cached_input_tokens": 1182481,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6134,
+        "reasoning_output_tokens": 1744,
+        "total_tokens": 1254430
+      },
+      "author": "01a2c224-cb5e-7262-84d0-25b5c505d45b",
+      "originalTranslationSha256": "393dfa7d4fbb0377acb8f459d03581be74838dd274114d4706de239b7a5f50b7",
+      "glossarySha256": "049e76a339690076b09d806c5d220a297d33c7d012a51be4fb3003f4f94252b4",
+      "translationSha256": "b1eb49ef830c7a58370f55b07b4bd70725e7a3a6c32d2e0c927ca7ce7f31923b",
+      "package": "awaria-1.0-ja.zip",
+      "packageSha256": "e0e2d97c05675edf8db7cecaa9bb1bdc90eec3a15619067973d6b7a65defbf0d",
+      "changedRows": [
+        "ch.json:19",
+        "g.json:7",
+        "9.json:5",
+        "13.json:6",
+        "13.json:8",
+        "13.json:12"
+      ]
+    },
+    "de": {
+      "reviewer": "01a2c243-ecc1-7852-ada8-342f70fbf881",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 94,
+          "planSha256": "3eb7035e14ef28173552df4f392717fe677334cd953f653320ad454d418dd989",
+          "resultSha256": "73d61a3e79e21b4f3c8496d6ecec1d8c6bbe8b44edea904a147c3e05d58ca3eb",
+          "targetSha256": "2a18c7d21985bb488b0d906f55246038102a95ca348f100a0fb49180b78a0ce9",
+          "requiredRows": 94,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "aecdef9aba50c79f1ce12ee1212c94b447acce790ffff5535b92f84e8c9076c4",
+          "accepted": [
+            "12.json:7",
+            "9.json:7",
+            "ch.json:21",
+            "g.json:15",
+            "g.json:16"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 60,
+          "planSha256": "475c571957799d5aef9332de389fa4697b8b43782bd23f7aee0d20109b3ecb06",
+          "resultSha256": "ca8eab8324efc8dbf636d90441d841d6af8ecc3154a58825d6c5e4edf6e1c1d4",
+          "targetSha256": "0bd403b3ac32bde22e78b483bde31f739aa8ac17e103941a42f4c9db6a521130",
+          "requiredRows": 100,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1286812,
+        "cached_input_tokens": 1229402,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5485,
+        "reasoning_output_tokens": 1449,
+        "total_tokens": 1292297
+      },
+      "author": "01a2c224-c9ad-7ed3-9d5c-be8d4c9bb2b5",
+      "originalTranslationSha256": "2a18c7d21985bb488b0d906f55246038102a95ca348f100a0fb49180b78a0ce9",
+      "glossarySha256": "ae1ac1ee5eb7fce736a55086007975edf51cccd2f7c75d2811f08733a11e15e6",
+      "translationSha256": "0bd403b3ac32bde22e78b483bde31f739aa8ac17e103941a42f4c9db6a521130",
+      "package": "awaria-1.0-de.zip",
+      "packageSha256": "79f5d952351c99771d546120bac8834404c6b3e5bf44b695e79c66896c7ee929",
+      "changedRows": [
+        "ch.json:21",
+        "g.json:15",
+        "g.json:16",
+        "9.json:7",
+        "12.json:7"
+      ]
+    },
+    "ko": {
+      "reviewer": "01a2c243-ec99-74a3-9a19-5a543d8e1b78",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 106,
+          "planSha256": "b1c1ebba7ef2ad553c1c6077ab16349612fdd48714a77ea86901f8794da76b95",
+          "resultSha256": "65dfb19337c033d99ea7804cdc5510a3fd0f3a343c5d81e9b66aba689811080d",
+          "targetSha256": "9a931c2323e5849a279976080c4b063ad5b2177e839e1e6432a168e5076396ed",
+          "requiredRows": 106,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "0dc402e4d7b8087670aa6581b4d910265365c7e904ef078a29291cee091d4748",
+          "accepted": [
+            "12.json:10",
+            "13.json:10",
+            "13.json:6",
+            "4.json:5",
+            "8.json:6",
+            "9.json:6",
+            "9.json:8",
+            "ch.json:18",
+            "g.json:16",
+            "g.json:26",
+            "g.json:9"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 68,
+          "planSha256": "feb79ce1a5b199166337ba785ed807d16de15ce9ac445aadd021c1594f35997d",
+          "resultSha256": "61d08fa6b62657e1213a31e6274f80bf48e80f1ed3c36a6ae6297c8dcf7ef876",
+          "targetSha256": "0a2c4c370ffca68e32b455e8b6b7ffe87a6d60c4185795d20ea09b9045cfbd35",
+          "requiredRows": 114,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "1506424f188773e81c682ed79c2a88c99355c46cbe510ee5c8894882585e0589",
+          "accepted": [
+            "g.json:10"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 3,
+          "planSha256": "13c74e8eea54644a82a9bed1a1a9869be0dfecb9196efd642aa1e6dff12beaa6",
+          "resultSha256": "84d7df84bcc3b6b7770bf3f28b3a0cb9fff03b3b479b740d774b56d457d2ba09",
+          "targetSha256": "b6ed107b6ff1a4f90be6537cb07a224ffd29edc32b2feef92204d2e81edea602",
+          "requiredRows": 114,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1630924,
+        "cached_input_tokens": 1560608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9200,
+        "reasoning_output_tokens": 2300,
+        "total_tokens": 1640124
+      },
+      "author": "01a2c224-c9ae-7830-8edc-293dcb7e922b",
+      "originalTranslationSha256": "9a931c2323e5849a279976080c4b063ad5b2177e839e1e6432a168e5076396ed",
+      "glossarySha256": "0cf930869ba29deb70ba4ddf2d8ca205524ed1510da21c55f1242a506fe8d628",
+      "translationSha256": "b6ed107b6ff1a4f90be6537cb07a224ffd29edc32b2feef92204d2e81edea602",
+      "package": "awaria-1.0-ko.zip",
+      "packageSha256": "325258a506b0128ff98d2dea15e715d3a5cdf9fc2de5f75892ac6f815a02e7d9",
+      "changedRows": [
+        "ch.json:18",
+        "g.json:9",
+        "g.json:10",
+        "g.json:16",
+        "g.json:26",
+        "4.json:5",
+        "8.json:6",
+        "9.json:6",
+        "9.json:8",
+        "12.json:10",
+        "13.json:6",
+        "13.json:10"
+      ]
+    },
+    "fr": {
+      "reviewer": "01a2c243-eb6f-7391-9179-8fd5e3f19518",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 94,
+          "planSha256": "3bfb410f7e7002c0d5f2fe115c3af4e27623226e1f23c6082652d59f8a4b5e85",
+          "resultSha256": "9ce583022daac6391cc55e3d25f10fbf18ea2958fd1354491b1fd67a75b1b237",
+          "targetSha256": "b7b23b23633685ddbbb9a0350987b53745cbaf66493c228f6833b885d9758047",
+          "requiredRows": 94,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "6de7607e21d3504417700ce1341a6fabf11e32f5f961a48ca56e096f93ebef42",
+          "accepted": [
+            "13.json:6",
+            "13.json:8",
+            "9.json:11",
+            "g.json:2",
+            "g.json:26",
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 63,
+          "planSha256": "4d5b169a4d2883b27fd5fb9fdd74538cc1a6496889aee33196ee97279a38788b",
+          "resultSha256": "d201994be3b79d7aa35648e87b5feed59d2c7c1f79f35b9c968abb1fd7a189fe",
+          "targetSha256": "5f8e1228eae643f528d8a27fb0b7473e6e1becdf151b2f44fea031a1744a1f81",
+          "requiredRows": 100,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1291713,
+        "cached_input_tokens": 1222469,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6442,
+        "reasoning_output_tokens": 1893,
+        "total_tokens": 1298155
+      },
+      "author": "01a2c224-c963-7c80-b1b6-91b8c995bd34",
+      "originalTranslationSha256": "b7b23b23633685ddbbb9a0350987b53745cbaf66493c228f6833b885d9758047",
+      "glossarySha256": "5b0cd438c68d09fd3d7e603a7003414c1a3f43fdce11c8214acfcb83e47e4723",
+      "translationSha256": "5f8e1228eae643f528d8a27fb0b7473e6e1becdf151b2f44fea031a1744a1f81",
+      "package": "awaria-1.0-fr.zip",
+      "packageSha256": "00123bb2eb5318feb918e79d9cdda5b73cfcb6435519ffe9b8864e1873681aa4",
+      "changedRows": [
+        "g.json:2",
+        "g.json:6",
+        "g.json:26",
+        "9.json:11",
+        "13.json:6",
+        "13.json:8"
+      ]
+    },
+    "tr": {
+      "reviewer": "01a2c243-ec8d-76d0-a228-cc51d39131f2",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 95,
+          "planSha256": "15739356a992dd60293b4e8761faca1cb9504aa5641002094e86fe0c387bfa15",
+          "resultSha256": "a3ccb510f26d6d2df8881577cb2842ea24e76871d8825b01caa5a8761ae8e343",
+          "targetSha256": "ddc1c8eb15a7f5b62127aa2e66f470ad2abf35623f4fec8055e46ee0120a428b",
+          "requiredRows": 95,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "f19c7321675fe667acef168c802960d7b47bd418f00efc81b23b574cbba9c7ef",
+          "accepted": [
+            "12.json:7",
+            "5.json:4",
+            "9.json:5",
+            "ch.json:21",
+            "ch.json:25",
+            "g.json:11",
+            "g.json:7"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 60,
+          "planSha256": "1f56be7750fbe15869a1a9f8fe446aab5d48431c162bd2d04356d38c1a1c4ead",
+          "resultSha256": "c1cf81ae81678c8be1a26604483a040c9067dfe077a9ac280c5563b9b47cfef6",
+          "targetSha256": "c5615a7064d51245256d8cd2f8283c960d77e24ffeaeab6818039b7f73d79c52",
+          "requiredRows": 105,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1077550,
+        "cached_input_tokens": 1016941,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6067,
+        "reasoning_output_tokens": 1470,
+        "total_tokens": 1083617
+      },
+      "author": "01a2c224-c975-7aa1-9366-0b3cb0918f5c",
+      "originalTranslationSha256": "ddc1c8eb15a7f5b62127aa2e66f470ad2abf35623f4fec8055e46ee0120a428b",
+      "glossarySha256": "152d0b362f3bef0ea6e61a95de11640d403130448bb93f2c34eedaf05e504456",
+      "translationSha256": "c5615a7064d51245256d8cd2f8283c960d77e24ffeaeab6818039b7f73d79c52",
+      "package": "awaria-1.0-tr.zip",
+      "packageSha256": "dcb1b4f8e02f24718f0b22f74ec859a83ba41e952039350ec30d27ca0e087855",
+      "changedRows": [
+        "ch.json:21",
+        "ch.json:25",
+        "g.json:7",
+        "g.json:11",
+        "5.json:4",
+        "9.json:5",
+        "12.json:7"
+      ]
+    },
+    "zh-TW": {
+      "reviewer": "01a2c243-ed7d-79f1-b2da-c1a052fa01b4",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 117,
+          "planSha256": "7c14ca48c67f9d4897d15b08ad6c87a744b4d09c9034727b87ec10ac86a015a4",
+          "resultSha256": "e3459e00467dfd3455592521a720ac4cf4710d451d11960f1e7a593ba23dc212",
+          "targetSha256": "0df4221b0c9b62dd7236fbc604e3fd203095ede4233ea8ea2315e85736c2f161",
+          "requiredRows": 117,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "2af0a6bde0ac4e0739a77215bddbadc9dc72deab54686a62e140b1ccd91ffaa9",
+          "accepted": [
+            "12.json:10",
+            "4.json:5",
+            "5.json:3",
+            "8.json:3",
+            "8.json:4",
+            "9.json:5",
+            "ch.json:17",
+            "g.json:17",
+            "g.json:6",
+            "g.json:7"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 81,
+          "planSha256": "d1eae5bcd6b2b45350d95555c2bcbf10093b967f0cc95f021a77e8a36ec4d408",
+          "resultSha256": "857c6cd4a78bbd07f9beac7d63bdf4710ecc0de9a81cbf95989508ea74c41ce5",
+          "targetSha256": "29d49e7f7322fdc02674acb4bedb1f778623112fdff1e20dd09d93df578384c1",
+          "requiredRows": 124,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1399595,
+        "cached_input_tokens": 1330913,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7372,
+        "reasoning_output_tokens": 1968,
+        "total_tokens": 1406967
+      },
+      "author": "01a2c224-cb50-7a11-bddb-02354534d9c1",
+      "originalTranslationSha256": "0df4221b0c9b62dd7236fbc604e3fd203095ede4233ea8ea2315e85736c2f161",
+      "glossarySha256": "74ee89bc10dd49fb0cb61e1b95d75f70cbad32c22a60d2af8efcd5495ff334e5",
+      "translationSha256": "29d49e7f7322fdc02674acb4bedb1f778623112fdff1e20dd09d93df578384c1",
+      "package": "awaria-1.0-zh-TW.zip",
+      "packageSha256": "dcf8da0c6c46120ee18816850f313a06edb37b96e881cb2bdb66f50921b8fd06",
+      "changedRows": [
+        "ch.json:17",
+        "g.json:6",
+        "g.json:7",
+        "g.json:17",
+        "4.json:5",
+        "5.json:3",
+        "8.json:3",
+        "8.json:4",
+        "9.json:5",
+        "12.json:10"
+      ]
+    },
+    "it": {
+      "reviewer": "01a2c243-ec5b-73c2-aaa7-a5900b689310",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 116,
+          "planSha256": "b78a9cef9fdb064a7883a105543302984bf9ea2d17e0192aefea55ad02fe6383",
+          "resultSha256": "42866b85f17e88419f65915d651c65913b3b53094cdcb790078b0beac1994689",
+          "targetSha256": "54be036f7de75b985b9f9f80c94709a55566858eee6409c15388dd4f65703c24",
+          "requiredRows": 116,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "ea845796dff7d0a5ea840ce5ed927907e45d857e13f31eb74d906c5a17e1fb7d",
+          "accepted": [
+            "13.json:6",
+            "9.json:7",
+            "ch.json:19",
+            "ch.json:25",
+            "g.json:14",
+            "g.json:15",
+            "g.json:27",
+            "m.json:18"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 56,
+          "planSha256": "cf03362e8565eb7237f34b0db24674177ce2ef945cac19e6a759fe9e99bba26c",
+          "resultSha256": "41ec3a888d35f7b8c07de598034be6b4166dd78594dab8c22fcb5750d3de283f",
+          "targetSha256": "ca733f75a09e6056a200dc908e85e8f40df5ef783355bdb25d17bc0ada4b54db",
+          "requiredRows": 122,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "58f9cd5c5c143ac73ca9d7d6d49977eff0db2d3b111a24ffa35e3a18e73cb07f",
+          "accepted": [
+            "g.json:13"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 3,
+          "planSha256": "13c4db482e3015a4ea776aef21ebe68c8ee3e530cd2c0197b420a3f3ce014e1a",
+          "resultSha256": "96411c36aedfe0a4143d185c97e02e32d84d23c6116689e9286dce6275531bb8",
+          "targetSha256": "8d8b7762458bb284a0fbfc17fb9a565a2a971ff8870abae609445f2463b46c68",
+          "requiredRows": 122,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1774355,
+        "cached_input_tokens": 1705190,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8585,
+        "reasoning_output_tokens": 2729,
+        "total_tokens": 1782940
+      },
+      "author": "01a2c224-c979-7183-a02f-552442e56ca0",
+      "originalTranslationSha256": "54be036f7de75b985b9f9f80c94709a55566858eee6409c15388dd4f65703c24",
+      "glossarySha256": "85fcd050e3764156c7adab9c1735ef5298102b3706049fe17e51757db852bd50",
+      "translationSha256": "8d8b7762458bb284a0fbfc17fb9a565a2a971ff8870abae609445f2463b46c68",
+      "package": "awaria-1.0-it.zip",
+      "packageSha256": "38ab754816dd5be4ff4fe9d7eb5f1358e0996f1fcb451405e8f3da4352424695",
+      "changedRows": [
+        "m.json:18",
+        "ch.json:19",
+        "ch.json:25",
+        "g.json:13",
+        "g.json:14",
+        "g.json:15",
+        "g.json:27",
+        "9.json:7",
+        "13.json:6"
+      ]
+    },
+    "th": {
+      "reviewer": "01a2c243-ec9e-7e91-8cec-b731f649f561",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 106,
+          "planSha256": "f949c3eb7b69f962eb832691ebd925c5b82e286fcbc214553a0ccc7bbf985423",
+          "resultSha256": "655bda33fcb1f496145534e48d75ad25bccfd0edc03f8f245cf8f996d0b62754",
+          "targetSha256": "ad0aa6d9a6b9a2f98cd35b6f518e88d394ab047fed52286a705bbdb2f3dd69e0",
+          "requiredRows": 106,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "26ee4fd4a02bf3eba6643d9a3411e5f7ec799fc4ae986468d4286298b6f6669d",
+          "accepted": [
+            "11.json:4",
+            "13.json:10",
+            "13.json:12",
+            "6.json:4",
+            "8.json:6",
+            "9.json:6",
+            "ch.json:24",
+            "g.json:23"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 72,
+          "planSha256": "755645e0a512d9702632aadb948cd7a2e34282261835f9239a6b743f81438102",
+          "resultSha256": "1554d15ed76c4fb9ff9740f09538651e9ccea79de540cdac92459b689be059f0",
+          "targetSha256": "9f13ef8a9ec55f70e3c2dcac3f34f4a75e5411924392c480dbe0f71f2e7fda03",
+          "requiredRows": 112,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "361e885ad56f14e1aab79c5d321d7690a263713b248022d9122ad5376aa37362",
+          "accepted": [
+            "13.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 11,
+          "planSha256": "efd550f6e686f8e333f3bf0b01c46cb1f8677b34520da9c9cb6955162223ec31",
+          "resultSha256": "71824151a9f1184f65076c177441442b7a306fa9d2aa5338e59dfc6f08b56d13",
+          "targetSha256": "da9b00bbe9e55b365044c5a488be8e1a5ee570b54b8b3639a00007ee54119279",
+          "requiredRows": 112,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1718693,
+        "cached_input_tokens": 1647197,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7962,
+        "reasoning_output_tokens": 1394,
+        "total_tokens": 1726655
+      },
+      "author": "01a2c224-c9a4-7cd1-9c7d-4f31929f74cb",
+      "originalTranslationSha256": "ad0aa6d9a6b9a2f98cd35b6f518e88d394ab047fed52286a705bbdb2f3dd69e0",
+      "glossarySha256": "727a9be2f6ef7c64a3b81a852380135ef5e85e2da1bb75e6403d07b27d163bcc",
+      "translationSha256": "da9b00bbe9e55b365044c5a488be8e1a5ee570b54b8b3639a00007ee54119279",
+      "package": "awaria-1.0-th.zip",
+      "packageSha256": "bf12764c61c6539065b7f99390fc6dcfff91d4b50c75d2ba8130a71a91259d6c",
+      "changedRows": [
+        "ch.json:24",
+        "g.json:23",
+        "6.json:4",
+        "8.json:6",
+        "9.json:6",
+        "11.json:4",
+        "13.json:6",
+        "13.json:10",
+        "13.json:12"
+      ]
+    },
+    "vi": {
+      "reviewer": "01a2c243-ec7f-7222-9228-895ce72328a0",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 104,
+          "planSha256": "5117f0fa6161cafe731f76d7fde833f31136ead7670993940b30b73f527d0658",
+          "resultSha256": "df693feb32575ec90d70cc9b0d77178890c6fc83e7813025ea9a8ccdea53f1fd",
+          "targetSha256": "0d71501a8c036d3b6e6efe767a89fda3aa67d52b6cfb44c4ba836979ee26af3f",
+          "requiredRows": 104,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "0682540f12199b896f25cf35c4e1456369a777273fe0e09692174f732f113129",
+          "accepted": [
+            "10.json:5",
+            "12.json:10",
+            "4.json:5",
+            "9.json:10",
+            "9.json:8",
+            "g.json:11",
+            "g.json:12",
+            "g.json:18",
+            "g.json:26",
+            "m.json:54"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 74,
+          "planSha256": "9a3177ca041411e788f42ca6d0440751edf908d4df0317f1a4e48fe51eaf87ad",
+          "resultSha256": "692a61229f57b15f04e679740937c5a0e1cbc44f4c6a0c5016078582823e3f24",
+          "targetSha256": "ac0e3c836ae66538ba1bdbb2a0b54c2b97f0a43d75ce58f6bb4e7a064cfa1e26",
+          "requiredRows": 111,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1625397,
+        "cached_input_tokens": 1563574,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8787,
+        "reasoning_output_tokens": 2289,
+        "total_tokens": 1634184
+      },
+      "author": "01a2c224-cbf6-7473-b730-7859817872f1",
+      "originalTranslationSha256": "0d71501a8c036d3b6e6efe767a89fda3aa67d52b6cfb44c4ba836979ee26af3f",
+      "glossarySha256": "2c3839c46361527b361b15cf187948fc860b396ca51231a36cef1e9fc1238fd7",
+      "translationSha256": "ac0e3c836ae66538ba1bdbb2a0b54c2b97f0a43d75ce58f6bb4e7a064cfa1e26",
+      "package": "awaria-1.0-vi.zip",
+      "packageSha256": "c6d445d8f0abe0b4467554352b55f0cdbb1e4b73a95d50a3079e2fd6a6761630",
+      "changedRows": [
+        "m.json:54",
+        "g.json:11",
+        "g.json:12",
+        "g.json:18",
+        "g.json:26",
+        "4.json:5",
+        "9.json:8",
+        "9.json:10",
+        "10.json:5",
+        "12.json:10"
+      ]
+    },
+    "id": {
+      "reviewer": "01a2c243-ee12-7b52-8c42-26702d495feb",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 113,
+          "planSha256": "830111eedb440c5ba92c4315daacb27e4d71c291af590593d70ada80b0c160f6",
+          "resultSha256": "ae41be299272faf54eae375dfffe60406368313c578d10bd6d33d397b0c1f99e",
+          "targetSha256": "c0ba1146f4acca5423d42326eb893a894de02eeba2e219e85daec74533222585",
+          "requiredRows": 113,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "f5abd9f85ae8d177d754edf29029c98cc63f7a03379235149f44fbd924998482",
+          "accepted": [
+            "10.json:5",
+            "12.json:6",
+            "9.json:7",
+            "ch.json:15"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 49,
+          "planSha256": "17abd31971e6b127c26c670878e5576e0d02c00fff73a64d9e3092fbcc8a02f1",
+          "resultSha256": "fba855635106dd17aef4a52ae687b911272fbc6de30aad30ae543974b7ebba8d",
+          "targetSha256": "4a4de411d526b63d62ef364c8e3fd7a561670575a16017a737d0dff51d213ada",
+          "requiredRows": 121,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 883391,
+        "cached_input_tokens": 825952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5421,
+        "reasoning_output_tokens": 1843,
+        "total_tokens": 888812
+      },
+      "author": "01a2c224-cc2c-7760-8574-ee9a37d139f4",
+      "originalTranslationSha256": "c0ba1146f4acca5423d42326eb893a894de02eeba2e219e85daec74533222585",
+      "glossarySha256": "23ad7ceeb1533d243e0b57754f49172af40671205cc6e3b58a27087e2f5a63ce",
+      "translationSha256": "4a4de411d526b63d62ef364c8e3fd7a561670575a16017a737d0dff51d213ada",
+      "package": "awaria-1.0-id.zip",
+      "packageSha256": "4706c3cc57dc7f9b30bbe2f488a8596febb8edba2e0d7b4406abee0427bcc511",
+      "changedRows": [
+        "ch.json:15",
+        "9.json:7",
+        "10.json:5",
+        "12.json:6"
+      ]
+    },
+    "uk": {
+      "reviewer": "01a2c243-edfe-7a01-bec9-4c75440533a9",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 131,
+          "planSha256": "a50c130b97107b228398767245fd9205c01c7ab09c8d97a5a8c6531e42032a11",
+          "resultSha256": "64bfdb7d8844dc8e70bfc9e20dbad2d7c0abc360f507320bcfe539124ac6e2ab",
+          "targetSha256": "eff7a8b46a96bc0f4eaaa46e845b9975cb3df10e30bf4d92aafb9066c0ce9030",
+          "requiredRows": 131,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "def9eb35a5855c945f1f9dad5ea33b200e95df52c17e8c43ae81916db65b5be6",
+          "accepted": [
+            "12.json:5",
+            "12.json:9",
+            "5.json:2",
+            "8.json:6",
+            "g.json:15",
+            "g.json:16",
+            "g.json:17",
+            "g.json:18",
+            "g.json:19",
+            "g.json:21",
+            "g.json:22",
+            "g.json:23",
+            "g.json:24",
+            "g.json:25",
+            "g.json:26",
+            "g.json:27"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 43,
+          "planSha256": "ef3debf620ab96137c0f7831bee0c3e3d1e14be4fc5cbb83f5bb61d87dc21055",
+          "resultSha256": "3b02e3c8b86b0c80fa48ba3fc148619fa38f62246406678c88ad33633ea13d45",
+          "targetSha256": "53e188e31d23a2cf3701c78573a6b4f4779635ec69b8ab6b5e82be36968e17da",
+          "requiredRows": 132,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1315113,
+        "cached_input_tokens": 1254135,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8055,
+        "reasoning_output_tokens": 2850,
+        "total_tokens": 1323168
+      },
+      "author": "01a2c224-c983-7de0-9701-ffcf3a7ad76a",
+      "originalTranslationSha256": "eff7a8b46a96bc0f4eaaa46e845b9975cb3df10e30bf4d92aafb9066c0ce9030",
+      "glossarySha256": "aea4270f71b37343eae9151a34422c93ad8bf0581cdf9df712783a4817a383b5",
+      "translationSha256": "53e188e31d23a2cf3701c78573a6b4f4779635ec69b8ab6b5e82be36968e17da",
+      "package": "awaria-1.0-uk.zip",
+      "packageSha256": "ec42b49afb2f37a10049170123c45404d0e82a3894547ab3dc897f2f30b55e73",
+      "changedRows": [
+        "g.json:15",
+        "g.json:16",
+        "g.json:17",
+        "g.json:18",
+        "g.json:19",
+        "g.json:21",
+        "g.json:22",
+        "g.json:23",
+        "g.json:24",
+        "g.json:25",
+        "g.json:26",
+        "g.json:27",
+        "5.json:2",
+        "8.json:6",
+        "12.json:5",
+        "12.json:9"
+      ]
+    },
+    "ar": {
+      "reviewer": "01a2c246-0114-7250-89d7-5cbe033418f0",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 108,
+          "planSha256": "ab39b2c91fafba7c2b909a92ade0429ee4ba23aead61fd3a536036b447985f3e",
+          "resultSha256": "c47cb47a8829566eb436b00af61f16a48d26c7112df618f31853424240ac58c5",
+          "targetSha256": "aa6014158bccc184f8ede7a136b8aeeb7e304ab9273deb88653544bb00e6b842",
+          "requiredRows": 108,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "cdaa1799d75565191f51aaca6229e8f3f28d277e820350c92a860e1ee6544845",
+          "accepted": [
+            "12.json:8",
+            "5.json:4",
+            "9.json:6",
+            "9.json:7",
+            "ch.json:21"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 49,
+          "planSha256": "b7fbfe0cd5963dbb4b129be88b16876f5eea5cf0b9c8703d304fd4661a220b3e",
+          "resultSha256": "6947ef6c7baf1aadb0cb76fa55064e5f33a89baad6fd66bfe3922634a72d04ed",
+          "targetSha256": "c7a1382dd5b4151e7dcc189122b8741f3a08a7178a605eb76d699075e8d13c8a",
+          "requiredRows": 117,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1193127,
+        "cached_input_tokens": 1130728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6315,
+        "reasoning_output_tokens": 1715,
+        "total_tokens": 1199442
+      },
+      "author": "01a2c232-8129-7473-8b30-17b71b6d0ad7",
+      "originalTranslationSha256": "aa6014158bccc184f8ede7a136b8aeeb7e304ab9273deb88653544bb00e6b842",
+      "glossarySha256": "8674b7b180214dc6ebb60c0267e40997ab1b6b4baecd51862fd86849c5f1e5a2",
+      "translationSha256": "c7a1382dd5b4151e7dcc189122b8741f3a08a7178a605eb76d699075e8d13c8a",
+      "package": "awaria-1.0-ar.zip",
+      "packageSha256": "5efa178701ed660ab13d0d08dafa009ad0117e69689149cf0934bad0335d30a6",
+      "changedRows": [
+        "ch.json:21",
+        "5.json:4",
+        "9.json:6",
+        "9.json:7",
+        "12.json:8"
+      ]
+    },
+    "cs": {
+      "reviewer": "01a2c246-0bd4-7900-ad50-a089ef8b6fa1",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 112,
+          "planSha256": "5ece76c269f784d367d49d7d01c242ff3b23acea1db6c74384bd1b9d0c7c32c8",
+          "resultSha256": "b579966e3124656d60cc2c9de59b1b02f745e689486d948ace80c52e9bbef656",
+          "targetSha256": "be78cd5091d7bfaa95b2fb296c9770faacfc8eaa5c82c0fdcd0595ee9b938559",
+          "requiredRows": 112,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "4c9e228e256255758bb7cc888bc68c339f8a23b12e40eb0602d98485a82f5b31",
+          "accepted": [
+            "10.json:5",
+            "13.json:6",
+            "8.json:5",
+            "9.json:11",
+            "g.json:17"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 60,
+          "planSha256": "effc9a8e62ae1dfb082b45e984ef456a866017b0e12e06898283c304860fc4ac",
+          "resultSha256": "0cb9d694368a5fe0c3c41fe4cca1cb07de974d0dfeb41d842409c18f92696ba3",
+          "targetSha256": "b2260b7626f43c154acfdb82ecc53d9a8407034b184a554c25bc5207e3ff56bd",
+          "requiredRows": 120,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1633212,
+        "cached_input_tokens": 1564004,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5986,
+        "reasoning_output_tokens": 1785,
+        "total_tokens": 1639198
+      },
+      "author": "01a2c232-8191-7373-91ba-dc280eadd642",
+      "originalTranslationSha256": "be78cd5091d7bfaa95b2fb296c9770faacfc8eaa5c82c0fdcd0595ee9b938559",
+      "glossarySha256": "c93c443a4dd5567b2caa819e08bcb383a39cc1fdf5891043796c47d5c90040da",
+      "translationSha256": "b2260b7626f43c154acfdb82ecc53d9a8407034b184a554c25bc5207e3ff56bd",
+      "package": "awaria-1.0-cs.zip",
+      "packageSha256": "e20ed270098d65a17d709ab9b936f470fcfee210ffb034935aff577ba9ded4bb",
+      "changedRows": [
+        "g.json:17",
+        "8.json:5",
+        "9.json:11",
+        "10.json:5",
+        "13.json:6"
+      ]
+    },
+    "hu": {
+      "reviewer": "01a2c246-1a1e-7103-b6fc-142f925ef17c",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 103,
+          "planSha256": "8e21ca8564bdd90b16e5fd252468c28c87d74ec626a35ef664576ea4eff8b81f",
+          "resultSha256": "1e75751dd8b83f91c10e3df16cee0b37ee08d12d9e5f03e24c8654190df82bc0",
+          "targetSha256": "d9dc794facc2268974fc01231c362dec84671a3ddd0f1849499f26d4c1faaa6b",
+          "requiredRows": 103,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "ca93effff4480eb19fbe853635c4e86cc551ddbe2310f3c72f3477769b5779ef",
+          "accepted": [
+            "g.json:13",
+            "g.json:15"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 17,
+          "planSha256": "48d84e63b7656a5d5164aa095ee8ccd32fbc9e0802553269da367d65882a8139",
+          "resultSha256": "d06c08cb99ec037112517e3fe71ab7379f317b0115a61e6db8233976dba0655b",
+          "targetSha256": "55c0c90bf8dfc404f32a2178472d7f6c6e624cbeda85145c814339be1887b43a",
+          "requiredRows": 103,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1250824,
+        "cached_input_tokens": 1191374,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5089,
+        "reasoning_output_tokens": 1542,
+        "total_tokens": 1255913
+      },
+      "author": "01a2c232-8001-7502-a1ad-c859daef4f1a",
+      "originalTranslationSha256": "d9dc794facc2268974fc01231c362dec84671a3ddd0f1849499f26d4c1faaa6b",
+      "glossarySha256": "d4a68405b6bebef85151d24efa2937736963e77c528ec228d90bd62874fdb444",
+      "translationSha256": "55c0c90bf8dfc404f32a2178472d7f6c6e624cbeda85145c814339be1887b43a",
+      "package": "awaria-1.0-hu.zip",
+      "packageSha256": "63bfdfc54305c116e5231865ebdd436119d8798d015c06518d66cbeb0eaca637",
+      "changedRows": [
+        "g.json:13",
+        "g.json:15"
+      ]
+    },
+    "nl": {
+      "reviewer": "01a2c246-3a2a-7991-b1db-56a2d06c5c6e",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 103,
+          "planSha256": "07c1ce6b970153f46dd8cc15e239b8bfb3dc5eceb17643ef58f6774187904d1b",
+          "resultSha256": "e2136779050560b21913962c9937b5ac6113813b8452a6e1d0e4e54066de4061",
+          "targetSha256": "16bbf32ae13ac19495b65ba8fa2b7ddf0faa4bbc8fead6c74f3a930b95c103b7",
+          "requiredRows": 103,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "3a4bf7a5f203f8a2be7cf5de99a05a1d424b1529ebb3cb63c3ad226f321b7438",
+          "accepted": [
+            "13.json:6",
+            "6.json:4",
+            "9.json:10",
+            "9.json:7",
+            "g.json:15",
+            "g.json:19",
+            "g.json:26",
+            "g.json:3",
+            "g.json:4",
+            "m.json:51"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 49,
+          "planSha256": "8bfe9487941d843c34aa7555ee567a5a11faf4a7fccd3d0e2533469cda1eb4dd",
+          "resultSha256": "9d1a13fdd27139beba7de02c66b2036d60aa89610784a8892fbf52874da8cbf0",
+          "targetSha256": "f8cf1e28922707f2472d39411942b0ba0b6f7c5b4f23acb5340a37abde420daa",
+          "requiredRows": 110,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1622427,
+        "cached_input_tokens": 1556796,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5879,
+        "reasoning_output_tokens": 1340,
+        "total_tokens": 1628306
+      },
+      "author": "01a2c232-8193-77a2-ae21-942546e8dd8a",
+      "originalTranslationSha256": "16bbf32ae13ac19495b65ba8fa2b7ddf0faa4bbc8fead6c74f3a930b95c103b7",
+      "glossarySha256": "88a74dbeadc81779308a4b003f1fe1c036ed1696718f6c8763d41917afb65ddc",
+      "translationSha256": "f8cf1e28922707f2472d39411942b0ba0b6f7c5b4f23acb5340a37abde420daa",
+      "package": "awaria-1.0-nl.zip",
+      "packageSha256": "c1a0975f8cc0588ec3955e3fbea8e1f29210bbd9372e64513a5d5e49aeb1948a",
+      "changedRows": [
+        "m.json:51",
+        "g.json:3",
+        "g.json:4",
+        "g.json:15",
+        "g.json:19",
+        "g.json:26",
+        "6.json:4",
+        "9.json:7",
+        "9.json:10",
+        "13.json:6"
+      ]
+    },
+    "fa": {
+      "reviewer": "01a2c246-3a3d-7553-b37a-4b4d95558bcd",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 116,
+          "planSha256": "59e99ed9a5042705491e7f7083576b87ac426be4c885fc257216dbae4b6b58ef",
+          "resultSha256": "56e677fabd45751563a6e5ddbdb6469044f6afb2d6d77d827d2ea03354fca291",
+          "targetSha256": "e53c3a842d96c8cb0e07329f0cb2a30baa109c05a767ae2e36bb8cfd1ec6c07a",
+          "requiredRows": 116,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "35c1c9da2b25a87f0c05566c986c9242066f822b8ef1d59c866fa4ba10d2a670",
+          "accepted": [
+            "11.json:4",
+            "9.json:5",
+            "9.json:7",
+            "g.json:10",
+            "g.json:21"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 35,
+          "planSha256": "98487dd67e9f680c9a51b0bbfcff220199df8e24a72ca37496a8beb3f96ac7d8",
+          "resultSha256": "0dcb631ddd2859e71a62edbc0375def701211e990368c69e09d017cb8085f2ae",
+          "targetSha256": "c707ac3cb019676bd387967ade56a5c021ce4b7de6c3f8cc61cb6a3f07c82d1e",
+          "requiredRows": 119,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1461511,
+        "cached_input_tokens": 1400344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5569,
+        "reasoning_output_tokens": 1681,
+        "total_tokens": 1467080
+      },
+      "author": "01a2c232-812e-74f0-99cc-bb996fa9d8a1",
+      "originalTranslationSha256": "e53c3a842d96c8cb0e07329f0cb2a30baa109c05a767ae2e36bb8cfd1ec6c07a",
+      "glossarySha256": "4f516954a62d5f51cdf045dd60874e07c50d7501ab2b38a990a3c862072b5c6a",
+      "translationSha256": "c707ac3cb019676bd387967ade56a5c021ce4b7de6c3f8cc61cb6a3f07c82d1e",
+      "package": "awaria-1.0-fa.zip",
+      "packageSha256": "af44c78439cf9fe871073d5f2fa7d953f2a3b6cffa9bf97e37630d569c99e222",
+      "changedRows": [
+        "g.json:10",
+        "g.json:21",
+        "9.json:5",
+        "9.json:7",
+        "11.json:4"
+      ]
+    },
+    "ro": {
+      "reviewer": "01a2c246-44d7-74d2-b3bf-baee6d21b1f2",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 112,
+          "planSha256": "ea6daad0325f6c08aed197fea92fd9e474ca55c621684023c905e220353c1328",
+          "resultSha256": "0438f313189f85fa0d72004fc06692be074cf86d3fb27c8eca9eab75be2c278f",
+          "targetSha256": "1d3eeeddb1bbcc3f377197de79bd33d7d255720d28ea9c2253106a0ac864d4a0",
+          "requiredRows": 112,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "1d13c2056ea53bfa75c594732c0dbdcefba2676e51051acdf1b3551ab9ecc555",
+          "accepted": [
+            "11.json:4",
+            "12.json:4",
+            "13.json:12",
+            "13.json:6",
+            "7.json:2",
+            "g.json:11",
+            "g.json:12",
+            "g.json:15",
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 71,
+          "planSha256": "142ef3302eaa28fb9c7bcbb0146324a632952cb2968338cd84a6c2580f26b46c",
+          "resultSha256": "df1bc9915bd3aa59c82ac0745f8ef360fb868960ee0fdb41e53dee425a9d0de2",
+          "targetSha256": "b8669fbb5631fbc7b0cf5f85639899a5b67b92083c9cd165b30aff944f2373bc",
+          "requiredRows": 117,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1319583,
+        "cached_input_tokens": 1261227,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6608,
+        "reasoning_output_tokens": 1919,
+        "total_tokens": 1326191
+      },
+      "author": "01a2c232-8192-7860-8f0c-83d3a17a9114",
+      "originalTranslationSha256": "1d3eeeddb1bbcc3f377197de79bd33d7d255720d28ea9c2253106a0ac864d4a0",
+      "glossarySha256": "c14cc8af13337b82aaa4fd98ee7541c0e159d857298f12966f37c0b403b62b46",
+      "translationSha256": "b8669fbb5631fbc7b0cf5f85639899a5b67b92083c9cd165b30aff944f2373bc",
+      "package": "awaria-1.0-ro.zip",
+      "packageSha256": "46ffe1da2a04e53824489a7f00c5561773d54ba6672d8df835b64521c38cb790",
+      "changedRows": [
+        "g.json:6",
+        "g.json:11",
+        "g.json:12",
+        "g.json:15",
+        "7.json:2",
+        "11.json:4",
+        "12.json:4",
+        "13.json:6",
+        "13.json:12"
+      ]
+    },
+    "hi": {
+      "reviewer": "01a2c246-5453-7a13-9756-f609dedc7438",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 119,
+          "planSha256": "a3c72da1eba583bbf3f99f9e24774dfd0549350ea614b29e13afd116559314a8",
+          "resultSha256": "a503258832e1de407e5fe9ccff254f69bcc62fc6b87bcc5d33bf1dcbeae7317d",
+          "targetSha256": "412974170164348cc960e6fb9a61c46405eaa878605dfe47a65f30be67c314ec",
+          "requiredRows": 119,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "d7e6ada84dcd1facb95aa45963fe0c3f303299951b7d84bcd5bd503850df3be3",
+          "accepted": [
+            "12.json:9",
+            "6.json:3",
+            "9.json:3",
+            "ch.json:21",
+            "ch.json:24",
+            "g.json:12",
+            "g.json:13",
+            "g.json:2",
+            "g.json:6",
+            "g.json:9"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 66,
+          "planSha256": "4ff45ef0f519e6864bf6b5d9753e375bc90dc57b8e94fab1b36c7995298c8941",
+          "resultSha256": "7b57aad2fa647e3a041f332e11da73755f0fd875b4892bb6c37016f794f81e41",
+          "targetSha256": "db41747f27ae80c59e5a19c1f66a8cf533497f39cf892c639d7a411f1ffdc233",
+          "requiredRows": 126,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1727650,
+        "cached_input_tokens": 1661187,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9681,
+        "reasoning_output_tokens": 3490,
+        "total_tokens": 1737331
+      },
+      "author": "01a2c232-80d3-7290-a4c1-0824a5d22410",
+      "originalTranslationSha256": "412974170164348cc960e6fb9a61c46405eaa878605dfe47a65f30be67c314ec",
+      "glossarySha256": "8b7055e8dcc248214e3bda0e2ce0e7f708b6e17d3d99850cf77f85f841c71cb5",
+      "translationSha256": "db41747f27ae80c59e5a19c1f66a8cf533497f39cf892c639d7a411f1ffdc233",
+      "package": "awaria-1.0-hi.zip",
+      "packageSha256": "bd42ffc6ab0959264bb0f6847abad4f40c948ff436128f2b649bbea009025e8d",
+      "changedRows": [
+        "ch.json:21",
+        "ch.json:24",
+        "g.json:2",
+        "g.json:6",
+        "g.json:9",
+        "g.json:12",
+        "g.json:13",
+        "6.json:3",
+        "9.json:3",
+        "12.json:9"
+      ]
+    },
+    "fil": {
+      "reviewer": "01a2c246-5df3-7d40-9061-dfcbaece4659",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 114,
+          "planSha256": "5022584d686da2c6f406a92ff70c13f5af23646b5a67e295f575f5b3b4909e4f",
+          "resultSha256": "8c32a71a2d335fcb22776658550d36d6d6b8d40e2ad0ffa9894ec2f6020bb576",
+          "targetSha256": "068a47dc6588d5b18fba9b383eaba39d279cb7547a994497dd5298de5fcc2eb2",
+          "requiredRows": 114,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "63680bd4df318b08b5c400e2b99538741dab559d7259fea02f202463327f88c1",
+          "accepted": [
+            "10.json:4",
+            "11.json:5",
+            "13.json:6",
+            "5.json:4",
+            "9.json:7",
+            "ch.json:18",
+            "ch.json:24",
+            "g.json:11",
+            "g.json:17",
+            "g.json:23",
+            "g.json:8",
+            "m.json:43",
+            "m.json:55",
+            "m.json:56",
+            "m.json:57",
+            "m.json:58",
+            "m.json:59",
+            "m.json:60",
+            "m.json:61"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 86,
+          "planSha256": "17905cd5bb4f423fcbc3e63e9ecdf3c98521da8e1f8f6ef0737e8c2922f765b5",
+          "resultSha256": "0f62306159fa0df9d160c27bd2b228742bac6180a97a8d0ecf06efe41f708284",
+          "targetSha256": "f245b6baa5a1d3d2c9a6994f851187eff91ba62f3d03b006014b47645de329b4",
+          "requiredRows": 128,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "039018cc00a3512e295c8d0087c9bc428504f8b46ed963ac916ab6777854509d",
+          "accepted": [
+            "m.json:61"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 3,
+          "planSha256": "f902ae20d1b0436a12687fc7333e4e6ac5b94b49cb7a6d8d8627a397626e6b13",
+          "resultSha256": "45e320f0825584213321b2340457a3a287ecf1c5e6ae9555d0a4257ea75e3917",
+          "targetSha256": "4ff53d55a0d759a29689e5837e75e88c3aa57c72002a04916fe06e2926daf311",
+          "requiredRows": 128,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1959898,
+        "cached_input_tokens": 1880195,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8282,
+        "reasoning_output_tokens": 2100,
+        "total_tokens": 1968180
+      },
+      "author": "01a2c232-8127-76a3-bc8f-baeb74bf4809",
+      "originalTranslationSha256": "068a47dc6588d5b18fba9b383eaba39d279cb7547a994497dd5298de5fcc2eb2",
+      "glossarySha256": "0568d0d4e013195d731a34c51331b3dbbc315c3364006d965ef12e563055a644",
+      "translationSha256": "4ff53d55a0d759a29689e5837e75e88c3aa57c72002a04916fe06e2926daf311",
+      "package": "awaria-1.0-fil.zip",
+      "packageSha256": "fa032c0126cce3341f74674ddbb88348a17bfe6ef99ee49985207447e9dd3a9e",
+      "changedRows": [
+        "m.json:43",
+        "m.json:55",
+        "m.json:56",
+        "m.json:57",
+        "m.json:58",
+        "m.json:59",
+        "m.json:60",
+        "m.json:61",
+        "ch.json:18",
+        "ch.json:24",
+        "g.json:8",
+        "g.json:11",
+        "g.json:17",
+        "g.json:23",
+        "5.json:4",
+        "9.json:7",
+        "10.json:4",
+        "11.json:5",
+        "13.json:6"
+      ]
+    },
+    "el": {
+      "reviewer": "01a2c246-6f7b-78d0-bf6e-fe0d3c785ea7",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 96,
+          "planSha256": "b48d0e5ee606fcdc3980838ea0a8d2138e23b0f7f6ed2ee8af3fe415f8e530df",
+          "resultSha256": "4701fc3a9828e972398fe89ac75164e081d788576be9ffb62d893866cc80b01a",
+          "targetSha256": "9a84b1f9959d63a6fc7d9f77c65b05638e5fa9f12cef95357731ec47e6bae322",
+          "requiredRows": 96,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "b6fe78ad6362efdeacaf1c3a2bac992cb6a59941857bac1fe0940a3b2316036e",
+          "accepted": [
+            "12.json:10",
+            "g.json:11",
+            "g.json:23",
+            "g.json:4",
+            "g.json:5",
+            "g.json:9"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 47,
+          "planSha256": "03902366a94c57ae8272cde2c342e3ef537d09941fe3ea6a56acb3787b6a778f",
+          "resultSha256": "c9a42ddc53435dfad016cd33ecc537b415ab7c7be8260ccb0f54d27f53230190",
+          "targetSha256": "5061a53d0fe7983a1871b233656cad92d9fa06d06837a4383540573cfb4246c8",
+          "requiredRows": 100,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1610512,
+        "cached_input_tokens": 1542751,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7152,
+        "reasoning_output_tokens": 1759,
+        "total_tokens": 1617664
+      },
+      "author": "01a2c232-8279-7ce2-a982-0139e40f52b0",
+      "originalTranslationSha256": "9a84b1f9959d63a6fc7d9f77c65b05638e5fa9f12cef95357731ec47e6bae322",
+      "glossarySha256": "df460674cb42dc96cbbb550b8524fb698cec71e4d38f8ef65b98ee7ca45bc62a",
+      "translationSha256": "5061a53d0fe7983a1871b233656cad92d9fa06d06837a4383540573cfb4246c8",
+      "package": "awaria-1.0-el.zip",
+      "packageSha256": "7cf236b98874775fb532926777d75478f67eeb5fd24542235f0bbee9000b4634",
+      "changedRows": [
+        "g.json:4",
+        "g.json:5",
+        "g.json:9",
+        "g.json:11",
+        "g.json:23",
+        "12.json:10"
+      ]
+    },
+    "bg": {
+      "reviewer": "01a2c246-9e89-7e73-a9ac-7bf72be51fa4",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 124,
+          "planSha256": "e39ac7ad329815de85f115c277e225b9d19d60e9bf7e786904d1fb138094a846",
+          "resultSha256": "1f042bc253d2b6031593a433261eaa7925422ce7311a6c6b68b72720887e3436",
+          "targetSha256": "9bb91640089b9123f58864c09c06c0234f88e03551a17b95d15bf748282ba7f7",
+          "requiredRows": 124,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "77eea6f5a84c0ddb6bf1076ed38a7ee35ac9afd5ae206b6daad40a24c46a6b7c",
+          "accepted": [
+            "12.json:7",
+            "5.json:3",
+            "6.json:3",
+            "8.json:2",
+            "g.json:13",
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 50,
+          "planSha256": "dda58f604aeb8f6ccbe27b6b86cda629c678958216beab5b965ec6118ff58ed6",
+          "resultSha256": "fa2bb11c285a7f82be8e93fd359500bf18f5524fe6feeda35bb2897804f51a73",
+          "targetSha256": "d17a445f282f373b171e97f2c1fffe26ba1bfc5ca74dc013292aaace22a6d001",
+          "requiredRows": 130,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1656599,
+        "cached_input_tokens": 1590188,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7768,
+        "reasoning_output_tokens": 2694,
+        "total_tokens": 1664367
+      },
+      "author": "01a2c232-8191-70b2-bbe7-523f1f147ea7",
+      "originalTranslationSha256": "9bb91640089b9123f58864c09c06c0234f88e03551a17b95d15bf748282ba7f7",
+      "glossarySha256": "7492ec6d4dc2f88147f0ec60df785a3e9baa778b0eb37d0ddd7465aaae049b2c",
+      "translationSha256": "d17a445f282f373b171e97f2c1fffe26ba1bfc5ca74dc013292aaace22a6d001",
+      "package": "awaria-1.0-bg.zip",
+      "packageSha256": "4687b856b148a6bbe505e99a9def98d038578673ff636ed6e54dba46929edd74",
+      "changedRows": [
+        "g.json:6",
+        "g.json:13",
+        "5.json:3",
+        "6.json:3",
+        "8.json:2",
+        "12.json:7"
+      ]
+    },
+    "sr": {
+      "reviewer": "01a2c246-9faf-7162-83cd-d0d63adbaede",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 132,
+          "planSha256": "030f66b1ce43b2c2054656fce479d75a7901953ddcb5cc1263e03b696be8c61c",
+          "resultSha256": "82ce3a3c5dbbc25ccbdd57f965e5f70f5ec887dabbd7bd8c13477bfa70464f38",
+          "targetSha256": "1644c010ed9b1759a3cc75a7a367921dca527d1943e3ccca5d600e9779102e2c",
+          "requiredRows": 132,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "2b6b01080484608b15ca9d05cc9196dc811bbb94cb2181e84280967bf64d63f4",
+          "accepted": [
+            "10.json:5",
+            "12.json:6",
+            "ch.json:15",
+            "ch.json:19",
+            "ch.json:21",
+            "g.json:11",
+            "g.json:19",
+            "g.json:2"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 67,
+          "planSha256": "a5b357ec0fba3eaede9e0657e319a6402154a604eda9915cf02a35ce2b636efb",
+          "resultSha256": "9356b1794bc398eb4d5289aba15096fdf98a5322b23ddeb554793a2680567d6c",
+          "targetSha256": "8fa0b3daff83ccc0ee5e7bb651688937637248cf29c62733b3a1699d879e9485",
+          "requiredRows": 135,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1770065,
+        "cached_input_tokens": 1692687,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7934,
+        "reasoning_output_tokens": 2211,
+        "total_tokens": 1777999
+      },
+      "author": "01a2c232-8194-70c0-af31-07b3b4b4e475",
+      "originalTranslationSha256": "1644c010ed9b1759a3cc75a7a367921dca527d1943e3ccca5d600e9779102e2c",
+      "glossarySha256": "982fdf8024008be16d6fc7375e6908da87704ae3a2e0351c5c7e4897655e8536",
+      "translationSha256": "8fa0b3daff83ccc0ee5e7bb651688937637248cf29c62733b3a1699d879e9485",
+      "package": "awaria-1.0-sr.zip",
+      "packageSha256": "2717354d6f7fd89dc2fb7aee556beb9a4b1add18588742547559a1457b9d322a",
+      "changedRows": [
+        "ch.json:15",
+        "ch.json:19",
+        "ch.json:21",
+        "g.json:2",
+        "g.json:11",
+        "g.json:19",
+        "10.json:5",
+        "12.json:6"
+      ]
+    },
+    "sw": {
+      "reviewer": "01a2c246-eab8-7890-b00d-a836f7286288",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 117,
+          "planSha256": "4757035260c9d64647214c6bec08cd1907fd1ca184dd5ff91f20405e5f3764a9",
+          "resultSha256": "778e88525a35bf651e508518ab4dfdba60c7c17e2e8a5da53cff88e2eff035c2",
+          "targetSha256": "53a97fcb0deb4db811dd76ccd12987552545f1a43a75c1f61a035e60939e9617",
+          "requiredRows": 117,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "68bda4e1932d9df4398e4ee203571b4073ff3504a2ed79a8608e0d906f8543b3",
+          "accepted": [
+            "10.json:4",
+            "13.json:6",
+            "8.json:6",
+            "ch.json:22",
+            "ch.json:26",
+            "g.json:1",
+            "g.json:13",
+            "g.json:14",
+            "g.json:17",
+            "g.json:23",
+            "g.json:26",
+            "g.json:3",
+            "m.json:12",
+            "m.json:51",
+            "m.json:8"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 65,
+          "planSha256": "2db39097f4043600a2c567dd7c58ff96c382d46bab99a0c2584301ec8253623f",
+          "resultSha256": "66386475d4c8e483b754845959bf2ce0b8b5e5d2ba66d5b046e99c487c06494f",
+          "targetSha256": "dec6f2ec780c5bffb1b314cb348d2250f227ac90d4a91c8a0f54678f07bb9da3",
+          "requiredRows": 127,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "58f9cd5c5c143ac73ca9d7d6d49977eff0db2d3b111a24ffa35e3a18e73cb07f",
+          "accepted": [
+            "g.json:13"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 3,
+          "planSha256": "8476e154f8ede78edd180708cb279aa8669559250692ed5e642af34cb3b7f1f6",
+          "resultSha256": "960c7b5ee413c57a35a9ee536089c6198c093fd6a9d9db4d08a1b6a38106a31a",
+          "targetSha256": "76a7f13dda9058c0bf20c6659bb33900bdb8241e7ba4219b2a34c59aba65f072",
+          "requiredRows": 127,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 2018965,
+        "cached_input_tokens": 1943722,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11853,
+        "reasoning_output_tokens": 3080,
+        "total_tokens": 2030818
+      },
+      "author": "01a2c232-82c6-7190-a08a-2d1a59e5445f",
+      "originalTranslationSha256": "53a97fcb0deb4db811dd76ccd12987552545f1a43a75c1f61a035e60939e9617",
+      "glossarySha256": "e484201aef8b962fb4dd91660a845fc959fc4529957c887e29ea235254f22146",
+      "translationSha256": "76a7f13dda9058c0bf20c6659bb33900bdb8241e7ba4219b2a34c59aba65f072",
+      "package": "awaria-1.0-sw.zip",
+      "packageSha256": "efa77d9854044c062c21f02eca5ddd763cb3f383a4eddd5cf0ae96d442f8e370",
+      "changedRows": [
+        "m.json:8",
+        "m.json:12",
+        "m.json:51",
+        "ch.json:22",
+        "ch.json:26",
+        "g.json:1",
+        "g.json:3",
+        "g.json:13",
+        "g.json:14",
+        "g.json:17",
+        "g.json:23",
+        "g.json:26",
+        "8.json:6",
+        "10.json:4",
+        "13.json:6"
+      ]
+    },
+    "he": {
+      "reviewer": "01a2c247-0c47-7c02-a37e-438b52433548",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 107,
+          "planSha256": "7314a14414990744dbed744a95107608745c120a6c75489cdb271c6df5355bfe",
+          "resultSha256": "97f14165a1e0d3b6f5bd113b4f2a058eba028034ee63487bbe831222ccefaacd",
+          "targetSha256": "464a88f93802505778bd0325fb4106d1d1007856e8a9e3e15d1d6963d066c1d2",
+          "requiredRows": 107,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "c7da55a31fd466615f7ef4985e4b4151168b060465b4bfa8892786347f132f8c",
+          "accepted": [
+            "9.json:10",
+            "ch.json:24",
+            "g.json:11",
+            "g.json:13",
+            "g.json:2",
+            "g.json:26",
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 55,
+          "planSha256": "80bb14af2cab2bddaece097579fcce6765fd7f9d1657130276bb5cd01f782f85",
+          "resultSha256": "05a14aca7f992b53efd8461e347162ccc94dffe01fd221245be55e4be1af9c75",
+          "targetSha256": "ea778ddffe53f10e7346cc1cd0c58afaaad258d54763dd214a020567883d5edc",
+          "requiredRows": 108,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "d013eac935c3372632cf73c499346e1fae443743756f065f3b692a93fc6061a6",
+          "accepted": [
+            "g.json:6"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 3,
+          "readRows": 15,
+          "planSha256": "1aa1b37abf254059ecef2c47beaf7dfa478347fbba71b550efdda4fa581612f1",
+          "resultSha256": "8e3bacb3698fe9e60298a0f4612e272034cf68f8e66e004d921524f018f1b989",
+          "targetSha256": "df4b3bdc8ff2b656e09ffebdb56e7aa7e835535e3cddebddf55d7ce137d466be",
+          "requiredRows": 108,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 2314107,
+        "cached_input_tokens": 2240493,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9630,
+        "reasoning_output_tokens": 2641,
+        "total_tokens": 2323737
+      },
+      "author": "01a2c232-8314-7223-8be4-41c31d253ad3",
+      "originalTranslationSha256": "464a88f93802505778bd0325fb4106d1d1007856e8a9e3e15d1d6963d066c1d2",
+      "glossarySha256": "7a8fe7bdd6f04e7a6b2c835821efdfd7afa21113d197fa6c12cb8ecca1ca27ce",
+      "translationSha256": "df4b3bdc8ff2b656e09ffebdb56e7aa7e835535e3cddebddf55d7ce137d466be",
+      "package": "awaria-1.0-he.zip",
+      "packageSha256": "99605f620cc499e7c5eb50c77da696b00ecd9def70c0a77a6be4b224b83fd003",
+      "changedRows": [
+        "ch.json:24",
+        "g.json:2",
+        "g.json:6",
+        "g.json:11",
+        "g.json:13",
+        "g.json:26",
+        "9.json:10"
+      ]
+    },
+    "ru": {
+      "reviewer": "01a2c247-3b4b-7470-907d-d1794498a8ac",
+      "cycles": [
+        {
+          "cycle": 1,
+          "readRows": 140,
+          "planSha256": "7ada77e07f500e4d0bce50ea729c56f7711de0f4a8e00c0a8e1e98be9e1c3ec5",
+          "resultSha256": "e389191f62e9cb8f9dd99a779d846f7e878b6f5f9d2efd69463b1dc2871368cb",
+          "targetSha256": "02b1a4e018d3133a30b6a70d0c5900f2fb2671ee76dcd035f6ad877bddb95777",
+          "requiredRows": 140,
+          "mandatoryRows": 84,
+          "adjudicationSha256": "d4946a9a5ea1bc07245fea0983e8cec66ba76dbbb4b8b0c5ad36750e2fcc4029",
+          "accepted": [
+            "10.json:6",
+            "12.json:10",
+            "12.json:12",
+            "12.json:4",
+            "12.json:8",
+            "13.json:6",
+            "ch.json:17",
+            "g.json:15",
+            "g.json:16",
+            "g.json:17",
+            "g.json:18",
+            "g.json:19",
+            "g.json:21",
+            "g.json:22",
+            "g.json:23",
+            "g.json:24",
+            "g.json:25",
+            "g.json:26",
+            "g.json:4",
+            "g.json:5"
+          ],
+          "rejected": {}
+        },
+        {
+          "cycle": 2,
+          "readRows": 60,
+          "planSha256": "631d498ecf40227b1aa425f21c5deb36cc1aa3382e2bca8d2d5fdad1ddc3d38a",
+          "resultSha256": "f54d075de7dcc60855e773bd78986374e43dba3d5dee00265e884cc92239765d",
+          "targetSha256": "122c94670732294558c584f67988326ac5005995f21d2d5d2ac8cf37f83ffc65",
+          "requiredRows": 140,
+          "mandatoryRows": 84
+        }
+      ],
+      "usage": {
+        "input_tokens": 1671434,
+        "cached_input_tokens": 1603423,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10583,
+        "reasoning_output_tokens": 3577,
+        "total_tokens": 1682017
+      },
+      "author": "01a2c14b-cce6-7b40-8d9e-f3fdedeb9454",
+      "originalTranslationSha256": "02b1a4e018d3133a30b6a70d0c5900f2fb2671ee76dcd035f6ad877bddb95777",
+      "glossarySha256": "1240a169030223a5fc6b5df39b628e4cfe8c29b0cbe5d7bfc7f991604472462d",
+      "translationSha256": "122c94670732294558c584f67988326ac5005995f21d2d5d2ac8cf37f83ffc65",
+      "package": "awaria-1.0-ru.zip",
+      "packageSha256": "721a62bac3545d5e212f2736e524b8f2ba7e68d169cee58edb25aed47296238a",
+      "changedRows": [
+        "ch.json:17",
+        "g.json:4",
+        "g.json:5",
+        "g.json:15",
+        "g.json:16",
+        "g.json:17",
+        "g.json:18",
+        "g.json:19",
+        "g.json:21",
+        "g.json:22",
+        "g.json:23",
+        "g.json:24",
+        "g.json:25",
+        "g.json:26",
+        "10.json:6",
+        "12.json:4",
+        "12.json:8",
+        "12.json:10",
+        "12.json:12",
+        "13.json:6"
+      ]
+    }
+  }
+}
