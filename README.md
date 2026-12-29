@@ -31,3 +31,9 @@ To check or package one of them, pass its explicit code, for example
 
 The current editable text includes the independent review. See the
 [review and archive digests](review/independent.json) for all 29 languages.
+
+For Hindi, Arabic, Persian and Hebrew on the Windows itch.io build, use
+`dist/awaria-1.0-script-rendering/awaria-1.0-hi-rtl-windows.zip`. It includes
+the renderer patch and four native text ZIPs. See the
+[installation instructions](tools/script_rendering/INSTALL.ru.txt) and
+[verification](HANDOFF.md#hindi-and-right-to-left-rendering).

@@ -1,0 +1,16 @@
+Awaria Display font derivatives
+
+Awaria Deva Display is derived from Noto Sans Devanagari Regular.
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari).
+
+Awaria Hebr Display is derived from the Noto Sans Hebrew Medium face in Awaria 1.0.
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew).
+
+Awaria Arab Display is derived from the IBM Plex Sans Arabic Medium face in Awaria 1.0.
+Copyright 2019 IBM Corp. All rights reserved.
+Source family: https://github.com/IBM/plex.
+
+These three derivative fonts, including their display clusters, are licensed
+under the SIL Open Font License 1.1 included in this directory. The derivatives
+have distinct font family and PostScript names. The original Arabic and Hebrew
+inputs are read from the matching game asset when rebuilding.

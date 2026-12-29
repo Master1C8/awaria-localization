@@ -1,0 +1,136 @@
+{
+  "uploadId": 12467562,
+  "platform": "Windows itch.io",
+  "unityVersion": "2020.3.48f1",
+  "originalFiles": {
+    "Awaria_Data/sharedassets0.assets": "a4cca27a14d1361f47ba13e5d6a6c47d3eaaefd4d54b064245016ae987b70cf4",
+    "Awaria_Data/Managed/Unity.TextMeshPro.dll": "51ab30ddda915d09717b7fe789d7e7478d2c01a3b717fc1cbef92450f807a303"
+  },
+  "fileSha256": {
+    "renderer/Awaria_Data/sharedassets0.assets": "a5c14649c6c9378356ed7c2d5a2db39f058177493719bd027a3f593d23be7d2a",
+    "renderer/Awaria_Data/Managed/Unity.TextMeshPro.dll": "f6ffaf4c6360ca1591c43bdbbb3dd0f2496f4fed870a532ffdaa539cc09f69c5",
+    "renderer/Awaria_Data/Managed/Awaria.ScriptLayout.dll": "100e0df5979211406e2602a413259972fd07ecb2ea75d87179f4f67c45ee5577",
+    "languages/awaria-1.0-ar.zip": "5efa178701ed660ab13d0d08dafa009ad0117e69689149cf0934bad0335d30a6",
+    "languages/awaria-1.0-fa.zip": "af44c78439cf9fe871073d5f2fa7d953f2a3b6cffa9bf97e37630d569c99e222",
+    "languages/awaria-1.0-he.zip": "99605f620cc499e7c5eb50c77da696b00ecd9def70c0a77a6be4b224b83fd003",
+    "languages/awaria-1.0-hi.zip": "bd42ffc6ab0959264bb0f6847abad4f40c948ff436128f2b649bbea009025e8d",
+    "licenses/OFL-1.1.txt": "2fc8248c8a907cb845b1317c824b975109e4e4a89bc917810575c1fd1d11861f",
+    "licenses/NOTICES.txt": "7ce49408572443b1f67613f6c45c994982b59fb61f41446f29851d2ae50b54ca"
+  },
+  "shapingTests": {
+    "ar": {
+      "checkedRows": 201,
+      "shapedRows": 190,
+      "bidiRows": 190,
+      "mixedDirections": 38,
+      "wrappedLines": 439,
+      "translationSha256": "c7a1382dd5b4151e7dcc189122b8741f3a08a7178a605eb76d699075e8d13c8a"
+    },
+    "fa": {
+      "checkedRows": 201,
+      "shapedRows": 190,
+      "bidiRows": 190,
+      "mixedDirections": 37,
+      "wrappedLines": 467,
+      "translationSha256": "c707ac3cb019676bd387967ade56a5c021ce4b7de6c3f8cc61cb6a3f07c82d1e"
+    },
+    "he": {
+      "checkedRows": 201,
+      "shapedRows": 190,
+      "bidiRows": 190,
+      "mixedDirections": 38,
+      "wrappedLines": 422,
+      "translationSha256": "df4b3bdc8ff2b656e09ffebdb56e7aa7e835535e3cddebddf55d7ce137d466be"
+    },
+    "hi": {
+      "checkedRows": 201,
+      "shapedRows": 190,
+      "bidiRows": 0,
+      "mixedDirections": 0,
+      "wrappedLines": 0,
+      "translationSha256": "db41747f27ae80c59e5a19c1f66a8cf533497f39cf892c639d7a411f1ffdc233"
+    }
+  },
+  "missingVisibleGlyphs": {
+    "zh": 0,
+    "es": 0,
+    "es-419": 0,
+    "pt-BR": 0,
+    "ja": 0,
+    "de": 0,
+    "ko": 0,
+    "fr": 0,
+    "tr": 0,
+    "zh-TW": 0,
+    "it": 0,
+    "th": 0,
+    "vi": 0,
+    "id": 0,
+    "uk": 0,
+    "ar": 0,
+    "cs": 0,
+    "hu": 0,
+    "nl": 0,
+    "fa": 0,
+    "ro": 0,
+    "hi": 0,
+    "fil": 0,
+    "el": 0,
+    "bg": 0,
+    "sr": 0,
+    "sw": 0,
+    "he": 0,
+    "ru": 0
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "archiveSha256": "5ed71681ff7f70aac1946bc8a44099560a2452aa432c0200b4460e1c55384af2",
+  "embeddedShapeMapSha256": "1f3d0a2f9ba2351a551d40d431a4b275401352efb5ce4762e528fb3e731c1eab",
+  "fontInputs": {
+    "Arab": {
+      "sourceSha256": "5f220108d9fc890453e157cda6d5ed4936e2ccd62fab3b16f06ea34c7975d0ed",
+      "generatedFontSha256": "09c844207f7d4e38a7faac15cc919668ec048d46bc370b61b9b5c9ef69a5769b",
+      "objectIds": {
+        "font": 887,
+        "atlas": 888,
+        "material": 889,
+        "tmp": 890
+      },
+      "runs": 2288,
+      "displayGlyphs": 371
+    },
+    "Hebr": {
+      "sourceSha256": "9b6a40b44217932d5856c3611c2b6eed528941e653d76ebbec48dd4077e03f1c",
+      "generatedFontSha256": "ec5fd9a833dc3eb40b51dcc5bac117b85a8dae03d2dce367390ee7538fe0160c",
+      "objectIds": {
+        "font": 891,
+        "atlas": 892,
+        "material": 893,
+        "tmp": 894
+      },
+      "runs": 1139,
+      "displayGlyphs": 79
+    },
+    "Deva": {
+      "sourceSha256": "4e3c66638958c3e2ab5d37f47a8deb89fffeb7be9985c665a519bbc7ba762313",
+      "generatedFontSha256": "76419d03843ece648bfc6df9bdb8d9031c99e6e551b7097a95d07f2238b3cd9e",
+      "objectIds": {
+        "font": 895,
+        "atlas": 896,
+        "material": 897,
+        "tmp": 898
+      },
+      "runs": 974,
+      "displayGlyphs": 431
+    }
+  },
+  "preservedUnityObjects": 885,
+  "reviewedArchiveSha256": "17293577fafe0a3facdb7429c496aba8e847c22ad32fc89c437f1796a21ca69c",
+  "artifact": "dist/awaria-1.0-script-rendering/awaria-1.0-hi-rtl-windows.zip",
+  "checksBoundary": "Static Unity asset and managed IL read-back; .NET 8 + ICU 79 layout tests on macOS. Game and visual checks not run.",
+  "packagedTmpMethods": {
+    "preserved": 1601,
+    "patched": 4,
+    "addedBufferAccessor": 1
+  }
+}

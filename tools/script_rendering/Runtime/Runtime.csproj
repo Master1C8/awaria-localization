@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Awaria.ScriptLayout</AssemblyName>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.TextMeshPro" HintPath="$(UnityManaged)/Unity.TextMeshPro.dll" Private="false"/>
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(UnityManaged)/UnityEngine.CoreModule.dll" Private="false"/>
+    <Reference Include="UnityEngine.UI" HintPath="$(UnityManaged)/UnityEngine.UI.dll" Private="false"/>
+    <Reference Include="UnityEngine.UIModule" HintPath="$(UnityManaged)/UnityEngine.UIModule.dll" Private="false"/>
+    <EmbeddedResource Include="$(ShapeMap)" LogicalName="shape-map.bin"/>
+  </ItemGroup>
+</Project>

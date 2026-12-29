@@ -156,3 +156,46 @@ python -B tools/audit_fonts.py \
   "$HOME/Desktop/SiteForMods/outputs/glossary-source-evidence/awaria/unity-scenes" \
   dist/font-audit/stock dist/awaria-1.0-29-reviewed.zip review/font-audit.json
 ```
+
+## Hindi and right-to-left rendering
+
+The Windows itch.io build now has a Noto Sans Devanagari fallback. The
+Arabic and Persian display faces derive from the stock IBM Plex Sans Arabic
+face. Hebrew uses a derivative of the stock Noto Sans Hebrew face. The
+bundle includes the SIL OFL and the font notices.
+
+HarfBuzz compiles contextual glyphs and mark positions for the reviewed
+text. The TextMesh Pro adapter uses them in its display buffer while
+preserving the game's logical text. ICU orders and mirrors each wrapped
+RTL line. The renderer requires the ICU API provided by Windows 10 version
+1903 and later. [Microsoft ICU documentation](https://learn.microsoft.com/en-us/windows/win32/intl/international-components-for-unicode--icu-)
+
+The verified bundle is
+`dist/awaria-1.0-script-rendering/awaria-1.0-hi-rtl-windows.zip`. Select one
+of the four included locale ZIPs and follow
+[`INSTALL.ru.txt`](tools/script_rendering/INSTALL.ru.txt). All four locale
+ZIPs match the independent editorial delivery byte for byte.
+
+Static checks reopened the generated fallback assets, validated all 29
+locales' visible characters and confirmed Hindi coverage of all 106
+required characters. Separate .NET and ICU checks exercised all 190
+editable rows per affected locale, including punctuation, mixed Latin and
+digit runs, and simulated wrapped-line boundaries. The TMP patch was read
+back from the generated assembly. The actual Windows game, installation
+and visual layout checks remain unrun. The Steam build remains outside
+this test.
+
+Rebuild with the reviewed Windows inputs listed in
+[`review/font-audit.json`](review/font-audit.json), .NET 8 and `uv`. The
+offline checks on Apple Silicon use Homebrew ICU 79. The packaged Windows
+assembly uses the Windows ICU library.
+
+```sh
+bash tools/script_rendering/build.sh \
+  dist/font-audit/stock \
+  "$HOME/Desktop/SiteForMods/outputs/glossary-source-evidence/awaria/unity-scenes" \
+  dist/awaria-1.0-29-reviewed.zip dist/awaria-1.0-script-rendering-rebuild
+```
+
+The [delivery receipt](review/script-rendering.json) pins the ZIP, renderer
+files, font inputs and tested corpus.
