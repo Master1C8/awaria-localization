@@ -121,3 +121,38 @@ The normal package command rebuilt all 29 archives byte for byte. Static
 checks cover all 201 slots and 16 files per locale, protected values,
 delimiters and the native encoding. Installation, runtime and visual checks
 remain unrun. The game, engine and installer were never started during review.
+
+## Stock font audit
+
+The audited renderer is TextMesh Pro in the Windows itch.io Awaria 1.0
+build, upload `12467562`, Unity `2020.3.48f1`. All 29 exact reviewed ZIPs
+were checked against the stock atlas rectangles and the outlines in the
+embedded dynamic font faces. The audit covers 2,502 serialized TMP text
+components in 14 scenes using Xolonium and Sturkopf.
+
+Twenty-eight locales have all required visible glyphs in the reachable
+font assets. Russian needs 110 distinct visible characters, with 107 in
+Xolonium and three in the dynamic CJK fallback. Hindi is missing 58
+Devanagari characters across all 190 editable rows. Both TMP font paths
+show the same missing glyphs.
+
+All serialized TMP text components have RTL mode off. The Arabic,
+Persian and Hebrew fonts contain the required visible glyphs, and the
+packages contain 38 mixed-direction rows in each of those languages.
+Offline HarfBuzz probes exercise joining and positioning on the embedded
+faces. In-game direction, joining, mark placement, dynamic atlas
+generation and layout remain unverified. The font test ran without
+launching the game, and the Steam build remains outside its scope.
+
+The source digests and per-locale results are in
+[`review/font-audit.json`](review/font-audit.json). The full list of
+missing characters and affected row IDs is in
+`dist/font-audit/coverage.json`. To reproduce the static audit with the
+pinned Windows inputs, use Python 3.12 with UnityPy 1.25.4,
+TypeTreeGeneratorAPI 0.0.10 and fontTools 4.69.1.
+
+```sh
+python -B tools/audit_fonts.py \
+  "$HOME/Desktop/SiteForMods/outputs/glossary-source-evidence/awaria/unity-scenes" \
+  dist/font-audit/stock dist/awaria-1.0-29-reviewed.zip review/font-audit.json
+```
