@@ -6,6 +6,23 @@ Delivery scope: native `local/` replacement. The owner requested
 static preparation with no game launch. The loader reads a single active
 `local/` directory.
 
+## Multilingual screenshots
+
+The [complete screenshot ZIP](dist/screenshots-all/awaria-31-languages-186-screenshots.zip)
+contains 31 language folders, including original English and official Polish.
+Each folder contains two gameplay frames, the main menu, settings, and two
+cutscenes. All screenshots are native 1280 × 720 Unity captures. The Russian
+set matches its separately verified delivery below.
+
+The settings layout checks covered sound, music, resolution and fullscreen
+in every locale. Twenty-five labels changed across fourteen locale sources.
+The Bulgarian dash prompt was also shortened to fit the gameplay HUD.
+The RTL renderer keeps the native left edge when right-aligning to a narrow
+control would clip the text. The revised [Hindi and RTL package](dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip)
+contains the renderer used for those frames. Capture ran on the Windows itch.io
+build in CrossOver. The [gallery receipt](review/all-screenshots.json) records
+settings measurements, artifact hashes and verification coverage.
+
 ## Current Russian settings delivery
 
 December 30, 2026. The native settings menu uses a fixed value column. Three

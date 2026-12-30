@@ -131,7 +131,9 @@ public static class LayoutAdapter
             float cursor = chars[first].origin;
             bool dropdownCaption = owner.GetComponentInParent<TMP_Dropdown>()?.captionText == owner;
             if (owner.horizontalAlignment == HorizontalAlignmentOptions.Left && !dropdownCaption)
-                cursor = owner.rectTransform.rect.xMax - owner.margin.z - width;
+                // Some native menu fields extend beyond their rectangles. Preserve their
+                // original left edge if right-aligning would move text off that edge.
+                cursor = Mathf.Max(cursor, owner.rectTransform.rect.xMax - owner.margin.z - width);
             foreach (int index in order)
             {
                 ref var ch = ref chars[first + index];

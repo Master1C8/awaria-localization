@@ -1,0 +1,3743 @@
+{
+  "game": "Awaria",
+  "version": "1.0",
+  "build": "Windows itch.io upload 12467562",
+  "platform": "CrossOver on macOS",
+  "scope": "29 project localizations, original English, and official Polish",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "localeCount": 31,
+  "frameCount": 186,
+  "archive": "dist/screenshots-all/awaria-31-languages-186-screenshots.zip",
+  "archiveSha256": "04defb704b61dac1f25fcc7db20456f9f60d82216a0ece52b6e429652d3d8648",
+  "rendererArchive": "dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip",
+  "rendererArchiveSha256": "127c30531df7c9810f314a51a9f47a31e76976c3c038e242f66133b0c89c2e3e",
+  "sequentialCapture": true,
+  "rtlClippingRegression": {
+    "locale": "ar",
+    "headingLeftXBefore": 0,
+    "headingLeftXAfter": 95
+  },
+  "media": "Native PNGs from the isolated player. Audio payload omitted.",
+  "verification": "Runtime state, localized text, gameplay movement, settings geometry, cutscene lines, frame dimensions and PNG/ZIP integrity checked. Individual human visual review of the entire gallery remains pending.",
+  "editorial": "Targeted menu wording updates. Independent diff review of those settings labels remains pending.",
+  "locales": {
+    "en": {
+      "input": {
+        "source": "itch-windows",
+        "packageSha256": null,
+        "native": {
+          "m.json": "432b3a5b145340ef020151bafdf57350a73e40ab0f2037fe03ff19a9a60cdc43",
+          "ch.json": "95907515337cc9bd003d039d9ccbaed8837f4eb520044b28064873d1fd28f119",
+          "g.json": "53852d5a735091221734f47eb7423ae53915f4be815a9e8240a2b51f8a06c987",
+          "1.json": "dfa54ff6a43c914d2031106881b585109480eb65a5369748606ce7a50b23e056",
+          "2.json": "377aa72427fdf94ba314fdf75e273ffcaf48f0621d0a7757b5a01c9f59efcfb1",
+          "3.json": "77cdb1756572a7233bda3b92d70a895cc63d4a44102aa9486c5d1cca7ebcdbc9",
+          "4.json": "3b41b318fe4bdae91b6ab25b98cd703265ad3bd6e215ff448614a364711c5366",
+          "5.json": "0f1caf30a5c7f2308ba72ce2f72d42e8b60258190ec74c5213c584a569602ba2",
+          "6.json": "8ba587b8c0185ccd59ad8e0b306397b07e5d6b176d632d342c81d14f4eb6565c",
+          "7.json": "49ac3cc55ba1e378a217846b9dff6a19a4383762ecb2e27a077e1f173c22a7ea",
+          "8.json": "436f419e034eb49033d9ffc469b9e5d32f16ae46098841f161c9a0cb45d29232",
+          "9.json": "c3e01eccf75dfc8e65f20277740fbf2afbc783e87d8aa6e0ca805fa8b433fa4f",
+          "10.json": "48abcb0dba0ac5f574bef428de7a5dcea9260051d798f86af7bec83cb5d9e59f",
+          "11.json": "ead3581232d81a8d13fea4750a7c24e9785226898b225a7c65dd73950a32542f",
+          "12.json": "0cd8a759848a49530ff60ac1bb55822d7239591aa951399b51e0bf5fd2863016",
+          "13.json": "4cd975b8dc108a2c5e8d5c6a494ae6a4b96e4c167dea1237f18d5939868c6f0f"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 55.1,
+          "fit": true
+        },
+        "11": {
+          "gap": 65.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 134.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 137.0,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 96,
+        "titleRight": 591,
+        "rowGaps": [
+          58,
+          68,
+          138,
+          140
+        ]
+      },
+      "movement": {
+        "10": 3.13,
+        "8": 2.13
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "en/en-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "e0e29bc3d6321968fcfb11e948d2c5e88f4dd7b25054cac06fdbaff7e13f777e"
+        },
+        {
+          "file": "en/en-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "b4212c947cc823c681ae00fc9891d9b3b59813645684ccf1fe7ecd3ee08870e5"
+        },
+        {
+          "file": "en/en-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "1d904fb20fd96d8086f154c5dcc44f347aa9f51a141575eff9749107ccba1511"
+        },
+        {
+          "file": "en/en-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "69d35f531d47ef0fdd3adfaa86df94e57e289aaa92c044a0fe72a55a2bb4b1f4"
+        },
+        {
+          "file": "en/en-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "46a344d2b96d9ace84b844703f4160d3ae10489f16c05d5a823bb4d11ce8897e"
+        },
+        {
+          "file": "en/en-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "4a7fd45ee25f56c2e8882f73a654b85f68f52c57bd7d9cabcef68ed54b30b5ad"
+        }
+      ]
+    },
+    "pl": {
+      "input": {
+        "source": "official-polish",
+        "packageSha256": null,
+        "native": {
+          "m.json": "704440f3d832134241b3098f7e91354674fc68f3dddb783348111dddb609fb76",
+          "ch.json": "c1d89b4bf1f46b3c594ab1328ff88cea7ec82a892b680a64e5b1c9401a486424",
+          "g.json": "c09e88b083fe1b391e1fa12f9b658f69161899a89063317960fd1b53dc2fa733",
+          "1.json": "988b18f3bdf8395743f7295c52216a2f159c549fdc5aa5c21d30a69b91176ae8",
+          "2.json": "36e8678a25ab195652066db306c95ef930a67704df09e16c2bc2f210e5479dce",
+          "3.json": "2dfdae8550493312d57aebe13394ecee7949861fe85b8d479bb09df62ffbfdf6",
+          "4.json": "bc64011fd81c67def17867e9e51d1a635b175713b193222ed09293400674a562",
+          "5.json": "805cd449b4b2f0a5c1b765f3dc3c9b959ee02cf72263ea2e054fe985a48ed7f8",
+          "6.json": "cb61d80010194d8750efce7eb5ba8565661004014115cdc2a35b20486678eb78",
+          "7.json": "9b6e5a3a788f6e6b52dd9b9a0225d4e933516f0aef7f88620a5639399e5ac0b5",
+          "8.json": "133eb14a5e3732a6869360f83935602b568d635995f7be7b231b85217b736569",
+          "9.json": "6784952ff34cff3a0b45c43a6fff13f8f249422acbcec14a191ab6dfba9ff263",
+          "10.json": "d4bceacb774527dabb2c1bbb030769712497ffac117446956c1eddb66938a066",
+          "11.json": "4d4ec8e864819e2d8b1e155424ba0175ed26208f82e3f2554918018a66aa886e",
+          "12.json": "84a1113a8b00481f910a9e54ca7f2f80b350790513852dec61618eb8b194910d",
+          "13.json": "1eb3884ef6c144708e6ea245a4cf7ca3de9a52f93ea8c07be16b1bf5ffd3d72d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 193.4,
+          "fit": true
+        },
+        "11": {
+          "gap": 182.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 65.2,
+          "fit": true
+        },
+        "13": {
+          "gap": 99.1,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 734,
+        "rowGaps": [
+          197,
+          185,
+          68,
+          102
+        ]
+      },
+      "movement": {
+        "10": 2.81,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "pl/pl-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "3778a52577d9d6c40b9068fabee55ec0bd20b77e92e6ff24756e0cf7e7bee2e5"
+        },
+        {
+          "file": "pl/pl-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "1bb9470ba7b3055992b60dac2f5696ab1f04532f0c9a1b480735c997c0e16125"
+        },
+        {
+          "file": "pl/pl-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "05e626673feccea6859da905b8706b4e9aba7a5f8160bc43ed35469b993e5f60"
+        },
+        {
+          "file": "pl/pl-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "8ccbcde5ef306a0241837dc4ab1380afb2f6a158a03d901e4962fac5449d8778"
+        },
+        {
+          "file": "pl/pl-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "db96fbd4378f25f5bd79f10e6aae1f58db6b634e38d09d446caf0d0f88d13fdd"
+        },
+        {
+          "file": "pl/pl-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "5e4d086aba9edb37f17011db1ac866d803b73422f3ff2a67095082f6518c52e4"
+        }
+      ]
+    },
+    "zh": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "103bd5b0789b17dbbef8e6788c0b3b7cb7e3bf15ea4b8ce1124b9ebb0844a8a2",
+        "native": {
+          "m.json": "ea9099b306df38ddd4032f99bb958be3f279eac9bee3bd7e50475e28f808e7ec",
+          "ch.json": "3d417564dbbe2c84a141ec4beeb3a1a2f9661dfc01a01078fcb1509037419268",
+          "g.json": "445c5ba10fed72ed2f968570d33086b84445386700d614400b11c885300ebc93",
+          "1.json": "c7bdbe1c9d5dc5d2d9abae9d5661f1148aa9496b67ee868c955d7fe1e479dbbe",
+          "2.json": "a01928b409a7c5daa4ee05a410d49b37a9bf7edcb53b006917099ed244ad90b7",
+          "3.json": "b6d991695cf2de9f59858ff0ac89df5421c3fda1cc6bf7dab9b641c9ce213c8a",
+          "4.json": "ad353506ea9a42ea66df54c5a3154f97078dfb31ee70d7e9730f9ae262edbd45",
+          "5.json": "19ef3bff56575f8567bf8116888cdb32e62362b186dea12a8243a840c10ccbc1",
+          "6.json": "7fb1121651f95a4a7155bdb9458e58cad044a023a7274a918194917bcb9d9a62",
+          "7.json": "feac6ca91af43bb50aa0788a15f4cb1da19724a4c38be3c04be69d9d58378cf5",
+          "8.json": "fc4777d513986517426e10e155a92a06eeee540ebe4802ee8792d0c3eb319503",
+          "9.json": "c217b3e09cebdb1bf19a12fd64ea33c5f91e0ad2d04b2d290865970870b581e0",
+          "10.json": "edb705107853c04c174b619c43af9cd45350b17739746a96b3f70893102056c3",
+          "11.json": "59e871c4e664a06aedcd779d0f4d98aeae5e6723b6abdac16727fc1128d6b2c7",
+          "12.json": "01a192e002483440775aad283f405f21597e26b0bbbab1eafd10aef0c63aa4f8",
+          "13.json": "07a2c7104a169861a4b67bf76a399a86e0b393725f83930995e58984700336c0"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 186.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 186.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 226.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 261.2,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 95,
+        "titleRight": 264,
+        "rowGaps": [
+          190,
+          190,
+          230,
+          265
+        ]
+      },
+      "movement": {
+        "10": 2.95,
+        "8": 2.28
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "zh/zh-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "f8bab7be8d1b5ec528cc679cf032ec6bc58a90868c2e0710f8aa1649dc0e8bb8"
+        },
+        {
+          "file": "zh/zh-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "91c7885fce93756076d502b4d27fda20377535902b7c0b375961a954246ee114"
+        },
+        {
+          "file": "zh/zh-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "a2864a44a784fdaab6056a56c0d73a83237e5f7b8b3f81b896556444ef679953"
+        },
+        {
+          "file": "zh/zh-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "be1f4688f9b82473a7d3ad9b365c36ba117c0985236ebe58664ad8b200a5cbfb"
+        },
+        {
+          "file": "zh/zh-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "a7f1765f2789a48d3e04bfd0afbc67fdb94fd556dc811add11584a229478c1f7"
+        },
+        {
+          "file": "zh/zh-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "a5ce5beb81fed540492e14c454d36731ec1356f2a50cde7756cbb336d22a30df"
+        }
+      ]
+    },
+    "es": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volumen de efectos",
+            "after": "Efectos"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Volumen de música",
+            "after": "Música"
+          },
+          {
+            "id": "m.json:13",
+            "before": "Pantalla completa",
+            "after": "Pant. completa"
+          }
+        ],
+        "sourceBeforeSha256": "d99f9d10b1f9ff2271f6053a4e5ddbcf7faff802b8cbe41d953921fbe79b252b",
+        "sourceSha256": "2a3fa2547d7d1d3a2727f96493828245a9b510d1305471b35b034f59a4002c74",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-es.zip",
+        "packageSha256": "eba7c076ca0a2980a376198054bbbca5206e881fba870ab5df2b49b0f2196b85",
+        "native": {
+          "m.json": "729c0a89c83fd46b8c4efae26cd0a3333fa79f2858c55b303e4a03e2eae04ed9",
+          "ch.json": "3f2c365b1b6ee18a74d8650c0d64cb089b5d2f43b595f86f3e366e3cfd8f5bef",
+          "g.json": "c439fd7fa435beba56beee49df0b8f604996885c01abf2292c3926fa66c93c56",
+          "1.json": "5dfab80a826a3ab6c186c7318dc1086a539f1d87950e4129a0f18ac4b1705b59",
+          "2.json": "52763c3bc93764992d70d812addbb294241901b4bf237b3a5ceb6fa0c1deebd4",
+          "3.json": "935891adea3b96157893e74d57e6c67b1c858af28caa875ff1e0e5188b00686d",
+          "4.json": "4a0353396b346553edc8b7012ea09a3dc8aeaffd7ad218a0dda7967493cee7f6",
+          "5.json": "7e5553b3d15d9f115861d2afd77ea7266a9235f2e1da3a6185c25fd372b227f2",
+          "6.json": "be74c340a80bb456eced4ef9c732beb7f600d9ea11b602e048fb1f9f434753b4",
+          "7.json": "0ff5ada15d9e4c2c6a623c6a9c7fe9ddabefa6cef31fa2aea43390778ed08793",
+          "8.json": "53d09ae140a74d555417d1bd24f231143bf4db6c352db2a67a0e50160b35449d",
+          "9.json": "2d06fbf81cb2aa6433fa0e662133c200869743342414924c69b17b88bbe9613b",
+          "10.json": "dba7d7b31cd210baa267df48a46cf3db9d4ad1ad95ef66b2baeee8d902bb3f09",
+          "11.json": "2fd548e3ab20cd5d1af64c1180f83823664c147edd0990ac2e8786d3f28f6fea",
+          "12.json": "79072d68c2db52261c87310822610b06cc4ccd76e623b968a1d950d8841864f0",
+          "13.json": "46c8a050083dac388cee97157ed45e212fde06115850a997baedca93395ca4d3"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 185.5,
+          "fit": true
+        },
+        "11": {
+          "gap": 197.0,
+          "fit": true
+        },
+        "12": {
+          "gap": 128.2,
+          "fit": true
+        },
+        "13": {
+          "gap": 48.1,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 93,
+        "titleRight": 562,
+        "rowGaps": [
+          188,
+          200,
+          131,
+          51
+        ]
+      },
+      "movement": {
+        "10": 2.83,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "es/es-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "74f1e6027bbfa5008b5ff321022bf6c7fabaf54c6e93bbddb874963767f444c9"
+        },
+        {
+          "file": "es/es-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "360e5c72914c08515a6b887ec3baf00f7140dee57a0b67bb7e76e8f16cf572d1"
+        },
+        {
+          "file": "es/es-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "e2b81aa7fade6289b984aa4484d0d95dec16e174ade74c00b5be908c75878ee0"
+        },
+        {
+          "file": "es/es-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "fbb80f1619bed6d74a97da979a63e9d313081ed236bdeeb425d13817e2d9abf6"
+        },
+        {
+          "file": "es/es-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "e3a3489f0f29e2901993865499a36415a7f1245e90dc2f615de36ddfc83faefb"
+        },
+        {
+          "file": "es/es-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "94c47b002cf8904a951571c08d93fd49a045df37cf3964fa9ada1c4eef88fe8a"
+        }
+      ]
+    },
+    "es-419": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volumen de sonido",
+            "after": "Sonido"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Volumen de música",
+            "after": "Música"
+          },
+          {
+            "id": "m.json:13",
+            "before": "Pantalla completa",
+            "after": "Pant. completa"
+          }
+        ],
+        "sourceBeforeSha256": "10a31be7d71ad18fe2964f4aa7758322dd0792319e05fc36070d9952f305c11a",
+        "sourceSha256": "5440b9bbbf126066eab15c6a0218fbf9cca6cfe27c31bb66fb63221a44f2b6ae",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-es-419.zip",
+        "packageSha256": "b68993c62f5cc931f488628ab4bb5380551755f9a0710bda52d2b821705c6303",
+        "native": {
+          "m.json": "3fe0e44c7ae2fdf007353768adfc90d295f788a333b8a50bed0db8d8a3ff795b",
+          "ch.json": "a4759b8e4eafcd2f73722e4c6146c8d920c4025e5bde414a0c5d59619e2a1b57",
+          "g.json": "f89c7a5184778d070199be075fb79e40e56e86691daba15ce6eeb7b1c07bc5db",
+          "1.json": "9fa62d250ceb147032137011cdf86b8881864994c09b5f1c2b7d12a5f6a8b09b",
+          "2.json": "588e5b6b6544bb56b96829425df18708c5ecf6d29d0eb376f2911fc1c4497522",
+          "3.json": "6662cb9ea708b7ca0358579ac2cd3539175f3fb854adf28cc27e7ec5d92d2c60",
+          "4.json": "14e83c4f207eba721bc3f43d166d8628e08b3d2ce534fd0c397b0496ad8e19dc",
+          "5.json": "8676713e60724b6377f628213e844683cd7e6c297d3870521cc22b9628c15789",
+          "6.json": "037eb413afcc3579463cb89ab66e2e08fd9793b936630732106e51648f60d9ba",
+          "7.json": "1c9d274adddfa55f6e8d5cf82565c9d468aae2aece1ae54a1464ac608ac9618f",
+          "8.json": "d3cfc6d9b6b6810df1cb1df6eb20ba47f1dad5d7221046afa7ebcd798ad09645",
+          "9.json": "176b03a6b2976fc628b289f670f5b7269bb9975691cb6c0de2a9ae19bdd1db18",
+          "10.json": "ebe6c5814c94336528b242a6912440d3a284fcfeae342c1911417d1b72599589",
+          "11.json": "6891ed5ecc8482fc6c1af5fae2f86ab6eba7cec7241ff1225c9e0f4507ceb525",
+          "12.json": "697bf94b96dbf52fe1db500d11615148340916c30b2325f20367b74c587562f4",
+          "13.json": "e18b5e3d8ec74c7f984bf8bcf8038ff87345e887ff98563e33a83874492d4335"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 199.9,
+          "fit": true
+        },
+        "11": {
+          "gap": 197.0,
+          "fit": true
+        },
+        "12": {
+          "gap": 128.2,
+          "fit": true
+        },
+        "13": {
+          "gap": 48.1,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 907,
+        "rowGaps": [
+          203,
+          200,
+          131,
+          51
+        ]
+      },
+      "movement": {
+        "10": 2.98,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "es-419/es-419-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "b83a89db5fd89da9844d94868e9c3c40a0b90ad3d9c2bd442b4588841abc20ae"
+        },
+        {
+          "file": "es-419/es-419-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "f9cf4f3b6919d6ad9bf5e5790a083c5a087ee2b726926b1e130745bce1c0d080"
+        },
+        {
+          "file": "es-419/es-419-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "54311290679d2256d47e3464db8ecf08e48dbc0d930a019bc470c61a6bdd9e9b"
+        },
+        {
+          "file": "es-419/es-419-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "7ac66d27f01e4cacc5b592a63b259f4b6d6d000a18f4ed96907d177c64b3f1ee"
+        },
+        {
+          "file": "es-419/es-419-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "a4958ad0218db02088842b0d70da89ba985a1d73735cb515b65d7ee303c00d9d"
+        },
+        {
+          "file": "es-419/es-419-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "fa3aa255a0d51c4ce2ae4a11608969cbe011ab70c835ef55c87259a6ceac56be"
+        }
+      ]
+    },
+    "pt-BR": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volume dos efeitos",
+            "after": "Efeitos"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Volume da música",
+            "after": "Música"
+          }
+        ],
+        "sourceBeforeSha256": "96e11c1facf554f023d2493f85483f6b9a5b97fa2db1639eefac9482674bf966",
+        "sourceSha256": "05a67f11c9c8122e07db5ba22d0498749f62e21b0967972e69f0a43bc805f9c0",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-pt-BR.zip",
+        "packageSha256": "ef955f08be8af0a35b83ec4fffe687ec34f7acbaf69dae5b988f3f2137e7ea8b",
+        "native": {
+          "m.json": "dc3de54a475d409824cbfa6c1d71c8a074cbcdac45e84bc943d0d397ec42da7f",
+          "ch.json": "7d9c83cca17c331a170c4cc59dc3271886d8deeefd450e6ce5b46d94509ebb79",
+          "g.json": "3640fe0a49bc2ea0a8160e2460ce327b6fa3d48bd145b86d656f8860f40b47fb",
+          "1.json": "84c8113a8b3d8930a950ac6e61f86968c6a8df88ea1c9dc7866f017b5f293483",
+          "2.json": "f068bc1ce1476da8388f0ff8d353432b4ffd56b63375d3a536cda82a8ca04fb8",
+          "3.json": "f7fa2d70d6bdac48b5e81b24232138f5df0950f9f84f9aa88c88cfa1491f18db",
+          "4.json": "4d36e6d1f60a13e1f31128914b5967bcf487394e3f81b82715ac6a067530cd40",
+          "5.json": "656557a2cd1722b414deec07fad887eabe57c9ebf8200b340145be7bc22c1ef4",
+          "6.json": "6234e41fcbb12bd63c7765fa5ee7f43167bf78c7d39147aefb8988b317db6582",
+          "7.json": "b8c61f2ce5f58b9ab88518b09699142335e5404d1fa5ab8c44eaa8ad163f6f28",
+          "8.json": "fcecaa97ff5856b97752b78b1d461d525d333ebf53699a0de33cc1d7187b6623",
+          "9.json": "38cc134a3607858fdc3a913928cd5568ac0f22d8e5478d1a70ba268e77fb0879",
+          "10.json": "c501001394693d0655930a1ef00410362bc0d72a43a8abf46aad153eec9bc5c8",
+          "11.json": "b57baa17044b18ec35ac48ceff0926e4b9cb1a733e65b8e4c9321b9916d96ef0",
+          "12.json": "fb07f8289736ec4ad56a9601568131d79ec6444b414c9cb77cd6e3cadfedf68e",
+          "13.json": "5e5c13f10c38e5d1be3d9f8b34e7f031888d5b86c04a08be8a50b6360466b184"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 197.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 197.0,
+          "fit": true
+        },
+        "12": {
+          "gap": 138.7,
+          "fit": true
+        },
+        "13": {
+          "gap": 138.5,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 943,
+        "rowGaps": [
+          200,
+          200,
+          142,
+          142
+        ]
+      },
+      "movement": {
+        "10": 3.17,
+        "8": 2.35
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "pt-BR/pt-BR-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "ac4fb193151d4539b4358d7feb3542389d183a667fff6590551254b27bedb771"
+        },
+        {
+          "file": "pt-BR/pt-BR-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "39fe19d2c186024d495165324f7097db4e4f044a6000a3b79e898500f4718be9"
+        },
+        {
+          "file": "pt-BR/pt-BR-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "7401de34a202d78e7b0c0ebdf35179da22225e36e2a45369dd3e8be0c19135aa"
+        },
+        {
+          "file": "pt-BR/pt-BR-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "17ad4cd6d22801b28c32e00034c37b9d26f74445f9415af8e373ffcc724e547e"
+        },
+        {
+          "file": "pt-BR/pt-BR-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "19eb32198ff989f937152e280e08780269352d235daa6c62dddb6416855d1e29"
+        },
+        {
+          "file": "pt-BR/pt-BR-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "32c621e4aa1b429937dafac908d9bdd7bc24c777848a889c6ea88869cc88635c"
+        }
+      ]
+    },
+    "ja": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "e0e2d97c05675edf8db7cecaa9bb1bdc90eec3a15619067973d6b7a65defbf0d",
+        "native": {
+          "m.json": "72fdbe8fbcc0d5e85b96805d077fd43b56c47e66d363e8424b2b3def838857b6",
+          "ch.json": "613fb05d338ef02447c4743eccf81154389aa712058ce6da03388a5dcecc877e",
+          "g.json": "627ce0719d15cdd3cc9b9f20f5f434aec77eb965df3a56f49a8911d9723d8b39",
+          "1.json": "fe37636a3550c7f460a78fc7bd93481042afa047618a319ff100643228d57f0c",
+          "2.json": "e52b326940f6c15973ab0df09c244427e5f10a24692d5ce462d7f5480654085a",
+          "3.json": "ce7e638fe8f92244469022bda64bb02a97a49b4fe0b69bd4919adc974a253b6b",
+          "4.json": "5ea80cb33557dc8e1f2f01a4df9b4738272b063604dfce7b6f381b299a76aa47",
+          "5.json": "d6eeadb4b9942c19fdf1910e15d158b78e38809a5d17eec1a6b5b539c81c2f31",
+          "6.json": "61899c028d2e0cacd3cf8f05184d28736c704e99517aa67a7373ec7e4a07b244",
+          "7.json": "4c92f368496b73668e3f506e386aa7fe217fb4c5ba3b0b391b97966a33c23e9d",
+          "8.json": "86e4869933fb1e0f3297ca324817967002a5dbbfa22aebcffc6f80e975903fad",
+          "9.json": "c814a3f3b1ac42b3dd90499f44363a527f934ab06f290ff47c5d38f8d58bd86b",
+          "10.json": "c5fba8a778d435a56bb9c06725b311e5f9b38e1e1e46407e724eb334a6b8eaf3",
+          "11.json": "dd4986aa8bb1af5243942c13426c08829e6a898450f620a7378c057ae5909556",
+          "12.json": "837879bb1e8b252279ca1a242a6c3076888b3323427d85dd7459223865cf0ba9",
+          "13.json": "214cea982dad2ee8c5422f7ca34f76b08a4a2e3ca79073e68009db4d59f413e2"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 114.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 150.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 225.9,
+          "fit": true
+        },
+        "13": {
+          "gap": 79.8,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 94,
+        "titleRight": 263,
+        "rowGaps": [
+          118,
+          154,
+          230,
+          84
+        ]
+      },
+      "movement": {
+        "10": 2.8,
+        "8": 2.28
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "ja/ja-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "10f3f502758974c2a331a5ab0b20621f390829b4e0c1fb4e24cbcf86832170ac"
+        },
+        {
+          "file": "ja/ja-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "c339102dbd3a5bfd8da84b34c96dd453af561cd373fc02c29feb2d17fce796fe"
+        },
+        {
+          "file": "ja/ja-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "a4d8cdf89b8d796e3315c569a3f17ae7d4137c01dc8eac9f2f1dc7175252d6cd"
+        },
+        {
+          "file": "ja/ja-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "34529405931958820156306c46c797e4acadffe59b7860d19a60224c599ade99"
+        },
+        {
+          "file": "ja/ja-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "61e7f207d061d005efd110a75e045b9a8be1553f3d37cef126f82db21b13eb46"
+        },
+        {
+          "file": "ja/ja-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "9c87b5d145336d7c2f351079440f7d928f8edc366bbc680d43b576224593d10d"
+        }
+      ]
+    },
+    "de": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "79f5d952351c99771d546120bac8834404c6b3e5bf44b695e79c66896c7ee929",
+        "native": {
+          "m.json": "7bcfdf319f10209e30f6563681bdde2f9a0f906141505cc8a6a8f2c5672fd1d7",
+          "ch.json": "4f44afc6a331ae852726186c6c0616a8c7f2509e64c02fe589872c34e1d94ecd",
+          "g.json": "60893d9eacf48b70acc8d41e22652429e321b980a66a90a8dafbd33838c06c91",
+          "1.json": "cecec3899e1e8d3448e2b6c9aad01887a4c7681b48deb2ca09dc14f8af29304c",
+          "2.json": "dbaf60455b26b00284f7a35cb009a24dbaf161d640ee63f7b4cb97ed10c40b8e",
+          "3.json": "136b35af81b9f8081a8201215e94b23b5fe7926c293870d574ec9ee47625608a",
+          "4.json": "cd4e0ba483c48953d82acc6e8dabbc1c255b46f6d162d44255c0de825d98c672",
+          "5.json": "1f8703ed0cd8966aca30fce6fd04615f18a705430d24ec1033f11b560f8493a5",
+          "6.json": "213e301a688dd6a48cd5f3e61c0ee74ce564959882eb4c4f05e1e68c103671ea",
+          "7.json": "125dbf5d5d62ede1017252c02481af401ce52fb323916e07de65747c3af7c054",
+          "8.json": "131f0184c40789c34312e2b80f5b1262e06a9298ce3b5abc80113086bdaf9beb",
+          "9.json": "b2a1b4a21c0d50cfa22c91d97825a7d2598a0b336774c089c6286e2f0dcab7cf",
+          "10.json": "d156cbc96d42ce15ec22f72b4e6c05716f4218f471a595e82c9fe73c802b9edf",
+          "11.json": "acf759de9fd22139423f17c97a86cf2ea50ee2a2e5dcdb9244f8b3a9ffb9dc71",
+          "12.json": "304214482099b3221165687d1b5d441b1824a39679935a7a2a32d91bdb19024b",
+          "13.json": "5682203cdaef30e746b0f279075903884b3be20e222d3dbf369ba7d26c6a048d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 26.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 29.9,
+          "fit": true
+        },
+        "12": {
+          "gap": 142.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 192.3,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 928,
+        "rowGaps": [
+          29,
+          33,
+          145,
+          195
+        ]
+      },
+      "movement": {
+        "10": 2.96,
+        "8": 2.26
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 3,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "de/de-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "6b4b8646309a99421dfbead4fd3d1f6e9189d9a60e14a3e102226b8a72939556"
+        },
+        {
+          "file": "de/de-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "a0afc68e12ca9077cad50065d5f53a91f9932b7aef06022797429b01879a9d9c"
+        },
+        {
+          "file": "de/de-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "121c2c75a8c52ccb6e0b3691956d087ab5b359463ea36a5655b74314171a1d88"
+        },
+        {
+          "file": "de/de-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "f9c6ba37715dccdecf5d8cf0f992d3cc80f2715e4b49739b36bcc0d724b53744"
+        },
+        {
+          "file": "de/de-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "494a92bd14431c8dca37c8a9580c287bde7831a0fea2e96f18d4a2db8e2f3248"
+        },
+        {
+          "file": "de/de-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "76f59b945417d84765a418379a717632d92b4ce4b202688bff219257e20699cc"
+        }
+      ]
+    },
+    "ko": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "325258a506b0128ff98d2dea15e715d3a5cdf9fc2de5f75892ac6f815a02e7d9",
+        "native": {
+          "m.json": "048f54bdf5a0ce9c8369247ea6c51aef42222f2dcff779df2d7d3abf9aa1790e",
+          "ch.json": "2f8529f7bf07a4a26f4c4c9edc362b911013d9c7edf2b9a9fdbe42b84f0f66fd",
+          "g.json": "631942c145798fc2ddfce3664e5be9bc4eb6f0963a20f41176b88612c5c3efe8",
+          "1.json": "9e6544fc4f51cbb5a9e981291107952edec253c15ccca7d0103542c4dc38bf6a",
+          "2.json": "cf7f90939866276b9bdd666d528c7b6e8d707dc9f691c6f71af8b392a1cfc19b",
+          "3.json": "7777368bfc311adfb00452ea56a219922ab8b57bb885bda544c091cb03ccf135",
+          "4.json": "30a7768e7962df0fb357face7ae39489cd3c7da35186b0f0f1eb900b2befe03b",
+          "5.json": "8a93d3d0c3da0b0e3354adb7b68c6b0e95a54ea515945db666ce36cf28ea6c1d",
+          "6.json": "8713454f7f2d0aaec28117e55a073b9baf30278e2bc85eb3c38db57ef88efb05",
+          "7.json": "33c55cfe29018aa08e2ec7fd4fb8cfa3c784f32a25653af18e278133f6d55e01",
+          "8.json": "38f9833718f502bc8924da851193bac20c1c9b9253f564bcd74761245aa0897c",
+          "9.json": "ec1c0ad5153ed2ad3f7bce8c5971715dd895936d95d31ce0a7ead563c3508908",
+          "10.json": "022b53d9bb2e5a6126844927c366dacd709031d9c33d951b9d297ea8fb08dd6f",
+          "11.json": "ce22b660e7502ae92564ead74ca389d3b8a39186e36291a78b45754803e2844d",
+          "12.json": "51886a297a5549cd6ae7eee78d13447b9110035dc1ada25b1948d673493e8f32",
+          "13.json": "15a8a6a4c165afe165148b86501cd161d8cfced5ee213d732d4e3632fbe25f14"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 153.0,
+          "fit": true
+        },
+        "11": {
+          "gap": 186.1,
+          "fit": true
+        },
+        "12": {
+          "gap": 234.9,
+          "fit": true
+        },
+        "13": {
+          "gap": 187.7,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 96,
+        "titleRight": 242,
+        "rowGaps": [
+          156,
+          189,
+          197,
+          192
+        ]
+      },
+      "movement": {
+        "10": 3.01,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "ko/ko-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "3935a2d11a131ca79f599cdb7766588333cca08af9f3ab971dd6ced5fe65fb99"
+        },
+        {
+          "file": "ko/ko-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "3a0682c65bf38370482471f79da831198093e656c5dd532152ea6bc1e82fac6a"
+        },
+        {
+          "file": "ko/ko-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "43f0a51e02b3cc9296572e739f67f152965962e9264720b62ae8b20fc4974e55"
+        },
+        {
+          "file": "ko/ko-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "38ee91f88ffb25e7d74fc077364c4bd7e2dfda1323fb8ce83bafcf9e7377b000"
+        },
+        {
+          "file": "ko/ko-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "cc4f15e7d26040813b26df63dd46a7f39c059e44c0f31272f09ad4f683790209"
+        },
+        {
+          "file": "ko/ko-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "78c83f19b077d9d9b4129d999dbf7ec7f167009d8384acf37a31a0cb8d915e26"
+        }
+      ]
+    },
+    "fr": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volume des effets sonores",
+            "after": "Effets sonores"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Volume de la musique",
+            "after": "Musique"
+          }
+        ],
+        "sourceBeforeSha256": "5f8e1228eae643f528d8a27fb0b7473e6e1becdf151b2f44fea031a1744a1f81",
+        "sourceSha256": "7d64a233b5be54643369a7b1bc57fe17de9f14a1dc5108e84351152ca3d91fe2",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-fr.zip",
+        "packageSha256": "900b77b83670ca84c93ae1e7c823524c76ba6192be94a5308deda1dc46e30468",
+        "native": {
+          "m.json": "c4c8943b9eb861c38f7267ad6535b4f23129d7a525d062ca1ba45d403ff301a6",
+          "ch.json": "087167cc04a519bd0d3682391b3940d3c9834146cd22bac49cc3869fd52d0442",
+          "g.json": "32152ce93a7feeaad979f5f44b5d65bbbfbc73fae3d9ab002ed6fba511ba8cef",
+          "1.json": "2e7985efd683a1e668399fd73fabe27438572a98423bbf4fad11a27a633ea97f",
+          "2.json": "ff6eae8f0ebdacd76182cf00640c50cd9610114bc76805922be7a2bbbc0b68cb",
+          "3.json": "fa401b36200bad6dec5c40d4448c0fa9004ad88399131338395d3c3aa3988da5",
+          "4.json": "7f286fb5401949dc182acd3f89428bfb79bc86d00e9b6a79eaf56e3ad3a28d53",
+          "5.json": "ce1b05e6ea87408253e70268fa92c05a8fad11d0731bb5123c95739bd7aa6dec",
+          "6.json": "82cfc81e01c4aad5548003d7d1c4ceb69acf1362c9d2e642379e428189d10e5c",
+          "7.json": "6bfcd3bcac8503f6081e3ce809a41423d79217f98b7237a819ab9b884628f607",
+          "8.json": "dfd1c89fbdd7fb5ff12afb455fdf84f9c0169c216f8fce46729f5fb59d07ab24",
+          "9.json": "118093f4057fde11cb9f140272936aa2a61de9b04030813fea5658f738a79b68",
+          "10.json": "04ba229fd6f3ee69ea30cda590b6bd943c9e0be5c843bfa9b8005515262a3743",
+          "11.json": "fe8a1c4a16c9f65735627fae3396132567eaec38b497ce22d0a53627c550dfb1",
+          "12.json": "d99be53fe60f1db83864e2db3a9e88946e679ef2fd2f5dd03c31db6f1ec49ef2",
+          "13.json": "1dbe16c0474e5950cdcf0eb427648566b443d5b5270a173e7804a8b05900f4eb"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 52.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 170.3,
+          "fit": true
+        },
+        "12": {
+          "gap": 134.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 122.3,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 791,
+        "rowGaps": [
+          55,
+          173,
+          138,
+          126
+        ]
+      },
+      "movement": {
+        "10": 2.86,
+        "8": 2.29
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "fr/fr-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "8b45f07738c861f04836c13405b4b954ada7a21e68174f46fce937b8477db6ae"
+        },
+        {
+          "file": "fr/fr-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "7117a12d834664f3e2d0e8b6d2532193cbcc18969a24c9a3206248c777712c71"
+        },
+        {
+          "file": "fr/fr-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "647eca63c1d74f2c31ae92a283286da90151c68f3239b293393f4f8d56caa40a"
+        },
+        {
+          "file": "fr/fr-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "6b4615f4a15656c5cd2aa97777be7929031e4bc367406309d976bf8289c47615"
+        },
+        {
+          "file": "fr/fr-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "0730afb34c4cb26f882989145f16132c14db0aa090f797b753a570ade8154af3"
+        },
+        {
+          "file": "fr/fr-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "d8c7ef0c507ffa848abb1b446a7a892bd24cc6ca6cc95b76604262ed38054f98"
+        }
+      ]
+    },
+    "tr": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "dcb1b4f8e02f24718f0b22f74ec859a83ba41e952039350ec30d27ca0e087855",
+        "native": {
+          "m.json": "22cbc1ca1f80d02e87daa8734df69d2f7e386c24bff0a1cb881a11f93385d1bb",
+          "ch.json": "5f60618d9c39c856330eac4759670be8ab19e13cab48054376d9ba55d5e3ea59",
+          "g.json": "00b3102d531a72b3f482f496e83c2b3e958a13832bbd3669d1a31058bc4f439b",
+          "1.json": "f266936e2aac55aa402d16dacdc72a4c852a6671c33ee127b59b3590c2219154",
+          "2.json": "84877c703f969cd6f4a7251d2bdebb1ded02dd3a142b443b2b3ab01509c435e6",
+          "3.json": "20c3871b77617a699930885248829bb79e773a489e2c6a9a156992a0307fcb7b",
+          "4.json": "12775dd83efe632d874a69bc5babc0bef1c141ceee76375dec514437d112d510",
+          "5.json": "1902415d5f6fc1abcd0c45dbf14fe43e5bc9d417b51680bddb1490a7ca30382e",
+          "6.json": "713695da66a261e47653dc81ff8f16a3099e36ab0d0a024d91c2cb00f6c4ea60",
+          "7.json": "e3606044c98fb7123aa32737a2645f3782afa0cd69ba60e33418b0bde4da1fdb",
+          "8.json": "5da5a54cd97c4aed7fb9240a7bbf49bbab6a571c4e6262b6d1fed2738640d516",
+          "9.json": "7dd66263e40228e55cc4260c08eea42300a846655896a2f0d2ba0875fcc9b2e3",
+          "10.json": "f84b94816bbef8deb5e26284aa3114f5c2bfbeff9935898bea15040552952255",
+          "11.json": "2d00c2510d5fa78fb320c9238c2f3d7f428c13e69640e45516c22e3f5fc45812",
+          "12.json": "7e34b60425497317f9d043ed199e1708d2effc19e2f4685f3d2fe728d4e97778",
+          "13.json": "0610e31557e8e4097de5d7eb9103d89735c454ec2d04b34d3b9da2acbf027e9d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 118.8,
+          "fit": true
+        },
+        "11": {
+          "gap": 77.8,
+          "fit": true
+        },
+        "12": {
+          "gap": 120.7,
+          "fit": true
+        },
+        "13": {
+          "gap": 127.7,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 93,
+        "titleRight": 568,
+        "rowGaps": [
+          122,
+          81,
+          124,
+          131
+        ]
+      },
+      "movement": {
+        "10": 2.81,
+        "8": 2.28
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "tr/tr-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "98891501293745db187b9efffd24517677a179744ca62248d820774b37dc405a"
+        },
+        {
+          "file": "tr/tr-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "577834776c67a6bd9cc9afc6ffc6822c1b97a20253d63f1ed0ba82f035b87fa6"
+        },
+        {
+          "file": "tr/tr-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "56fda14fa28f4e2d162c98cc05125a5fad0d82d22593afb79dc19cacf8c4db15"
+        },
+        {
+          "file": "tr/tr-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "b462b0681aa5d19c16729c2a06d1f454406189ff633d4d846b192c7d73306759"
+        },
+        {
+          "file": "tr/tr-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "3219e9567ddcc05a08f0a435877ca41bf7db56038520646a9a84c16a69f51166"
+        },
+        {
+          "file": "tr/tr-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "2ed85ff9534117cc109b3ac288577a1a56c7ef72027218a2abadb9c699a4b87f"
+        }
+      ]
+    },
+    "zh-TW": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "dcf8da0c6c46120ee18816850f313a06edb37b96e881cb2bdb66f50921b8fd06",
+        "native": {
+          "m.json": "7e72b692319b16e0b44e398d3bcd154eeac50b8251f3666f8bb3d5213e33504a",
+          "ch.json": "08ee2a763817ee55ef672f4193b0369a1c2347271ebf3193f928a2c7c226985d",
+          "g.json": "384e86f4d32f8e1dcb3a7596782cf28678becd61fc4a109ad4429d1d90185d28",
+          "1.json": "8b0b68b98287edc2de1788e7810daf21de8f4ac6dd4fe868c09b34b0473e510f",
+          "2.json": "55dd3459c1f10d51d3c9116946a8d4e00d75a61fbdde038371fe8b0c9dd5e297",
+          "3.json": "b4f641ea97e85f22b8c73b223ee2393aa01bba13f247cbf3a0dd35a23ae65321",
+          "4.json": "d1589b38ab0c832b5f90d4ce092606ce56cfa48489e3e02937a24d071e745b01",
+          "5.json": "6765a4f8024fa77b32937b7c713a2998c3681f7427e84dc5d371d04d7a50b44e",
+          "6.json": "d816a86a4ec276f8c598909ce7ff3bc4e2aaa5ef22320d06a6a26e3cfb809d24",
+          "7.json": "2806e9b71d8db71bf7bace0b8eb47f05489b54579dd1c4a9bb135dc84d61eca7",
+          "8.json": "a373bb5e50d20a6fa7c2911a1f43e09c2efabcbd74470b02fe1c04b2b3ece490",
+          "9.json": "80c44b5a9947ead7256a6795cc6e2e113e9cc585d7c617de6b51b5445203c5f4",
+          "10.json": "71e2fd14b929c6c3d2330aa76a9b81facf59f8265cd295a39a8e5d527fb9416f",
+          "11.json": "55b3659c772d8ecb159a39d8278a079c05b6ca14da137355e6503940eb1a7b5c",
+          "12.json": "24b37a5689c59f55495100746cb56a0dbf4677941a2dd48dbf29ba3ee8b3a22d",
+          "13.json": "bf0c1ccf5291f3ab345d00a42591af25059126f296e0ce61e3a1883b0c7cf45a"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 186.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 186.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 225.9,
+          "fit": true
+        },
+        "13": {
+          "gap": 222.5,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 94,
+        "titleRight": 263,
+        "rowGaps": [
+          190,
+          190,
+          230,
+          227
+        ]
+      },
+      "movement": {
+        "10": 3.07,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 1,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "zh-TW/zh-TW-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "03866199c67cf7b5444106520ae9402b1bb05f3f40203cf58505346c6a1ff432"
+        },
+        {
+          "file": "zh-TW/zh-TW-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "0381e552755d0cd352a9cd8ec84929dec9449419ba83e915ebd5ca4c5b39f9c9"
+        },
+        {
+          "file": "zh-TW/zh-TW-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "de61956b60f81616583bf1127190bfcf920e0fd87031ed203c61665a65ccc518"
+        },
+        {
+          "file": "zh-TW/zh-TW-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "5351a3fb11c834c231b8369192da4e3ed64d496a7f7d05f9129863366422a0c9"
+        },
+        {
+          "file": "zh-TW/zh-TW-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "0999c39cb097f43660ea6096a514a940ba9e5cfadd1f04cd42ac07eff06010bf"
+        },
+        {
+          "file": "zh-TW/zh-TW-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "fcaf25fa604267adf192fae862e66abe325f2be9896d141192688f339ec3adaf"
+        }
+      ]
+    },
+    "it": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "38ab754816dd5be4ff4fe9d7eb5f1358e0996f1fcb451405e8f3da4352424695",
+        "native": {
+          "m.json": "ebf2492d5c066c4f7342fa3b919d047ecd836d2947bd2ad59c8687469a214b02",
+          "ch.json": "bfc24d0c5b75a6a342f343e2adde8f5e56da535ffb934b0a47c80d5fda02fd5e",
+          "g.json": "83a8eee112701adb52ad4d11d841ce54358ea6f6757309a99a42be75f6dbd5f7",
+          "1.json": "a5b7186df0fb36c5fa32432bdf18e013efbf0434bb071541af348b5039741a9c",
+          "2.json": "bd5c6ed80928004e5cc8574f718dd511ba7bc145f416a00debf5a0d63135b78e",
+          "3.json": "b30a7f0dc5be0b8d0a00474d17ed90d92f374cc680ab178f97f4981aebb05791",
+          "4.json": "4072b40b9d9d490ff5ae86e448b142a402df57bf99935a0d9d91ffeb7a2bf840",
+          "5.json": "7ee9bde0cc1a4c3a12f528ea3047aede52ba3a84d363861fff264e0b7fa01a4c",
+          "6.json": "fbfd440e6a9a51eb666bf04c2cc8c56446ccef693318f959d2bda35d4a13857d",
+          "7.json": "45221e3373552b07f37302fa6586d7a291e90719909ca1c9b5578b8cbe76e173",
+          "8.json": "2a009a958d2781a44988d872ffba0efd224dd76a5a8adfcadd670feb45fdf05d",
+          "9.json": "701b49af02226e4663e63f819c76fe312a98fcb45674355292f1b3e7d46e29b3",
+          "10.json": "267a413cf82925e2034795f6cef42ae506aa8c5ac1a2a1f36ed872febe1f6107",
+          "11.json": "c4f5737698512d290173ee47d5c0e2df38f448ab30dc0d85b9eaf00b2096705a",
+          "12.json": "5cd45e71c4d8b0a7402228dddbfb1db534de2a2ce6709658dc7afc4ad1fb553a",
+          "13.json": "a98601500bdbc485396dc36f106693256e0026719dcc1a9d9023219e80efe217"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 62.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 45.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 118.5,
+          "fit": true
+        },
+        "13": {
+          "gap": 43.1,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 810,
+        "rowGaps": [
+          65,
+          48,
+          122,
+          46
+        ]
+      },
+      "movement": {
+        "10": 2.86,
+        "8": 2.31
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "it/it-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "44becc192572f59fded3a629fdd0516186bb0cf7362919ab4fec8162ba4b3402"
+        },
+        {
+          "file": "it/it-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "d18ea75b94072d097f8eba705b8ff1c0d25bbd7c3b73155be1d694cbf15ee018"
+        },
+        {
+          "file": "it/it-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "ecac5a2e7b3a3dc467f06c186e1a2f33c64505ce528808d4e3f690513c01f1ee"
+        },
+        {
+          "file": "it/it-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "e2d32001594a2d6b6be57cc394a05d7738ee4b807c810a17f17f19f43e6bd19c"
+        },
+        {
+          "file": "it/it-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "189ef958437f6b9b04ff0f60370505a8897ffb6ea1c29127dc452f790f3fc663"
+        },
+        {
+          "file": "it/it-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "86c85d5bca54383d343460da5d43f865eb143a23c4774bf808b62f7c7d5475bd"
+        }
+      ]
+    },
+    "th": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "bf12764c61c6539065b7f99390fc6dcfff91d4b50c75d2ba8130a71a91259d6c",
+        "native": {
+          "m.json": "d8a3f70b1135817551971c3f0de8db89976f814d6bfaccd3a5c85829416ea253",
+          "ch.json": "ff76c48e56c7f10f7e081080319d28dfad43b73545bceecda9e2bc468f4302c6",
+          "g.json": "6a7504f0b03061c2eb535e011698d0340c2ace4c742520bf586e17de3103ba39",
+          "1.json": "d0c134c38000f57cb10492ec2fc2d9d188d2e33835c554fdff57b8b33e51e1a8",
+          "2.json": "286dd6c2e312086427351d12902f315a6e0cc8f24fb74721a9bef284afa47ea3",
+          "3.json": "e2aaaf6979b1a4d1222f238e80d5cc4f2699b089868177c5e30a2d60c2bd2258",
+          "4.json": "449a91c28eb67202ed709b7dc3c5c278a4feb449a27725499f4ec80f6d247c7a",
+          "5.json": "0501c6867d14d82edafbe27b6734dd6134f6669cc1658a29a8b4cde8a9888160",
+          "6.json": "965d5fdabb6238288f299fc415ecfa4a362294b064b37cd7c83917349d30fd59",
+          "7.json": "c4435e183fea1002850c7bee2cab4437ed04b3cdcd3ce563b729761c2051c5e4",
+          "8.json": "254eb45d662c5fe0374c94997ca95e00d010e423e67d6f5b4c0c2965b1328a9c",
+          "9.json": "ef294a1991e83aab51c5828b47dc2aa852058c13d8db84aa639217ed733bced3",
+          "10.json": "f0b890d631247ef082760dddc15410927fbea115f687902c2ae4dea2e2d44325",
+          "11.json": "68607d1d5bfac66f4d2013b3d978ac306e02a59accec87ad2ab5a847aa3a06e4",
+          "12.json": "eac9507fb9336aaac9d623eccc484e4ecab12c95d19da3d601df84469c3643ef",
+          "13.json": "d23e31db532242e86a6717792224c5eb6f50e651645a7626ccd5f4c9a67889c9"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 44.0,
+          "fit": true
+        },
+        "11": {
+          "gap": 105.9,
+          "fit": true
+        },
+        "12": {
+          "gap": 148.6,
+          "fit": true
+        },
+        "13": {
+          "gap": 234.9,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 97,
+        "titleRight": 281,
+        "rowGaps": [
+          47,
+          109,
+          152,
+          237
+        ]
+      },
+      "movement": {
+        "10": 2.93,
+        "8": 2.17
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 1,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "th/th-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "27056fdcec413e90c46f5b849d8293c35460816eca828758b5c1a33c4c731043"
+        },
+        {
+          "file": "th/th-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "e5cb56907c44239cfe724e3616e68e990f99d55b88e70a994c8d52cc4a32d844"
+        },
+        {
+          "file": "th/th-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "5754979348aeac1abc144510e0eb00936a0684071dc925f3fe71dfedce3abbad"
+        },
+        {
+          "file": "th/th-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "2224d2ffc149e9ee9960fcc994aac1f745bf9fb91adf2ecc4fca10491dff7d23"
+        },
+        {
+          "file": "th/th-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "584980106d6c737a7571d05941aaf96f61888f214b237e9bfb08409ebc58d857"
+        },
+        {
+          "file": "th/th-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "86e359cb05b71da9a283610a2942cf73767dfc4d20742804a2ca736dd47cd447"
+        }
+      ]
+    },
+    "vi": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Âm lượng hiệu ứng",
+            "after": "Âm hiệu ứng"
+          }
+        ],
+        "sourceBeforeSha256": "ac0e3c836ae66538ba1bdbb2a0b54c2b97f0a43d75ce58f6bb4e7a064cfa1e26",
+        "sourceSha256": "c5881561aa52f5797106810414b2d014c33a0307b638f1da5c29df7d1f0745db",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-vi.zip",
+        "packageSha256": "dc4047f7862c9dfb1b4bed19914b31c53effb2d240edc41e72905ac661d4fa50",
+        "native": {
+          "m.json": "5dd0eb26ca9ae35fc31462c7daf775f6bb3fe4597c275c6d5febe1c93e4033f0",
+          "ch.json": "5b2c9cb16d836956c7214addbecb91787b10c8c378fa1014252e750bc5be8b03",
+          "g.json": "0fa66ecd84487e5e4a5ebb893e3ecb4561816a676cde7494759273f2f3965d74",
+          "1.json": "f7af2622911adcc2fcd6b8ed8e7a002b4aae5a93659dbac7577b33b027379f9a",
+          "2.json": "1be0c6468d4e6c4f2a97fb05d93b8a66e3b8eeb677be4de7be19b4338ceca144",
+          "3.json": "6490a80ec5bfe23b85b434694f79cf2f3001ffea8c8c668daf251b1d0783892b",
+          "4.json": "8366be94bb34f441f78540042ac92e6b4f052d2da5e67d2e397bbd2e9a77acd7",
+          "5.json": "ca6c073ce025b989e86c897284cf5da8b1aa7a2d3ada284a15a7589ec824711c",
+          "6.json": "25ce418d0f04edf3a370083d67e312a5b83b7b42de01b99826f97a31c6d1c998",
+          "7.json": "b8838deddc15cf944a881d64fe5b5910afc83a4ebb58ded783260f44d1ac8cae",
+          "8.json": "8ee8e959d3b2d6348a876d07bb9b9ea9c149dd4e459aa5914431520fed38ca9d",
+          "9.json": "51ddbc6bca941e7e4cf83f458c05875e3942c687f13d45b79c2fac85b40072fb",
+          "10.json": "8f1c01d6739c23a9a49455371f111e38d6750ccaad8b2f3a72ec6c4d6c8c3af4",
+          "11.json": "084ee5df634c652342f9d3b8793519dcd6d0848dfbaec1eed674d1388df1442d",
+          "12.json": "e4d4b315cb44b22adbcb9525e1ccd3f31e67afc499ed205bd110457b3efd5c75",
+          "13.json": "b49ee9d4fd4221c02c2df830ea14c90b0ebf7c9c47cda849aca57d9371f22b3a"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 98.8,
+          "fit": true
+        },
+        "11": {
+          "gap": 54.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 103.4,
+          "fit": true
+        },
+        "13": {
+          "gap": 49.2,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 475,
+        "rowGaps": [
+          102,
+          57,
+          89,
+          52
+        ]
+      },
+      "movement": {
+        "10": 2.76,
+        "8": 2.46
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "vi/vi-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "2b5276b25a4449c9736d832e5eb640fa9c6d25b149e9ac017fd1ade2c6a395b2"
+        },
+        {
+          "file": "vi/vi-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "694342ff85fbfd3450d4ddf447556ca3e2a75e8af7854874585a31c235ba8f2b"
+        },
+        {
+          "file": "vi/vi-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "d2d31399a58b4b20ad2b8302d14b92c686800388cac7f1f2b637ca55b0805301"
+        },
+        {
+          "file": "vi/vi-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "a21a266fe67d031accbf1462c5b1f8bbe568189ceaa36bdcc8ca88d7287648f8"
+        },
+        {
+          "file": "vi/vi-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "b58030fd4489e3491ccc9805ce7b6e14341e5ef0bb8be92bdce3407af0398a6b"
+        },
+        {
+          "file": "vi/vi-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "70c4e97584ee4d5527c3fef9835710c0726e5f49a5723308290e9881cab7ab01"
+        }
+      ]
+    },
+    "id": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volume Efek Suara",
+            "after": "Efek suara"
+          }
+        ],
+        "sourceBeforeSha256": "4a4de411d526b63d62ef364c8e3fd7a561670575a16017a737d0dff51d213ada",
+        "sourceSha256": "bdea4ebe6bf56a26303b4f12fd33b4db174c44fc7b7cafca50b14e591caa575c",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-id.zip",
+        "packageSha256": "c7aecbf4f4b8349a3a299405ebd1953c7b3933c68087afc575bc1e5af05eca52",
+        "native": {
+          "m.json": "9cf22123389f216b4d12271de8792e111e93100607055a6d5c6c31395a91aee3",
+          "ch.json": "9376121eaa7c5a23be774bd67fc7ef1e7b6b02f0672ffb709e222b1385a5bbc6",
+          "g.json": "ab20cfad30b301994626bf0bf125301f547d1bd78a802825f5b1e9b24490d3c1",
+          "1.json": "e6e9d94d7f83f2d2046a43c795b7a0c26e37e2ae700288892f9086faa3b431df",
+          "2.json": "1e9304181c2e8feb49cd8acac4fb35645c14c2c33ffd9215b17938ff935ebb45",
+          "3.json": "d6da09cdb6b3a7df851aa8b3797722ac4a2a1e55a10e9c0bc9c374e1d4cf442d",
+          "4.json": "d4949c6bcfa89c90d51fe54f9c4cc54ea72a2f53506a1f8cabb70d077a09bf5f",
+          "5.json": "3043bd937e40ab07b426cb4305369e7f11145c283a50feebe3908be60cc85432",
+          "6.json": "f7c342695538c1ed0cae54230edc13b414dba69b32af69be32f3481f8b3eeb6e",
+          "7.json": "79bb378600cd2b4ab14fcec916f8c99647d16c10c09ee336e4d817a24c7f1cd6",
+          "8.json": "18214dbc376abea0957344da4dc328cdf885dce8a3b9ad6ed678ab2d918ee201",
+          "9.json": "b9aabb04f0b0aaf50439c3ca0533985c23830066c89c2b75563072c0f8bfbdc0",
+          "10.json": "bbf60d8e56d473d0b0ccc4801e641d6517a69cc5c4a0aebbbec6113289a6d431",
+          "11.json": "fe9fcafed43ff2ee881afeb12f7418d1a0e65b84271babc89eb69eb4d7ff96f2",
+          "12.json": "15e8c06da68358b03999f459cbb796bfb5d095f266b12cba7e4f4159ef5027a8",
+          "13.json": "b73b5eb89f08e663443b162edfcc718acc1b22b2520e4ec9fd75e3229414fc44"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 128.9,
+          "fit": true
+        },
+        "11": {
+          "gap": 63.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 175.7,
+          "fit": true
+        },
+        "13": {
+          "gap": 91.3,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 787,
+        "rowGaps": [
+          132,
+          67,
+          179,
+          95
+        ]
+      },
+      "movement": {
+        "10": 2.97,
+        "8": 2.41
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "id/id-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "d2d2db0db7e183e08a3b3bb2854108966c6e54cb513e5ee771789bc09fa15074"
+        },
+        {
+          "file": "id/id-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "e27a1afaaec132ec716eea94335af7b0fedc76311277ea33f4ae3137e8ec8662"
+        },
+        {
+          "file": "id/id-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "c34c06ba5f568fae73e88b388ab9fdc33d0518465eff0250035a729fe7e9a6c7"
+        },
+        {
+          "file": "id/id-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "8e3f86e4ccf3abe618f9c4a46af2768dddfe1386836d0b03e343ed40af7c446c"
+        },
+        {
+          "file": "id/id-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "76d3374e2460d3ce488ddca304ae1d1b091023c7ee26bace4121a670b976fff1"
+        },
+        {
+          "file": "id/id-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "3a832f31ebdb859dfd3a0bd0d0bbb7530ee44a33bdfe38c206e80370535af1bb"
+        }
+      ]
+    },
+    "uk": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:12",
+            "before": "Роздільна здатність",
+            "after": "Роздільність"
+          },
+          {
+            "id": "m.json:13",
+            "before": "Повноекранний режим",
+            "after": "На весь екран"
+          }
+        ],
+        "sourceBeforeSha256": "53e188e31d23a2cf3701c78573a6b4f4779635ec69b8ab6b5e82be36968e17da",
+        "sourceSha256": "c080c8509c6e6e4301a6f40f52b9843f1ea016e976cf00f36768fe9b389b70eb",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-uk.zip",
+        "packageSha256": "e93e4e5f0d0028fdeac43f0644b09878bffba89a324fa4302cc368476dbc641e",
+        "native": {
+          "m.json": "8e40666875f10751c5f00c8fa8d70b4b0678979ae0e142b4e67182329386bfbf",
+          "ch.json": "209e9b4c5c629d4a20187f534efaa8c3a24fe3b8c149200dd001abbbc96ba9d1",
+          "g.json": "0f7c53a8ae7cf8f16729b451ef4fadb9eda8af765a7caeab188def5f6353f8b7",
+          "1.json": "476bf9cbb0bd6bf8853c2409a0a45fda1606d3da3a39685236905a264ee277f5",
+          "2.json": "9adfd559b46ceb681a3bc8a681043d581c7f6ae90f0677f5c799fd72b7b29746",
+          "3.json": "8266f3f8aba54289247cda3e776372875e270a607888a33492a489b76f1d4d38",
+          "4.json": "4cbb037f0a63bc152d1f5276cd5661afddcd443e8b7403cc7b48c934b2f67148",
+          "5.json": "cca62fa51db8ee4d61c264a798fdf5e0e53d146b08b914cb91fc5e67b9fb982d",
+          "6.json": "61e4d35ccc504c1a6ce0d73f2b2b4e0efe8ac14a6d3d49dd9d04a3ee28802dc7",
+          "7.json": "a69ebd1b597112b3ae9c1adb7487edbc6510fa563d5f078591fca38ee76a8087",
+          "8.json": "9d529b5631c0da3a0199911ad72f58273e831e11eee495c8a02ebd37f2a5da8e",
+          "9.json": "692e658677fe03723d82b04310881efc925f9ffb030379d1f48febedda89a09c",
+          "10.json": "42ff1c0fd4bfb37f006598c7bdfd288d994105b98270a52011a0e553f85c5f97",
+          "11.json": "10ad46f97ef8aebe1dde0ba30e7ee4c9bc872518d60e0ac93973e5b88deb50a9",
+          "12.json": "bf4618a213818a792e21e6db58526fad1d66e4f32caf33957c59fb9dadcef5b2",
+          "13.json": "c3c0a50f61a1fdfb2327a40941d717bbb190ac61dafb6ec89b91249419bab470"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 31.4,
+          "fit": true
+        },
+        "11": {
+          "gap": 9.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 82.1,
+          "fit": true
+        },
+        "13": {
+          "gap": 53.2,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 952,
+        "rowGaps": [
+          34,
+          12,
+          85,
+          56
+        ]
+      },
+      "movement": {
+        "10": 2.88,
+        "8": 2.26
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "uk/uk-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "d5f193a012ad5928a7c3c5aa3e06e5c60d96c10c7cc7ea57f0b757adce2a55b9"
+        },
+        {
+          "file": "uk/uk-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "1ea19eff4845f767e297c347e09eeffa1f0c112ffaedb61ab3110218d5c1b40f"
+        },
+        {
+          "file": "uk/uk-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "5b055ab87242df62064687759966da322d337e50154f1f2c8dbe8369c5d213e7"
+        },
+        {
+          "file": "uk/uk-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "c183d907b9841a0bfd16684e71d36b78efd8c4b0f30203b88ba1caaa92428e8f"
+        },
+        {
+          "file": "uk/uk-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "11834c08af3b9d9ebe28ab74517ac75a47cc1c3fca5ec88dcda5425aabbf1f77"
+        },
+        {
+          "file": "uk/uk-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "5414afcb5cd9a847a4ba3aed82122a49ea4133fa68932c90f5294e2cfe3b018c"
+        }
+      ]
+    },
+    "ar": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "مستوى المؤثرات الصوتية",
+            "after": "المؤثرات"
+          }
+        ],
+        "sourceBeforeSha256": "c7a1382dd5b4151e7dcc189122b8741f3a08a7178a605eb76d699075e8d13c8a",
+        "sourceSha256": "d8490c3c98da05ae5efe54ac8dddb98169e0de36055ebbd46183ee0e33d30b27",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-ar.zip",
+        "packageSha256": "a0d3776aef145dbc4bbca91ec9a9e587e53b438127978011d8cb896c0899a75d",
+        "native": {
+          "m.json": "8da1c663e69fe426fcf467213c522c9d19b5909b0f18b1ff8e7cb6eb4c0e81a0",
+          "ch.json": "26c040cf744f572dffa10ca5f778ff80b11a6320a3b1ff6bd5d2a4c4836721a6",
+          "g.json": "54628333968210606c40c604465d41cd6b1f7078ae73a69676bfb45a273e60fd",
+          "1.json": "427d5d96207d96588aa694c69be9ce0d01c05c149af594334cc58d7a7b448af7",
+          "2.json": "5b6cc0cdaa16c5145f7d04888851f8c9d308f73075d070b35e6525f88bcc2b87",
+          "3.json": "095b61d91b5d485eaf8128a4008b756cb65e5f01d73e3d48dec9a6cd262f6078",
+          "4.json": "1d7778105acd495e4a2e4dc7299a77ff2fb56d21f79d355a7b48f4e523edba3d",
+          "5.json": "ffa7d2a71c3ff054bc66ad195c1e8e4354f735393f86cce480dc3b82b5d60a72",
+          "6.json": "5787ad890ef36a682225b01999e1a72c72db751a7c6507ec18eb8c33f913db93",
+          "7.json": "098b303350097456ae7e7791a1147314f0c8d2bbc4c12cf43575420c9a094d80",
+          "8.json": "6ae8b97de02a6c500b414fae15d19503419d51775febdb739598fa0890c0d0c6",
+          "9.json": "a536fcac0323649629a53041a91e57e274c3b724c26c555c121406b4e55b1337",
+          "10.json": "c98897899bb23ca2b5b69feb5a51576ea28c0e16ed5d1a072126be38bd64c570",
+          "11.json": "7aa8cbce7df7405a6f6b639e11a86ad2e35d5a508c6c81da3f771c563d8504bf",
+          "12.json": "85f36fdb9f91fea88f3aa6a5a536fba9f1f75fb20b67484713c2c2c946f38ec1",
+          "13.json": "c352e4739abe11d4987ec40c649b7157d3a18a141056534fec3456a13ced0dfc"
+        }
+      },
+      "renderer": "adjusted script layout",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 134.4,
+          "fit": true
+        },
+        "11": {
+          "gap": 100.2,
+          "fit": true
+        },
+        "12": {
+          "gap": 136.8,
+          "fit": true
+        },
+        "13": {
+          "gap": 252.4,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 95,
+        "titleRight": 408,
+        "rowGaps": [
+          137,
+          103,
+          140,
+          255
+        ]
+      },
+      "movement": {
+        "10": 2.9,
+        "8": 2.34
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 1,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-shaped/capture.log",
+      "captureLogSha256": "6cfb05353d50a0688ae22ec972c5df11c6a352deafbbf59c14b1a91c034f9f2d",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "ar/ar-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "1568b6e4c800a74dedcfd509a75c0d4139ac71af1ef63972c853304b73810c5e"
+        },
+        {
+          "file": "ar/ar-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "d1daceffe568fc18e4ac1c9d2509a62396650d234f42e5b0dcb59c08df789eba"
+        },
+        {
+          "file": "ar/ar-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "8dc83e3a4eaebf0a132a2faf92a0d79e769c0f7dd5425ac0584a8293495a3180"
+        },
+        {
+          "file": "ar/ar-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "365c6f9c443e9b7a437be1fdecb383bbfe60cdddcd40787a3c3d717c617eedd8"
+        },
+        {
+          "file": "ar/ar-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "1da9793e5789325160942dd18f392fc76fede4b35ef414074f2c3ed70406a387"
+        },
+        {
+          "file": "ar/ar-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "4802b840ed31c2ee12c735aca2d08fce550b30de414285c4c4554cb91db27a2b"
+        }
+      ]
+    },
+    "cs": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "e20ed270098d65a17d709ab9b936f470fcfee210ffb034935aff577ba9ded4bb",
+        "native": {
+          "m.json": "314806c094fb54b60abab2342a91423a101eaedab51aa77bfc7af1d8b9f060f8",
+          "ch.json": "be34d195ee95f7e45b5383c2ac749de3875451b947e071f2cbaaf2b365c2b188",
+          "g.json": "a42f20bab805ca4584cbfc988a13637acd47c84fad7027ebb45db82242294609",
+          "1.json": "b069f5f77386fa29a8847337f26604a8abfc776eaccad99e453d65a95155bcfa",
+          "2.json": "189c10bf05ad3549303f64f595badfd26320a80d4c4b6411d9db5a8f30c6d683",
+          "3.json": "c0cc2a001b040c4541dbe2219969b8915db0c07611cad570989048dac140058c",
+          "4.json": "93d6d38071e0f5055a5f6cd4d6885da937fadafcb169b2d307bdbc1f9da618d8",
+          "5.json": "17bb64c16efecfcdc02870c877abf063d4366729d01b73b4ce1f6b405954e18b",
+          "6.json": "b4046a63af10f0b605d17f41f55b3e770f01fbcc2f8a508335dc7de763aba332",
+          "7.json": "b17180b1d02ea9cdd28adb94c717b5893cc91e3a2a9d366509387ec93a762ea3",
+          "8.json": "e85807f42fc0702e90f38fcb72934435722dcf7a46ddd8ce8b46dc888abe2316",
+          "9.json": "fe118f1ea1d9baa0954a1705fa32b80947d19985fd92be7833c67958553c692d",
+          "10.json": "fd1070fceaf0ba41eefd56e90cbcb872f44a04fa5d5a736b2f09376354fdb891",
+          "11.json": "f591c599519ca82fac184281896a840d35f0be3281f6eb6c9243edc9f2e0299c",
+          "12.json": "71d730a4e3985597faa5a1d6f6bc026371889da6543e2402c8072af6c30f30e2",
+          "13.json": "1608258b67f5ec37eb2e969109155bed496fbdb0c0825fdb0c0b5f28b5ce69de"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 39.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 33.2,
+          "fit": true
+        },
+        "12": {
+          "gap": 162.8,
+          "fit": true
+        },
+        "13": {
+          "gap": 38.9,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 671,
+        "rowGaps": [
+          42,
+          36,
+          166,
+          42
+        ]
+      },
+      "movement": {
+        "10": 2.89,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "cs/cs-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "9f300717914fee37acd7084b85f3d6302a5ea219b8ee13d59da60ee9177b5e28"
+        },
+        {
+          "file": "cs/cs-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "e84425c6daa95e81b75dac71e5b8ec0662fefe649bd7087b72dbd84915d24e01"
+        },
+        {
+          "file": "cs/cs-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "78c92a7bd1d5b42cecd6485608f7f84ef566be3a7307aa8f18959641acad1e23"
+        },
+        {
+          "file": "cs/cs-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "83c3445672a3482807fa00831f7a416cc3315b26980ed0991ec827dd465af7c1"
+        },
+        {
+          "file": "cs/cs-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "bc6162f1e9c92cc88d45ac45f98f4d09d81e99fded975e0efc0ae4ff84ae20c5"
+        },
+        {
+          "file": "cs/cs-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "608f50c5e1446e444b5d06d53396fa51e60e610de491716c785ee79ebb0813ba"
+        }
+      ]
+    },
+    "hu": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Hangeffektek hangereje",
+            "after": "Hangeffektek"
+          }
+        ],
+        "sourceBeforeSha256": "55c0c90bf8dfc404f32a2178472d7f6c6e624cbeda85145c814339be1887b43a",
+        "sourceSha256": "0c8f763645bf0a856e381018808f43a7dceab6afbc5787c56cd092bb9e5505de",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-hu.zip",
+        "packageSha256": "90595ddbdb4bcc153bc46b8b9c11f29508e6ba3eeaed21259dbb30988c36c67a",
+        "native": {
+          "m.json": "d3805860553d42fdc365d1ddc7c2eda6b238a07486fec3af304d3288c886085e",
+          "ch.json": "da6201c2c0dec80dcb56d0d16537ae6417919b4cfde1d8eecfc4dd5862eff069",
+          "g.json": "f9ae88a223379524e1838fb1d1a3c03b52768cf15f981ad782163203872fdc75",
+          "1.json": "95b4cb39b6782b611008becc91f92ec52e1fd0134c82ef516be0cd99dbf4284a",
+          "2.json": "a1908222edc92a06ed1ab28474093e4c98f4a1d058b20c00350c5620a050e0a1",
+          "3.json": "60ae060ff78258917fc6a5c2cff5b48212f7cb8d35475fa741f85ee8dbe49ea9",
+          "4.json": "c143e50fae403ee7a98bb536c1069a1c97ac09cb9bb23a075700a6d6cce07d50",
+          "5.json": "5e15adaf0d7366dc21cec3af812e59ae3d796f6b458ae30ebe2d2c30ae357a5c",
+          "6.json": "1e90bcc45d04dc43ec689fd87e3b9868b31f1d56a766ad013283f5008df43356",
+          "7.json": "4a450a51cedc5269e907aae928bf2dc7b59fdd2bb7cd10ac3b78122e2be903f6",
+          "8.json": "3f7b816efaea1f3ab2ba2cfaf41f72e5ef6812fb00668aa1e0dd8b006e96425c",
+          "9.json": "aac68ce1a26ad10a4501cfc83148220be9b6e4ee30edfc0a83341622d9d11f95",
+          "10.json": "2bf710be7e847135ca59a70de4913390051e618df0fb6f3fd4bf36521c5d8f4e",
+          "11.json": "b910e4727b2c3f3dec8a067439bc63ce67bd1de007a979fe81a38504327b59e2",
+          "12.json": "3511730f0fa2b9ae1448914db5508d205ea97b6205257970b8d323a476cdc689",
+          "13.json": "fe975f0efe68a249eaa18e527e68a6417ee8dbb4dfd6abf57af67b0162c8450d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 73.5,
+          "fit": true
+        },
+        "11": {
+          "gap": 36.8,
+          "fit": true
+        },
+        "12": {
+          "gap": 146.6,
+          "fit": true
+        },
+        "13": {
+          "gap": 30.8,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 787,
+        "rowGaps": [
+          77,
+          40,
+          150,
+          34
+        ]
+      },
+      "movement": {
+        "10": 2.95,
+        "8": 2.3
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "hu/hu-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "d9ba67e82100902483b505e60a9a2bc8f16ad24ab54ac3f7ad276e37a3a9516d"
+        },
+        {
+          "file": "hu/hu-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "f8b17b786490b27970382cd257069e9550ce8c0873d3a03a5ce552d0fdda9021"
+        },
+        {
+          "file": "hu/hu-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "670bbe1d4bb45f2572b2213cd1fb025014c88f9d889060458332a31751a84216"
+        },
+        {
+          "file": "hu/hu-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "f95b74d1525cb687546f14ce0213b322e1a60d4e1aec54ad98630f31a89db0d7"
+        },
+        {
+          "file": "hu/hu-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "74721cbc7a85057a44bd5db390f05b6a5bf82709ab8c21c0e626cc43683545b2"
+        },
+        {
+          "file": "hu/hu-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "e28cd49fdcb573cca45381f92f53b771c1f5233f8e584f5d50643b22c02c9370"
+        }
+      ]
+    },
+    "nl": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "c1a0975f8cc0588ec3955e3fbea8e1f29210bbd9372e64513a5d5e49aeb1948a",
+        "native": {
+          "m.json": "847aa33d970e3c6047c51978431ad4283fd227b8d16a73f7c6c7e8bb789773c1",
+          "ch.json": "bf071ed6c230f0b975e94560c6c74e1110c427f8d941972784e48484a7787888",
+          "g.json": "02fb8faf0f2de51c4fa18066c8b039e0c0e8ec94b97fc118d20417c995fee21a",
+          "1.json": "dbc14380df81d90dcb79f0fa8213037eb39e57447d9e737e19bbd3ccb240f1e2",
+          "2.json": "9b69d5be06878592b07037e23ff33a0fdcbde81d5f25e06a32099592d3116103",
+          "3.json": "17f8748b88242a280bb056482cc8c083fe4277b129c5556a10fdd5a04a153dff",
+          "4.json": "6d130ce8df4240ae94fbe30bf85371528ba2d6bde328179cbc5be39527ec7725",
+          "5.json": "34b640bfba1c4aeaf18615fc421023ccba62e1a35074ae9492a9741b688b89d9",
+          "6.json": "54232f3fd8cd90c8cb772f952c8134c04284c0105e8b83e73be7e8e1a1c93c8a",
+          "7.json": "5fcb7deb07e532d058ad29848c90926c6f595163adcae943e0d9c7fbf73c43c9",
+          "8.json": "789b595d75c17af08f9b03b3a48a2c7b2a6c010adea3a7b09e4d5f9d15343b62",
+          "9.json": "8ac47999d617b18ada9e812ec6b1c1fee894975d1d216ce02c411462b5054890",
+          "10.json": "a8b3b717255d0ed43d3cde660bad962ec76f79cfb550af07566951bd507e581a",
+          "11.json": "ad9755726f3c18be6c620eb9e9ff582bfe16df30c31a7fd68b34c93093727ab4",
+          "12.json": "e07f5c75a705eb0f9fcf33566e1b61b3ad32ace267a061c1122d7052ad31418a",
+          "13.json": "d92637bf121309647fe8ed08e5b3481b6c29bdbf0ae0f6f2168ca25c27e5c844"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 55.5,
+          "fit": true
+        },
+        "11": {
+          "gap": 59.1,
+          "fit": true
+        },
+        "12": {
+          "gap": 158.8,
+          "fit": true
+        },
+        "13": {
+          "gap": 31.5,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 815,
+        "rowGaps": [
+          58,
+          62,
+          162,
+          35
+        ]
+      },
+      "movement": {
+        "10": 2.97,
+        "8": 2.27
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "nl/nl-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "e44441c96d8059ec3c87c51af4a2061de78b73dcbbe766e888105bfd852c6683"
+        },
+        {
+          "file": "nl/nl-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "aca6631325100ce3c1e23d38fc447ae87ed2364c632a974a89ad9d89318ce4d5"
+        },
+        {
+          "file": "nl/nl-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "f5d1df1293defb17464124a908d0ad1a50ea8475ecbea88e83ce0cec472e0580"
+        },
+        {
+          "file": "nl/nl-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "17feea08642d055b3c7614b4b1ec0baff56c3b31ce3f5e9b7b7e6349834c90a6"
+        },
+        {
+          "file": "nl/nl-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "909d5b81d6113a2156144eb8d88c2d7efb7817c95426ed065f28bd8b3dd7cf78"
+        },
+        {
+          "file": "nl/nl-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "21be814fe4bd08b2ab32853f9d29f109c319c515f7939f1d8654459e21e4b1ee"
+        }
+      ]
+    },
+    "fa": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "af44c78439cf9fe871073d5f2fa7d953f2a3b6cffa9bf97e37630d569c99e222",
+        "native": {
+          "m.json": "edc0d2ca98721c4e80a9e9d93754fa6e9915ad968021256032b3df6055b0554d",
+          "ch.json": "4a5ba1479f08b04f380b21193268404514e6bfe607b1b35d78e1e7982569b919",
+          "g.json": "deefe768ec9170446cb28fe4f7eb9c3604664b0833f7097e9a4541120dd1369e",
+          "1.json": "6abb1168d74c369eabab4a5d83bb4da0c42af9882124857b42f619837892650a",
+          "2.json": "1d975cc10ecbbfa90f9a3ca46bc24cee31b28a368c7ba189a6c30b9a644455ac",
+          "3.json": "ff637c848a6be0358c135da55920929a52323f45788dfb66b1a3a3265313823a",
+          "4.json": "7705628dc0de85fa008fd302bdcc78312afd3ad8dbe01044d6c9dd7c72171419",
+          "5.json": "7ae0ff77726292a175a04fe3adb4d455e335e85d5df6cf3888fe9a95fba940d9",
+          "6.json": "d209a1ee307ba57f63a0ec3a324b0ca0920831bd55f3aa612b453b5df4d3a999",
+          "7.json": "5f3706ce5159177ad173ee67b492fc0cbc81c33fdd5ec96805b3a4cbfe27448b",
+          "8.json": "42804d0d84350ac7d16ed7a469759970c6b7a010bb95933193b7ef04cb82d3d9",
+          "9.json": "ba2b8a76be89619dedde55a35714776dd30cab2f906d5780b3bcad0ba278c0f7",
+          "10.json": "d3a1f8209321a561a2f11e5612059a48af11350eb0a317bf96d7f94154ea38ef",
+          "11.json": "2b4d12a5c6d7bce3aa0bbb9ebc0cf424160b81d156f96aa3b5b854d3835fbf4c",
+          "12.json": "9f09cb3db443d19bffe4e003f54e47e3e0e0b36151da806c633acd31eecc200b",
+          "13.json": "9408e1523c1a8c2058927a1fdd79e2288715b3ed2bcd05adf5275600085bb126"
+        }
+      },
+      "renderer": "adjusted script layout",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 133.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 124.0,
+          "fit": true
+        },
+        "12": {
+          "gap": 136.9,
+          "fit": true
+        },
+        "13": {
+          "gap": 219.2,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 95,
+        "titleRight": 386,
+        "rowGaps": [
+          136,
+          127,
+          140,
+          221
+        ]
+      },
+      "movement": {
+        "10": 2.91,
+        "8": 2.33
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-shaped/capture.log",
+      "captureLogSha256": "6cfb05353d50a0688ae22ec972c5df11c6a352deafbbf59c14b1a91c034f9f2d",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "fa/fa-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "2c62ec5b14f6d6710db82696f3251863bacc0fcb054c1d47b6a7c634ad4a8cd7"
+        },
+        {
+          "file": "fa/fa-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "609a78bcfc6ae5af46523a41ac81c910bee77cc1c5629f634971115fd683ef38"
+        },
+        {
+          "file": "fa/fa-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "da8a781e58174eebefe9b3fe97c01f64893899a0201dd05e58f9e10f8c34b070"
+        },
+        {
+          "file": "fa/fa-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "223223843b36102b04e0c4913c2af92bdf4d7e91bc12f858275b094ae5c2e36a"
+        },
+        {
+          "file": "fa/fa-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "686ddd7f84ccd245b6274ae0647770e3f8c21df7a4a78796d2afbba122a78197"
+        },
+        {
+          "file": "fa/fa-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "12f59b414d57b4a3e2f18b28c3839ce7fe879deb829a2d9887733bf647c6bde4"
+        }
+      ]
+    },
+    "ro": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Volum efecte sonore",
+            "after": "Efecte sonore"
+          }
+        ],
+        "sourceBeforeSha256": "b8669fbb5631fbc7b0cf5f85639899a5b67b92083c9cd165b30aff944f2373bc",
+        "sourceSha256": "09bc59cd35667180f3d0eafcbf8de3abfc38aa896b8e05ea35dc7a00ea4623b2",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-ro.zip",
+        "packageSha256": "251ffc851861b9af274e6556a9db42f5d7abe51aab3928cb9d67af9837085dc0",
+        "native": {
+          "m.json": "13a7ff95d1431a6b375d03758384187cb2a259c1b0b43ecb13803b770969db07",
+          "ch.json": "2d59412441d6df46944805879f16e0b5320caf49e767fb344648c7dfad6ed4ba",
+          "g.json": "b6b6efe5f5f7183fc4280f5ad33fedf8a0d8c3df2fe51e04b8ba4b8c1fd308e2",
+          "1.json": "90f7c49c205793041e4916386e56bd4032dc7c4cda3fc5071b5e5d9739f182d5",
+          "2.json": "6843951ff08ce4898c70db3e479c5aed87c615771227618c578421e3de7856b4",
+          "3.json": "cf884c815b507390ea77c53451c4d8a629fca18acd280214592337e300ed17c7",
+          "4.json": "4e476f4aa65594a74af1fede8de7fba20e886b9acc5be4eac8c799ab008d7ba7",
+          "5.json": "13a72912ab161d6a6f021f9dee41f2c94610da65c10dab6a37b090bbef3defe9",
+          "6.json": "939d964af73590837b0767226aabc16c292830ce314923fd5c323eea50cdcf93",
+          "7.json": "6c58341377e01200c23a3c41f5b6d141e1b57d262ea6a49563b86cb72e0c44c4",
+          "8.json": "7c3fa3363138263b149aeab03fc7c1307c06049dca5e356845dcb71c1b25bca3",
+          "9.json": "59d3a56f34942f14ce6c2449b610b83100e7a68ef7fa111f87d17bb44ba1f07b",
+          "10.json": "42718715b267e02b2a213a84dbf783ae869fc5619a7b1a0fa705da9920b5b032",
+          "11.json": "23db036d65926e52eb5a2f12d0cb16fe9163d395aea9061233501314717bfb98",
+          "12.json": "23c298eaa36433bbdd26557db8312e318b06e377fe51823898fd2a8e1c6f9cc7",
+          "13.json": "494166cdb0baf2d01d048377c04e025a3e178f6d3eae40f66fa8a15b6eea2c85"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 65.9,
+          "fit": true
+        },
+        "11": {
+          "gap": 68.1,
+          "fit": true
+        },
+        "12": {
+          "gap": 158.5,
+          "fit": true
+        },
+        "13": {
+          "gap": 60.7,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 96,
+        "titleRight": 450,
+        "rowGaps": [
+          69,
+          71,
+          162,
+          64
+        ]
+      },
+      "movement": {
+        "10": 2.95,
+        "8": 2.34
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "ro/ro-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "47d3db411f32b3c1573b1bb47e56551cffa85ef2e38313643de7c76201c86dcc"
+        },
+        {
+          "file": "ro/ro-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "d70aa77492ee645b296149777f773e9430e0d9e4297b983d649a53b9587ce86c"
+        },
+        {
+          "file": "ro/ro-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "2bcfbf957a31144a787e0abea193a71a071c4f03283cd456c2373bdf73cda425"
+        },
+        {
+          "file": "ro/ro-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "d0acb700e944fbd76351bc1dfa3152afbf80694c6d9e944cd55a0d2a69097483"
+        },
+        {
+          "file": "ro/ro-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "58acb673268c7aef9af97a202a9cdde8e00c0d83ef8f9a01763816b935a37da4"
+        },
+        {
+          "file": "ro/ro-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "751b06e33a34605ab5f0a97701a4d87f2cffab54c6e223ded34bdba493b74dff"
+        }
+      ]
+    },
+    "hi": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "bd42ffc6ab0959264bb0f6847abad4f40c948ff436128f2b649bbea009025e8d",
+        "native": {
+          "m.json": "547cc2c6a2ae468fdbcd89183182a6bfd6810b966fe8869ae3e1f8fe1b012e93",
+          "ch.json": "b7582db339e08ea66b1e74ef0e29cbbed412b36d13ea48fe157acee8f3d20ec4",
+          "g.json": "8430f7210e8e67e8a71e0753a27f72053f4d64c9dea8777fc8a14b3a66f81110",
+          "1.json": "8c06670d204ec8f0d518f252adf0a78de4fbca232ee40e247fcdf11772c9e1af",
+          "2.json": "e61e6b51d55c1d655b51d148f6f49dfe19d1637cf58c9a1e9bb630ae4e3d39ee",
+          "3.json": "413f1324804bc826ee36e0b31bbf9a0c7bb19da323a1e8858b69cddeec932c54",
+          "4.json": "aec654fcdb47896db75f092e9c02d380e570b645fb2569474a73c358716e5a17",
+          "5.json": "9f73936702e5644e27ff53b82efbaac58d557986069d07f17f0266beb6896289",
+          "6.json": "2b54d5b4e10969987cdcfc577c4e44cb848506fa3cc3ab9464b5769607a7cca0",
+          "7.json": "c0b2a5a1631550a7483310076a23f7c00fd2da5528336d47abe29c8475e884a4",
+          "8.json": "0c10533b19bc9b2996fd950c14c690314873a9d803e3a2aaa2f00dc1d298be31",
+          "9.json": "7109d7fcee8d1137797a6063d388229e7b89e09c571f58e403ff1e3dc0853d23",
+          "10.json": "5ce2c1d7f5882660d225748a26ca06ade71545a4a0be42fd5698ae904fd7ea92",
+          "11.json": "78d7c8389534addad1d098fc2f1e1cb97c6fe14edf36cc2b404cd71264209c4b",
+          "12.json": "5140b5be83e0bbc3b1b30333aac6ceeb5badd3e25200cc6d5ef7f0bf7f8ae693",
+          "13.json": "95742a236e138bf51475b426c0f5508fea3bf107278a070bd846e1e50a948cdc"
+        }
+      },
+      "renderer": "adjusted script layout",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 156.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 145.0,
+          "fit": true
+        },
+        "12": {
+          "gap": 190.5,
+          "fit": true
+        },
+        "13": {
+          "gap": 199.6,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 91,
+        "titleRight": 304,
+        "rowGaps": [
+          159,
+          148,
+          194,
+          203
+        ]
+      },
+      "movement": {
+        "10": 3.07,
+        "8": 2.33
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 1,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-shaped/capture.log",
+      "captureLogSha256": "6cfb05353d50a0688ae22ec972c5df11c6a352deafbbf59c14b1a91c034f9f2d",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "hi/hi-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "8554a4dd0b20a514f20f6866a56da3aa5745d8a69f5a54717fc2472024533726"
+        },
+        {
+          "file": "hi/hi-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "3f0292b1f0bb5686c2fb60bb337476670bc303ab44ba2e1739d263ce690e8797"
+        },
+        {
+          "file": "hi/hi-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "a4a6463abcf5fe3b1768ad7f45d2d8c87aac819831098d20644cfbeaed6cf50f"
+        },
+        {
+          "file": "hi/hi-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "c1df08d57c01a9ace7d9569c8f3e8c6d205291b3890edeb444ae0c4bb893a648"
+        },
+        {
+          "file": "hi/hi-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "92cb83bfb9266f032a1811ea1a9dd909adb3abfc63ddd2c9dec8efd58428353f"
+        },
+        {
+          "file": "hi/hi-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "fac15feb5968c332a7badb5ffab1ba566e2b5877d3e8167325b34e312069a3ce"
+        }
+      ]
+    },
+    "fil": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "fa032c0126cce3341f74674ddbb88348a17bfe6ef99ee49985207447e9dd3a9e",
+        "native": {
+          "m.json": "0a9940c83e5561be81868206038db432d2a6681d1170dd3dbe95ef0a49d3ac07",
+          "ch.json": "76223dd7e1760e7726127a139895c70e2a557314826b94af3eab98a66b33ae8e",
+          "g.json": "b88b4408e4cd2110ed85b4dca7ffff9c97b6c482f8e5604dd33616f75b415b25",
+          "1.json": "b710492cbf0720e6f8e081dafb31772f9dcbfd951b21bbed5be11c214b297150",
+          "2.json": "72bacf7baf5e9ce1b87dbe544db2df0f8f86ff489388abd39675ca217f6386a9",
+          "3.json": "6d5f678dbc7fab310a870b4e9f45d8fca66e569870ec646dafbb52534a24e026",
+          "4.json": "e5553d5e39edf7a890c5a87d4259423655fdecc3bf65075996bd409a713d6885",
+          "5.json": "5dbeb200bf03a8fce9892cb365b494cd77c8834b73cc66c505fda9f1e3a81ed2",
+          "6.json": "b35677775297acc94d6961d60d0fcc2c72a54df1e45d022bd7079d7533c30565",
+          "7.json": "38daf7fccda5567dceb83f3c73fe25426007ad2cc991308c9ee1b02e7088c9d4",
+          "8.json": "9221718452927df25693d3646e852b36795763c57cf821a879768cf89fb835e3",
+          "9.json": "39774b4af9cc6eeb4059b93264aad16ec278c2c9c787681fc9bdbb97417f20d3",
+          "10.json": "d5281bceed10e441998a5d4e4a416630e09f0f9d50464218891ec6434f10798c",
+          "11.json": "b1ee9beee95b01b7f2dd57155e15b647196cba834e230bc9a71ba959c87813e2",
+          "12.json": "ddcbf41e404d4ba745cde97e6f5a47e22e85af6b035b965493c3fea55bec5360",
+          "13.json": "2ff7c05612a4aca4b5029c02aaa3e445749386c3c883dbb0be0ffcda405bfe9d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 26.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 13.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 114.5,
+          "fit": true
+        },
+        "13": {
+          "gap": 64.3,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 784,
+        "rowGaps": [
+          29,
+          16,
+          118,
+          68
+        ]
+      },
+      "movement": {
+        "10": 2.94,
+        "8": 2.37
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "fil/fil-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "270c48880c0d37961c59aef5652f412db79b9d8fd8f2069ea8933b7cac0d3e70"
+        },
+        {
+          "file": "fil/fil-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "492a85cbff089a7c6ff2369a9fe1584ac9a8dd06b394f9c653c3b33f5766250b"
+        },
+        {
+          "file": "fil/fil-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "0681dcb724da74a036771453156ab5b68de2b38523478f5e9c8903f57fe409d1"
+        },
+        {
+          "file": "fil/fil-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "8996f12008c58bc28ee70a846070f03271a24dc8d5f08b4982349d1aa3dbbe88"
+        },
+        {
+          "file": "fil/fil-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "1ebaeb1f92c8141f9d192509c4488924e00383c7e9d408701be5131377aa4435"
+        },
+        {
+          "file": "fil/fil-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "e2a1a2f143990098e7e5b71803f7bdedb19b16ea8b9a6404cd27ccec2a88281d"
+        }
+      ]
+    },
+    "el": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:11",
+            "before": "Ένταση μουσικής",
+            "after": "Μουσική"
+          }
+        ],
+        "sourceBeforeSha256": "5061a53d0fe7983a1871b233656cad92d9fa06d06837a4383540573cfb4246c8",
+        "sourceSha256": "0409e1ae148f17fc60763a46ac0eab395e6451e6bcbbc133bc27415128ce6015",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-el.zip",
+        "packageSha256": "1b75e749b28882c3a32fd506d83c201cbfcc33a53278630f34396deea5193d85",
+        "native": {
+          "m.json": "fea6476069a7afa364e6417cb0e7ca50b059c9136c022fce3a1ac0593a7fd6ee",
+          "ch.json": "9e872a41cbb912490ee07bf5b0f238e830fae59965d296bc5d71e4ebc5999909",
+          "g.json": "971319767c2e0fab9e68a3c4ecc93b53008f1fb67a0efcb6feefa94d1a337699",
+          "1.json": "09ec1a3d962b8d50a3117d3c0ec21b7a03dbbe6cba3f1143682b895d95081ad2",
+          "2.json": "cafe7087bb03710ab68f9484c1a77a4eca0a4d4be2d51833ae341eb962d7625d",
+          "3.json": "788de16fdc1e5ed91aa48a85f89c2c02d65f5043ccc402a194ae2f5971cd7c11",
+          "4.json": "e49c04d024bff15d092d5d6e0a895f3d24e6f415675f14e553ee15cd0d3d8ab1",
+          "5.json": "f4b3507bb052698ca28f2e324db78c36937277fe984153e94e5aaa69b89ec6f1",
+          "6.json": "9a9e146bc2e80ab40cca9ca27ee7120d8e0c55f2099a57ca43325c2c793236a5",
+          "7.json": "68a0dc0d9f652c71c2b26e01aca7d4168fdc4d34f25d2d256258514dbe24d0f5",
+          "8.json": "29acc7180d2727b01b0d51cd6774b20fe48f2e50198d6748be49792f4fee26ea",
+          "9.json": "0a9f18ac135778006a6ef166a4c4389555e0c409b46476ae87f3fdda801308bb",
+          "10.json": "3f641af02d3df264bdd206007b9e26a69633ca0ee581d939bc657e6a89f5e65c",
+          "11.json": "5b0b015fa221a8bb401641e68804bb93b5e2f61b8af40c8dba7f9cc44a11b08b",
+          "12.json": "0b847e73ae17f32e3f7d5fa8530435dafb08f40c6519864882adad33d03f5b03",
+          "13.json": "fa0c120d5283f79445159cebe565f0c1859e4605f734ea98dbc96cc87d9b2b24"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 71.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 165.7,
+          "fit": true
+        },
+        "12": {
+          "gap": 160.6,
+          "fit": true
+        },
+        "13": {
+          "gap": 56.2,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 648,
+        "rowGaps": [
+          74,
+          168,
+          164,
+          59
+        ]
+      },
+      "movement": {
+        "10": 2.89,
+        "8": 2.36
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "el/el-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "498ecacd0b4fcbc8225da3b180cb4c00de819dca5f12d0111fc6bec5faad7857"
+        },
+        {
+          "file": "el/el-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "1fc4baf5c0bf30aca97dba52e296704bd1f3fc6810542cada8156ca83579e398"
+        },
+        {
+          "file": "el/el-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "bd10e564aa2f4be96efdef6dae0bed0338d1a1a0c9b06beeceeda1861284a6f9"
+        },
+        {
+          "file": "el/el-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "4409992d4f9ff619442c5a66924f6f1c6138ec3476ec798d883564cf679acc4d"
+        },
+        {
+          "file": "el/el-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "d1b80af4af4c5a4130155bf1728f714901907714aaa2bdcb9f126cd588877a08"
+        },
+        {
+          "file": "el/el-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "cb0da028eff027d2ffebd6cb4b28a2b770b68ab4ca3d69bba1469bd2020cff39"
+        }
+      ]
+    },
+    "bg": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Сила на звуковите ефекти",
+            "after": "Ефекти"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Сила на музиката",
+            "after": "Музика"
+          },
+          {
+            "id": "m.json:12",
+            "before": "Разделителна способност",
+            "after": "Резолюция"
+          },
+          {
+            "id": "m.json:21",
+            "before": "СВЕТКАВИЧНО ПРИДВИЖВАНЕ",
+            "after": "УСТРЕМ"
+          }
+        ],
+        "sourceBeforeSha256": "d17a445f282f373b171e97f2c1fffe26ba1bfc5ca74dc013292aaace22a6d001",
+        "sourceSha256": "723c7407ef43964365e2da5b1a2bd0dc11ade205d4d3e98c3f859f8bcca9f86c",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-bg.zip",
+        "packageSha256": "3a99ccb8ef247e58eaafcd1de1b3143140a4d11fcbecb6502ae13aa4bc058da0",
+        "native": {
+          "m.json": "aba8f3fbc45361b776346cf4c7595f5c417fef38409b1ac6d97d83e76e02186f",
+          "ch.json": "a60dfe0ccd6e9edbc5ae2c671ce1b8a9db3b5cc01daab4c4f09689970bf095df",
+          "g.json": "50f39db626d9e1d5ed08c5c58a11b75df69b3f678a5a18788d89c12788d515f7",
+          "1.json": "dd8f960e1376604b11ac1ced216710c15460b9844134b9d1e273bc0f8afa12a7",
+          "2.json": "7deafe1362ac57a3e7f15bfbf9fa99d09407861a477d13796354be7157616bbf",
+          "3.json": "812d4705f87ca552d8923a7120780dd9c17591f911b47e003fb9040ffc0a38a2",
+          "4.json": "dae257b804726599d3d473fbdcfbea872827c0658794582e9ee3d44e5615e276",
+          "5.json": "714be34f01158f62deca2695ca706c13eef7b07502ae6dcf16d223aaf9ee90d2",
+          "6.json": "83af45a162d394389dff9ad28bea8aebf33e768b7aceb1d57ce44fdc37f9f86c",
+          "7.json": "6a98c264664972bc4b4c96d93a5b6c8f0d6920fa3c8992a760d84cd46ab86c5c",
+          "8.json": "3608b2c4be529110b638ad283d54293e6878048d74034c0b129a41498af9daf6",
+          "9.json": "60fdb0271e718407833c5fd3a4c9757399a0de3e52e69536eb038ae8e6e1cc6d",
+          "10.json": "656d195155e5e515e1d98e4b07a15aa02ca60e3632d7c71a07c4ce71345cb85f",
+          "11.json": "2a175c27224aaa529502b6171f29df4ae1249853048b507e9442feaaf3f02c48",
+          "12.json": "70bc8c96e2abc0e38452e48d354f9ccae4b2f3e1684aee91868e302e272c9c5a",
+          "13.json": "0ae14eac1beb2794756887ac49e2072618429d77a1b7bd982e10d0a077d583c2"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 182.9,
+          "fit": true
+        },
+        "11": {
+          "gap": 182.9,
+          "fit": true
+        },
+        "12": {
+          "gap": 111.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 128.7,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 713,
+        "rowGaps": [
+          186,
+          186,
+          114,
+          132
+        ]
+      },
+      "movement": {
+        "10": 2.99,
+        "8": 2.32
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-bg/capture.log",
+      "captureLogSha256": "bc72cfb0783e0ebaa356f83b7f4d0a2623965da1d1621a5f613d300f4f7309e2",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "bg/bg-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "7fa0dd13a2f05b0a5fd98993128c20855368b8c858ee0e8f58767fcd6a3d32c0"
+        },
+        {
+          "file": "bg/bg-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "172131145e841fc5106797cecdd9272957d8b16e5371056c89fe782109267538"
+        },
+        {
+          "file": "bg/bg-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "15bb662527814f505d19e1940be54ecab03fb3028d821bf685743ad5c8b75dd1"
+        },
+        {
+          "file": "bg/bg-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "de0a3d01feb1e106b7cbe0693970e5a8dfd7b1427d57fe94181363d3c49ac493"
+        },
+        {
+          "file": "bg/bg-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "d743cde40e4346ccd9543d773bcc1a321d76b676e92ca2d2189cc17386b9e30e"
+        },
+        {
+          "file": "bg/bg-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "1e4d706b98fab5b7a004e51d0f48a1e36bd7a283d3380fe525b1b700bb611478"
+        }
+      ]
+    },
+    "sr": {
+      "input": {
+        "source": "reviewed native translation",
+        "packageSha256": "2717354d6f7fd89dc2fb7aee556beb9a4b1add18588742547559a1457b9d322a",
+        "native": {
+          "m.json": "a525712a2c80989fb8c949ab61c9bbd250c82a82209ffcf8f1509a01a5519973",
+          "ch.json": "67f0705f1a19f1b9671dcb50b265d0cf5d236b71fef48be29b830a13c6686d1e",
+          "g.json": "51e3f23038d2bd64cf209788cc113e9854a19ef1a6bbe56e9ec87d6743a8f161",
+          "1.json": "246d6eeecd9fa949cf3d349bfc69c18d5c2d595a6282c901fd9eb40c0fd29d2a",
+          "2.json": "ed9eaef23e816ef29f1de518fa24e879c5d06234e85b45c4f54a05d937cb00a0",
+          "3.json": "0ed8f1687c360a593acea949612d481afc4a125449d882dda5b8a91824f57f24",
+          "4.json": "6dd54d7b4e9f212dcbe2319364e9e8031d70614f5f5b28b4108dede7119839a4",
+          "5.json": "bbbc03fd928e4a7ad143f06d85073262c41badfaaa829914d9d29b8140d9f02e",
+          "6.json": "6173df7ec2907a6fd186ccefcb18266aeca21ca17ad08066592820685ec4f6f7",
+          "7.json": "9013613ddd2d503ea0cb75680580a3e3237bb0bb339b2ef8826bca2f24d01457",
+          "8.json": "0848343009b74f3d0718e4ce4bbfdda95e026ecde3f4d3611deb5e79b95a943d",
+          "9.json": "20b32dd389e305e4b3cad541a60b5bd2f7f7d19b3efa76b207ec30e44a6fce76",
+          "10.json": "349873279f0f57c49d5d959acacc4e7b5a044729328d2071b869f17cd42c1a70",
+          "11.json": "eb0ae256d99d5d1415bbd8eacada3b7eb8c1dba0aae29a1460e1244b024f3b65",
+          "12.json": "de55cb293bb18d38656400a9c177c409b9db910d62c59e84b43048fe2d11e47b",
+          "13.json": "5f63b632851804262f02413b78d972f3b9de4e7774d5f6fada26b82b3c5275d9"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 67.0,
+          "fit": true
+        },
+        "11": {
+          "gap": 36.4,
+          "fit": true
+        },
+        "12": {
+          "gap": 112.0,
+          "fit": true
+        },
+        "13": {
+          "gap": 128.0,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 866,
+        "rowGaps": [
+          70,
+          39,
+          115,
+          131
+        ]
+      },
+      "movement": {
+        "10": 2.89,
+        "8": 2.39
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "sr/sr-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "313fd3fd962431eb75644343044cd078892bc655a79be0bb67e2bc0256469d51"
+        },
+        {
+          "file": "sr/sr-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "82475af357a1a7496b6042e9c8102d70a48d92d3b4c370767d26fa1d92711cc4"
+        },
+        {
+          "file": "sr/sr-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "e2b8c4a6cab48e30360679c321eef0b416b83398b19e323c1355bfcff90fb4f5"
+        },
+        {
+          "file": "sr/sr-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "0242440406741b2c93ed287ca1e23b5f27bb57821d150ddd29b857c26d1b3af9"
+        },
+        {
+          "file": "sr/sr-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "1820efecd033c0b5b31c138352c1fe61afa8cfa38eed37ed75efd021ae1e52c3"
+        },
+        {
+          "file": "sr/sr-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "2b1563665ff334d9ac011217432fa87b6a6d0c7b820029ffccb3d2af71599722"
+        }
+      ]
+    },
+    "sw": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "Kiwango cha Sauti",
+            "after": "Sauti"
+          },
+          {
+            "id": "m.json:11",
+            "before": "Kiwango cha Muziki",
+            "after": "Muziki"
+          },
+          {
+            "id": "m.json:12",
+            "before": "Vipimo vya Skrini (Pikseli)",
+            "after": "Azimio la skrini"
+          }
+        ],
+        "sourceBeforeSha256": "76a7f13dda9058c0bf20c6659bb33900bdb8241e7ba4219b2a34c59aba65f072",
+        "sourceSha256": "a25ebb6a77501cee382cb0bf1e7a63633d357050fd5cc1467329b71a3a3d757f",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-sw.zip",
+        "packageSha256": "622873d0e81a8fed1253e96bf43ffe5025caf78b0bf04af0043313e6be3fd40c",
+        "native": {
+          "m.json": "b85d1ca5390ad27c31939270d58173e9e2b61e529fe06e3b414bcb698c0c6500",
+          "ch.json": "ca0fc7a940001717546ad9d0c0bba9d8440768819a8638a5bd4983aa82e4aef5",
+          "g.json": "fdab5fd9053bfc1f71cbfa0138212885598527f78755568bd210f8456274e769",
+          "1.json": "56ae798f56944c98b097205b1b28ae447ffc8f48615ea8762799002ee98f571f",
+          "2.json": "36f19a8ff808ceb0b1c7bc320f913d489278bd7d05132a54fec78eae62c56bc1",
+          "3.json": "4d9e129e0e52d2d1a03175dab27ff5ed6901a38ed7d1f308bd7be1349918cc2f",
+          "4.json": "68d48514aaee6970a4a6568c4d823bad129417fa9d7fffd9a0fdc516be0bbd55",
+          "5.json": "8d42679228db5c697cb98bca3eca7ba4bef549d41aea66a3fbbb31de2657aac6",
+          "6.json": "78e7693077756760ed0d4adb2642021bb136bd8582de5e662fd9967163a78820",
+          "7.json": "d55ba8ee076d0860fec98fda2ef86b0d03731f55d0b4be60c53a1b34655d3382",
+          "8.json": "0f510095a1c6f715e1acd3bd31b02c7c4d50e1bd3e6929cf5284dce15d4a8ae0",
+          "9.json": "bf8d59163d63aacb6cea535b702d2f26c7626749e22d520d951a97a848d0c711",
+          "10.json": "1aa38b97ad1f4fbc67bc13ba4cd9349cb4d238c25f3715553bc5d8abc9db7281",
+          "11.json": "974fc9ca65b1ce6e7af8320926b08064d2fa50b2573603bac518e235696d8f22",
+          "12.json": "06f181f629d0920c504b70fd73ff6975009eb4eeed77d3dfd5eae265f027d1b0",
+          "13.json": "3eec6ce8dc1341d258e2732a328b12fa4547ac0a8a1f16399091adafb6f5655d"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 233.3,
+          "fit": true
+        },
+        "11": {
+          "gap": 209.6,
+          "fit": true
+        },
+        "12": {
+          "gap": 53.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 97.4,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 668,
+        "rowGaps": [
+          236,
+          212,
+          56,
+          100
+        ]
+      },
+      "movement": {
+        "10": 2.96,
+        "8": 2.29
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-stock/capture.log",
+      "captureLogSha256": "45b617f2cf4894004c5ae3c02623395267a463e46f0c2042a64ed660358463b4",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "sw/sw-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "5d55593f3f66857f7e031c394a72e96403fcd26762781a3edb0bb6fd60bef385"
+        },
+        {
+          "file": "sw/sw-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "26f599bf5aa14184d046d91f5033c832616beb54d86f3c175c76e64e869a745b"
+        },
+        {
+          "file": "sw/sw-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "009680d95c924a87c039b789d0575a64fcfefbc8d9cc3d2fbde38f238e2b0d28"
+        },
+        {
+          "file": "sw/sw-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "a50f7b6236fe553bf1e410fe6fdee73019437de6483c6a6165a965b31cb2454c"
+        },
+        {
+          "file": "sw/sw-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "5ec174beacfc7f17488c5d838fe60dfa0d4e47eadc4753ca05bd7504d366bb44"
+        },
+        {
+          "file": "sw/sw-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "df50f8f73e850a7046399395c1ce2dfaece1f575272ba18f93d06faad7e0fa70"
+        }
+      ]
+    },
+    "he": {
+      "input": {
+        "changes": [
+          {
+            "id": "m.json:10",
+            "before": "עוצמת אפקטים קוליים",
+            "after": "אפקטים"
+          }
+        ],
+        "sourceBeforeSha256": "df4b3bdc8ff2b656e09ffebdb56e7aa7e835535e3cddebddf55d7ce137d466be",
+        "sourceSha256": "decff6fa80ff138d45b3f02b72465b35194f3d49150acd28f73363fef4044e26",
+        "package": "dist/screenshots-all/locale-packages/awaria-1.0-he.zip",
+        "packageSha256": "470232a555802c6cce0b082df84c3030a64adbea501118a7ae377518c1697a9f",
+        "native": {
+          "m.json": "3fecf756202b8d63605a04efbfad4c4477a9b556834cfca20dcccdb1d876f800",
+          "ch.json": "d1f83ac9c7d1ba437061a5ad652dafe540f91d1c11e59dbbedba5c879fe42931",
+          "g.json": "09289232c16f4980ef1aafdb0bb3d50badcc1887e533b37f895e23d246997c4f",
+          "1.json": "ad692c28d844cfbaff1046af1ac5a95cd500a2d7b11e4d9af53bad442e98176f",
+          "2.json": "a2133d83049078da4ec958ffc77ccfe08e669c5324beea70d8cf04e638225e8f",
+          "3.json": "a8db7555c446acd7432d2d2672cb601444f0ce1ccc5ebdaa253569994bf03d10",
+          "4.json": "2b1bed2b10f8fb88149e64c228fbbe3818d293c661657f5ec452391c783c18bb",
+          "5.json": "c1df30e27afdf0b504a0e2628d32b8692f0be28e6fc54edc8e89e29e4e153dcb",
+          "6.json": "a9c8b6b58e9ae369820354c5e15d644162c14504bf04f9f0c6aaee756e156215",
+          "7.json": "74ee4aa39988fadd49401fcde78b13684db7648a5afcdc82f169afdff63955fc",
+          "8.json": "42541949a6bc933d905219a285acc217f238123f0bd7fefd87a08700e910c5bf",
+          "9.json": "e6beb2666829eb696d1af422046d4f6c5d0add10c1fa17b7df3c62a50eda5e77",
+          "10.json": "de9e00598b47ce033c68c522f2978dd773dfa37467c3cbb8010de0c334a3aa2e",
+          "11.json": "9394cdf045e733ae51fcb78c8950f91603f7ddef7e872308b9d7d097ae3282fa",
+          "12.json": "c7875654a7f18bb6c56abb2f0c44a0168c4f1cbb4cfa1f13594b8a9abd5ed080",
+          "13.json": "a05d259fe988c98c07f40364e2b2778d278d2827b76f9d4d42ec06ce9ab305d7"
+        }
+      },
+      "renderer": "adjusted script layout",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "10": {
+          "gap": 133.6,
+          "fit": true
+        },
+        "11": {
+          "gap": 116.1,
+          "fit": true
+        },
+        "12": {
+          "gap": 138.3,
+          "fit": true
+        },
+        "13": {
+          "gap": 273.7,
+          "fit": true
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 94,
+        "titleRight": 358,
+        "rowGaps": [
+          137,
+          119,
+          142,
+          277
+        ]
+      },
+      "movement": {
+        "10": 2.81,
+        "8": 2.33
+      },
+      "dialogue": {
+        "4": {
+          "event": 3,
+          "lines": 2,
+          "truncated": false
+        },
+        "12": {
+          "event": 5,
+          "lines": 2,
+          "truncated": false
+        }
+      },
+      "frameEdgeFlags": [],
+      "captureLog": "dist/screenshots-all/work/final-he/capture.log",
+      "captureLogSha256": "003316a17e985276fa28144e419911104abe79da52777fe19f35f5e2dd2da577",
+      "completion": {
+        "exitCode": 0
+      },
+      "frames": [
+        {
+          "file": "he/he-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "4c535d303cc68c9d6a60bb21cded0bd91bedbd8bd03bec184d49fc64342fd347"
+        },
+        {
+          "file": "he/he-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "7864541a7fb2fe1e0452a6ab6ff688463bd9a7caf932b341db114c2239893d91"
+        },
+        {
+          "file": "he/he-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "15c839ef0927f872f6f183ec71b52529de8f01db543712ff10a198489a68317f"
+        },
+        {
+          "file": "he/he-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "ab70b0db8823a6978ca0c1361ddcc4ab6d7fab994c0939d6f273406c430ce01f"
+        },
+        {
+          "file": "he/he-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "df4c806d6e4a86dcd3875df035e671e40d29482df4e87999cc5259e494cecf5a"
+        },
+        {
+          "file": "he/he-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "7c74422ae6698fcd6adb350b9a479a865bc534c931844ae85e82017cc6a8e4fb"
+        }
+      ]
+    },
+    "ru": {
+      "input": {
+        "source": "Russian settings update",
+        "packageSha256": "dcf41598906ffdec0e7bfd458605f54356e4bdfcdfdbb013b2a1bd5eec95812f",
+        "native": {
+          "m.json": "05de47bd0fc5576154fe8366131e57ee8c0bb9add6001ea859f537b2c311854b",
+          "ch.json": "41d10ee8c91e0594116288ec5bee433e9eb6e83f0004b9fcfddec46f605a0d36",
+          "g.json": "3e6c1a748b9394773f50267bbbfef5d79f4ad6eb7da4479e2bce2812ccaac33f",
+          "1.json": "11a93c2c8de6441e38a9fa16ca574252b7e9001db2710d29b7c63c98e3bfbe1a",
+          "2.json": "ff060ca68f9f84eae73135abcb574549945b5f79841d634405a1e939732e346e",
+          "3.json": "878dc260d412fe1a8271e94a37177fb0d9d5f1d5febaacacaa80460851be7005",
+          "4.json": "cd4182bad26ce284c2f5e94b7360d3454daf8447eb7bda37f3b93050ff1bf964",
+          "5.json": "736446ef6356c6bd99bc742acc544c252de382cba955e20f5b2579e9216aad36",
+          "6.json": "95cc1637fbb4db61382e379b17b85952f0d9ac8de87e2daee1324e3605e3f984",
+          "7.json": "45e4887de1c8f1803b68da0df5fb3afd9d598a0409f26a478416a163f267c980",
+          "8.json": "d44c24add719423410e39bc0118273da522fdcd88a9d705f948dc0883e49d734",
+          "9.json": "aa8475879b078bfa5baf0c1aca81fdad373ee8df9f7b65c516c5ea913ea5ecd3",
+          "10.json": "4ddfc9ed248e381d3cb919dd2c27c37ea9cbcbe249dc4983e2177e9400fed64b",
+          "11.json": "e0ed04822be3908a35a1055f9115f81633b6d2f9ed7b19f9a8423e151b588185",
+          "12.json": "0f5bd52040be902e98a77f82ec1a465e123b42307bbd6df2c8018646ed03c7cc",
+          "13.json": "8ad9747b4e6c1fdb40c7e532c040b2f247bd91a1167ef014fea29cd4a171737b"
+        }
+      },
+      "renderer": "stock renderer",
+      "settingsPage": "general",
+      "settingsGeometry": {
+        "Звуки": {
+          "value": "70%",
+          "gapPixels": 213.5
+        },
+        "Музыка": {
+          "value": "50%",
+          "gapPixels": 175.7
+        },
+        "Разрешение": {
+          "value": "1440x900",
+          "gapPixels": 91.9
+        },
+        "Во весь экран": {
+          "value": "Выкл.",
+          "gapPixels": 55.3
+        }
+      },
+      "settingsPixels": {
+        "titleLeft": 98,
+        "titleRight": 713,
+        "rowGaps": [
+          216,
+          178,
+          95,
+          59
+        ]
+      },
+      "movement": null,
+      "dialogue": null,
+      "frameEdgeFlags": [],
+      "reusedReceipt": "review/ru-settings.json",
+      "frames": [
+        {
+          "file": "ru/ru-01-gameplay-level-10.png",
+          "kind": "gameplay",
+          "scene": 10,
+          "sha256": "5a77a50219b3620b1189bf0dd29058744e66c89b6215cace06c549d866d8ca63"
+        },
+        {
+          "file": "ru/ru-02-gameplay-level-08.png",
+          "kind": "gameplay",
+          "scene": 8,
+          "sha256": "3711ff14b0be92ca383ae5b00bb2f4b1c5ec92866887ca913e0dac680d9a810a"
+        },
+        {
+          "file": "ru/ru-03-main-menu.png",
+          "kind": "interface",
+          "scene": 0,
+          "sha256": "9614d9960dd7d64eda9c8970457267c5c5a3f62aab8ec232ed0d84d55a81fb93"
+        },
+        {
+          "file": "ru/ru-04-settings.png",
+          "kind": "interface",
+          "scene": 5,
+          "sha256": "a31f3f49baebb7de39783f35e3dc764e01452484da6d6399e720409a38f886f5"
+        },
+        {
+          "file": "ru/ru-05-cutwire.png",
+          "kind": "cutscene",
+          "scene": 4,
+          "sha256": "9dc0ace892d16ed10c494a8370450e6e62ac953b1cb28bdf5dcafebccfac7427"
+        },
+        {
+          "file": "ru/ru-06-possession.png",
+          "kind": "cutscene",
+          "scene": 12,
+          "sha256": "1966b7510a36df7bd377fbc83f6818488ce4bd8f843db98fe3ceedf29d313444"
+        }
+      ]
+    }
+  },
+  "crossOverIcu": {
+    "version": "77.1",
+    "release": "https://github.com/unicode-org/icu/releases/tag/release-77-1",
+    "libraryDigests": {
+      "icu.dll": "b58b8061526450ab9b1510fdc86ab1b739e679d811002b20ba5930f2c313f1c5",
+      "icuuc77.dll": "c32696ca01b35c1b26a9146f3fd7544abbbec9586a6ef30765e618ed9c0f486d",
+      "icudt77.dll": "34802b95108b76308f4b25b99010fd99bf0e4e320241efade51218a53a4e9ee0"
+    }
+  },
+  "settingsPixelChecks": {
+    "rows": 124,
+    "minimumGapPixels": 12
+  }
+}

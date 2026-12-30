@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the checked Awaria renderer and the four original reviewed locale ZIPs."""
+"""Package the checked Awaria renderer and four compatible locale ZIPs."""
 
 import argparse
 import io
@@ -8,7 +8,7 @@ from pathlib import Path
 import runpy
 from zipfile import ZipFile
 
-from build_fonts import ASSET, LOCALES, ROOT, digest, load_json
+from build_fonts import ASSET, LOCALES, ROOT, corpus, digest, load_json
 
 
 def pack(stage, languages, destination):
@@ -35,16 +35,33 @@ def pack(stage, languages, destination):
     if (digest(payload[f"renderer/Awaria_Data/{ASSET}"]) != fonts["assetSha256"]
             or digest(payload["renderer/Awaria_Data/Managed/Unity.TextMeshPro.dll"]) == pins["stock"]["Managed/Unity.TextMeshPro.dll"]):
         raise ValueError("Renderer binaries do not match the verified font and TMP patch.")
+    native = runpy.run_path(str(ROOT / "tools/localize.py"))
+    inventory = load_json(ROOT / "source-manifest.json")
+    locale_config = load_json(ROOT / "translations/locales.json")
+    reviewed_text = corpus(languages, review)
     with ZipFile(languages) as reviewed:
         for locale in LOCALES:
             record = review["locales"][locale]
             source = layout["locales"][locale]
-            if (source["translationSha256"] != record["translationSha256"]
+            translation = (ROOT / "translations" / f"{locale}.json").read_bytes()
+            translation_digest = digest(translation)
+            if (source["translationSha256"] != translation_digest
                     or source["checkedRows"] != 201 or source["shapedRows"] != 190):
                 raise ValueError(f"Incomplete layout checks for {locale}")
             zip_bytes = reviewed.read(record["package"])
             if digest(zip_bytes) != record["packageSha256"]:
                 raise ValueError(f"Reviewed ZIP mismatch: {locale}")
+            if translation_digest != record["translationSha256"]:
+                rows = json.loads(translation)
+                rules = native["locale_rules"](locale, locale_config[locale]["chapter10"])
+                files = native["validate_target"](inventory, rows, **rules)
+                known = set("".join(reviewed_text[locale].values()))
+                for name, lines in rows.items():
+                    for index, text in enumerate(lines, 1):
+                        key = f"{name}:{index}"
+                        if key in reviewed_text[locale] and not set(text) <= known:
+                            raise ValueError(f"Refresh the font audit for new characters in {locale}/{key}")
+                zip_bytes = native["archive_bytes"](files, native["BATCH_INSTRUCTIONS"], "Install.txt")
             payload[f"languages/{record['package']}"] = zip_bytes
     documents = ROOT / "tools/script_rendering"
     payload["licenses/OFL-1.1.txt"] = (documents / "fonts/NotoSansDevanagari-OFL.txt").read_bytes()
@@ -65,7 +82,6 @@ def pack(stage, languages, destination):
     }
     payload["manifest.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode()
     instructions = (documents / "INSTALL.ru.txt").read_bytes()
-    native = runpy.run_path(str(ROOT / "tools/localize.py"))
     data = native["archive_bytes"](payload, instructions, "INSTALL.ru.txt")
     with ZipFile(io.BytesIO(data)) as package:
         expected = {**payload, "INSTALL.ru.txt": instructions}
