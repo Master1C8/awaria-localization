@@ -212,3 +212,11 @@ The original frames are in `dist/ru-screenshots/native/` and
 [capture receipt](review/ru-screenshots.json) binds the locale, scene IDs,
 native frames, and archive hashes. Two frames received a visual spot check.
 Full gallery review remains pending.
+
+The revised [six-frame set](dist/ru-screenshots-mixed/awaria-ru-6-screenshots.zip)
+includes active gameplay on levels 10 and 8, the main menu, the pause menu on
+level 5, and the original Cutwire and possession cutscene PNGs. Level 10 shows
+the Russian dash tutorial. Level 8 has a numeric HUD. The pause menu replaces
+the settings screen, where the Russian labels overlap their values. See the
+[capture receipt](review/ru-screenshots-mixed.json) for the source and hash of
+each 1280 × 720 frame.
