@@ -118,8 +118,11 @@ function Resolve-GameFolder {
         }
         foreach ($library in $libraries) { $candidates += Join-Path $library 'steamapps/common/Awaria' }
     }
-    $found = @($candidates | ForEach-Object { Get-FullPath $_ } | Select-Object -Unique |
-        Where-Object { [IO.File]::Exists((Join-Path $_ 'Awaria.exe')) })
+    $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
+    $found = @(foreach ($candidate in $candidates) {
+        $path = Get-FullPath $candidate
+        if ($seen.Add($path) -and [IO.File]::Exists((Join-Path $path 'Awaria.exe'))) { $path }
+    })
     if ($found.Count -ne 1) { throw 'Choose your installed Awaria folder with Game folder.' }
     return $found[0]
 }
