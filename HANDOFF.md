@@ -23,6 +23,17 @@ contains the renderer used for those frames. Capture ran on the Windows itch.io
 build in CrossOver. The [gallery receipt](review/all-screenshots.json) records
 settings measurements, artifact hashes and verification coverage.
 
+### VN Revival upload
+
+The production `awaria` card has six screenshots in each of 30 languages.
+The authenticated latest-draft export verified 180 source-to-WebP matches.
+See the [upload receipt](dist/screenshots-all/work/site-upload-receipt.json).
+Awaria was absent from the public screenshot inventory. VN Revival
+rejected the six Polish frames because Polish is an official-only locale and
+English is the source locale. The first transaction rolled back before the
+eligible sets were applied. Individual visual review of the hosted files is
+pending in the private review queue.
+
 ## Current Russian settings delivery
 
 December 30, 2026. The native settings menu uses a fixed value column. Three
