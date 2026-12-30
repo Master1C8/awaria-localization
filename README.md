@@ -10,6 +10,9 @@ Scene-embedded labels, textures, Steam achievements and the separate DLC
 document are outside the native `local/` package. The game and its assets
 are available from the developer. [Official English release](https://vanripper.itch.io/awaria)
 
+See the [recovery archive](ARCHIVE.md) for the pinned build input, accepted
+Windows installer and gallery evidence.
+
 ## Package from source
 
 Run from the repository root with Python 3.9 or later.
@@ -43,8 +46,8 @@ Build using Python with Pillow, 64-bit MinGW-w64, and the pinned Windows
 renderer archive recorded in `review/all-screenshots.json`.
 
 ```sh
-python3 -B installer/build_windows.py dist/windows-installer \
-  --renderer dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip
+python3 -B installer/build_windows.py dist/rebuild \
+  --renderer dist/recovery/awaria-1.0-hi-rtl-windows.zip
 ```
 
 When refreshing the renderer, verify the original and patched Unity objects for
@@ -65,7 +68,7 @@ all 29 languages. The [Russian settings receipt](review/ru-settings.json) and
 menu updates and screenshot verification.
 
 For Hindi, Arabic, Persian and Hebrew on the Windows itch.io build, use
-`dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip`. It includes
+`awaria-1.0-hi-rtl-windows.zip` from the [recovery archive](ARCHIVE.md). It includes
 the renderer patch and four native text ZIPs. See the
 [installation instructions](tools/script_rendering/INSTALL.ru.txt) and
 [verification](HANDOFF.md#hindi-and-right-to-left-rendering).

@@ -1,0 +1,13 @@
+@everyone
+
+Awaria — VN Revival localization in 29 languages
+
+The generators in vanripper’s haunted tunnels keep breaking down. Craft replacement parts and dodge ghost attacks as you race to get them running again.
+
+The pre-translated localization comes in one Windows installer. Version 1.0.1 supports Awaria 1.0 on Steam (build 16824411) and itch.io (upload 12467562). Pick your language, click Install localization, then Launch game.
+
+Languages (29)
+Chinese (Simplified), Russian, Spanish, Latin American Spanish, Portuguese (Brazilian), Japanese, German, Korean, French, Turkish, Chinese (Traditional), Italian, Thai, Vietnamese, Indonesian, Ukrainian, Arabic, Czech, Hungarian, Dutch, Persian, Romanian, Hindi, Filipino, Greek, Bulgarian, Serbian, Swahili, Hebrew.
+
+Choose your language and download
+https://vnrevival.fun/share/awaria

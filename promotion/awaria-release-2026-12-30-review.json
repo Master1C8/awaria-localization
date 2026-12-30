@@ -1,0 +1,19 @@
+{
+  "posterSha256": "a957bd2f498fbd5bde6247d8d6937277382f7446c7af6bb115366cf2838cb58c",
+  "sourceSha256": "7bc79d1913d4db166c0fc0e5bcbc8a84380db1b27f579fea33f7e36230c4427d",
+  "previewSha256": "ecd2b7e2fff03c93f9b328cd22fa3d7028bbcacd0e3093fbe296bcd112257c2d",
+  "sourceScreenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274300/ss_17e35f710e74270354a5404e479a39c3540b2143.1920x1080.jpg?t=1734385783",
+  "publicGameUrl": "https://vnrevival.fun/share/awaria",
+  "captions": {
+    "telegram": {
+      "characters": 930,
+      "fileSha256": "e309e893c0db2119d835944e357e49230d26b70f51a858192f9b465e73458ead",
+      "captionSha256": "7a937ca34c824da95a66fbbaf9a73b6c7e314d62bb1a7190898ba779ccbeef73"
+    },
+    "discord": {
+      "characters": 838,
+      "fileSha256": "caaa3ccf133bb7836ac4275e0d6a310f621c0e24b4ec9acb91a58feeb116cc13",
+      "captionSha256": "bed051639961395555a82704afd642ac7b05f232c2e8f3fb285240b2a02fbb37"
+    }
+  }
+}

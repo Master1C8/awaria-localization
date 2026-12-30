@@ -1,0 +1,15 @@
+Awaria на 29 языках
+
+В коротком экшене vanripper нужно чинить генераторы в тоннелях с призраками. Изготавливайте детали и доставляйте их, уворачиваясь от атак.
+Готовый перевод для Windows. Установщик 1.0.1 поддерживает Awaria 1.0 из Steam и itch.io.
+
+Awaria in 29 languages
+
+In vanripper’s short action game, repair generators in haunted tunnels. Craft and deliver parts while dodging attacks.
+Pre-translated localization for Windows. Installer 1.0.1 supports Awaria 1.0 from Steam and itch.io.
+
+Языки / Languages (29)
+Chinese (Simplified), Russian, Spanish, Latin American Spanish, Portuguese (Brazilian), Japanese, German, Korean, French, Turkish, Chinese (Traditional), Italian, Thai, Vietnamese, Indonesian, Ukrainian, Arabic, Czech, Hungarian, Dutch, Persian, Romanian, Hindi, Filipino, Greek, Bulgarian, Serbian, Swahili, Hebrew.
+
+Выбрать язык и скачать / Choose your language and download
+https://vnrevival.fun/share/awaria

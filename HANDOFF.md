@@ -5,9 +5,13 @@ Canonical project: `/Users/antonkrutov/Desktop/Awaria`.
 Initial delivery used static preparation of the native `local/` replacement.
 The loader reads a single active `local/` directory.
 
+The [recovery archive](ARCHIVE.md) indexes the retained installer, build
+inputs and acceptance evidence. The `dist/` paths in earlier delivery
+records identify their original working locations.
+
 ## Windows installer 1.0.1
 
-The [Windows release ZIP](dist/installer-steam/final/Awaria-1.0.1-Windows.zip)
+The [Windows release ZIP](https://vnrevival.fun/api/mod-files/file/awaria-windows-6b8e903c75e9.zip)
 supports Steam app `3274300`, build `16824411`, and itch.io Windows upload
 `12467562`. The [build commit](https://github.com/Master1C8/awaria-localization/commit/d2b8e22)
 produced SHA-256 `6b8e903c75e9a418525f18d2aeda903a1f36ca4db33fd73e474ab652ea246571`.
@@ -33,8 +37,8 @@ December 30, 2026. Windows ModFiles `214` is the public [1.0.1 download](https:/
 The full anonymous HTTPS download matched the Windows-tested ZIP byte for
 byte. The release note matched the stored translations on all 31 public pages.
 The site registered the checksum, build provenance and installer guide in
-source commit `9b4edb0d`. The [GUI logs](dist/installer-steam/acceptance-resume.log)
-and [final launch receipt](dist/installer-steam/launch-user.log) record the run.
+source commit `9b4edb0d`. The GUI log and final launch receipt in the
+[acceptance evidence ZIP](ARCHIVE.md#acceptance-records) record the run.
 
 ## Windows installer 1.0.0
 
@@ -62,7 +66,7 @@ and [site receipt](dist/install-release/site-receipt.json).
 
 ## Multilingual screenshots
 
-The [complete screenshot ZIP](dist/screenshots-all/awaria-31-languages-186-screenshots.zip)
+The complete screenshot ZIP in the [recovery archive](ARCHIVE.md)
 contains 31 language folders, including original English and official Polish.
 Each folder contains two gameplay frames, the main menu, settings, and two
 cutscenes. All screenshots are native 1280 × 720 Unity captures. The Russian
@@ -72,7 +76,7 @@ The settings layout checks covered sound, music, resolution and fullscreen
 in every locale. Twenty-five labels changed across fourteen locale sources.
 The Bulgarian dash prompt was also shortened to fit the gameplay HUD.
 The RTL renderer keeps the native left edge when right-aligning to a narrow
-control would clip the text. The revised [Hindi and RTL package](dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip)
+control would clip the text. The revised Hindi and RTL package in the recovery archive
 contains the renderer used for those frames. Capture ran on the Windows itch.io
 build in CrossOver. The [gallery receipt](review/all-screenshots.json) records
 settings measurements, artifact hashes and verification coverage.

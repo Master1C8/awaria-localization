@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Awaria.NativeCapture</AssemblyName>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(UnityManaged)/UnityEngine.CoreModule.dll" Private="false"/>
+    <Reference Include="UnityEngine.UIModule" HintPath="$(UnityManaged)/UnityEngine.UIModule.dll" Private="false"/>
+    <Reference Include="UnityEngine.UI" HintPath="$(UnityManaged)/UnityEngine.UI.dll" Private="false"/>
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(UnityManaged)/UnityEngine.AudioModule.dll" Private="false"/>
+    <Reference Include="UnityEngine.ScreenCaptureModule" HintPath="$(UnityManaged)/UnityEngine.ScreenCaptureModule.dll" Private="false"/>
+    <Reference Include="UnityEngine.ImageConversionModule" HintPath="$(UnityManaged)/UnityEngine.ImageConversionModule.dll" Private="false"/>
+    <Reference Include="Unity.TextMeshPro" HintPath="$(UnityManaged)/Unity.TextMeshPro.dll" Private="false"/>
+    <Reference Include="Unity.InputSystem" HintPath="$(UnityManaged)/Unity.InputSystem.dll" Private="false"/>
+
+  </ItemGroup>
+</Project>
