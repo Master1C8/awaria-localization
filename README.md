@@ -25,6 +25,28 @@ sixteen UTF-16LE files with BOM and original CRLF boundaries. The ZIP
 includes [Russian installation instructions](Установка.txt).
 See [current verification and scope](HANDOFF.md).
 
+## Windows installer
+
+The installer bundles all 29 community translations for Awaria 1.0 on Windows.
+Extract the ZIP, run `Awaria Installer.exe`, choose a language, and click
+**Install localization**. The installer keeps the original English or official
+Polish files so **Restore original game language** can restore them.
+
+The build targets the verified itch.io Windows build. The launcher is adapted
+from the Project T.H.R.U.S.T. Windows installer at
+`a2d2fe28e7121bfa279c159a2c673c4521f5d3a2`. The worker applies Awaria's own
+native `local/` files and preserves the original files for rollback.
+
+Build using Python with Pillow, 64-bit MinGW-w64, and the pinned Windows
+renderer archive recorded in `review/all-screenshots.json`.
+
+```sh
+python3 -B installer/build_windows.py dist/windows-installer \
+  --renderer dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip
+```
+
+For players, see [installer instructions](installer/INSTALL.txt).
+
 The 28 additional languages are recorded in `translations/locales.json`.
 To check or package one of them, pass its explicit code, for example
 `python3 -B tools/localize.py package dist/awaria-1.0-ja.zip --locale ja`.
