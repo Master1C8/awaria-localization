@@ -32,10 +32,12 @@ Extract the ZIP, run `Awaria Installer.exe`, choose a language, and click
 **Install localization**. The installer keeps the original English or official
 Polish files so **Restore original game language** can restore them.
 
-The build targets the verified itch.io Windows build. The launcher is adapted
+The installer supports Steam build `16824411` and itch.io upload `12467562`.
+The launcher is adapted
 from the Project T.H.R.U.S.T. Windows installer at
 `a2d2fe28e7121bfa279c159a2c673c4521f5d3a2`. The worker applies Awaria's own
-native `local/` files and preserves the original files for rollback.
+native `local/` files and preserves the original files for rollback. It keeps
+Steam's original sprite data when applying the font patch.
 
 Build using Python with Pillow, 64-bit MinGW-w64, and the pinned Windows
 renderer archive recorded in `review/all-screenshots.json`.
@@ -44,6 +46,12 @@ renderer archive recorded in `review/all-screenshots.json`.
 python3 -B installer/build_windows.py dist/windows-installer \
   --renderer dist/screenshots-all/renderer/awaria-1.0-hi-rtl-windows.zip
 ```
+
+When refreshing the renderer, verify the original and patched Unity objects for
+both editions. `installer/game-inputs.json` binds the Steam sprite copy range to
+the exact original asset, renderer template and reconstructed asset. The range
+must contain all edition-specific sprite bytes and leave the font changes and
+audio references intact. The builder rejects a different renderer template.
 
 For players, see [installer instructions](installer/INSTALL.txt).
 

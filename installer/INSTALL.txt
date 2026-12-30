@@ -1,5 +1,5 @@
 AWARIA — VN Revival language installer
-Windows x64 · Awaria 1.0 (itch.io Windows release, upload 12467562)
+Windows x64 · Awaria 1.0 (Steam build 16824411 or itch.io upload 12467562)
 
 1. Extract the complete ZIP into one folder.
 2. Close Awaria. Open Awaria Installer.exe and choose your language.
@@ -14,4 +14,4 @@ files present before the first installation. The installer keeps the original
 files in .vnrevival-awaria and preserves saves. Keep that backup folder.
 
 Arabic, Persian and Hebrew use the ICU component in Windows 10 version 1903
-or later. The ZIP uses the Awaria 1.0 itch.io renderer and font patch.
+or later. The installer adapts its font patch to the installed edition.

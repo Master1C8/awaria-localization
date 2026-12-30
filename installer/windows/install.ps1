@@ -216,6 +216,16 @@ function Assert-Renderer($Paths, $Expected, [bool]$Patched) {
     elseif (Test-Path -LiteralPath $Paths.layout) { throw 'An unknown Awaria script layout DLL is already installed.' }
 }
 
+function Copy-SteamRenderer([string]$Template, [string]$Original, [string]$Destination, $Profile) {
+    Assert-File $Original $Profile.stockAssets
+    $stock = [IO.File]::ReadAllBytes($Original)
+    $output = [IO.File]::ReadAllBytes($Template)
+    $range = $Profile.spriteRange
+    # Restore the original Steam sprites while preserving the verified fallback fonts.
+    [Array]::Copy($stock, [int]$range.stockOffset, $output, [int]$range.templateOffset, [int]$range.length)
+    [IO.File]::WriteAllBytes($Destination, $output)
+}
+
 try {
     $BaseDirectory = Get-FullPath $BaseDirectory
     Assert-PlainParents $BaseDirectory
@@ -230,7 +240,7 @@ try {
     Assert-PlainParents (Join-Path $game 'Awaria_Data/Managed')
     foreach ($item in $manifest.gameFiles.PSObject.Properties) {
         if ((Get-FileDigest (Join-Path $game $item.Name)) -cne $item.Value) {
-            throw 'This Windows build does not match the supported Awaria 1.0 itch.io release.'
+            throw 'This Windows build does not match a supported Awaria 1.0 Steam or itch.io release.'
         }
     }
 
@@ -247,6 +257,7 @@ try {
     Recover-Transaction
     $targets = Get-Targets
     $originalAssets = As-Map $manifest.stockRenderer
+    $templateAssets = As-Map $manifest.renderer
     $updatedAssets = As-Map $manifest.renderer
     $allPacks = As-Map $manifest.languageFiles
     $previous = $null
@@ -256,6 +267,7 @@ try {
         if ($previous.schemaVersion -ne 1 -or $previous.active -cnotin ($available + 'original')) {
             throw 'The existing Awaria language receipt is invalid.'
         }
+        Assert-Plain $targets.original
         Assert-Tree $targets.local (As-Map $previous.localFiles)
         Assert-Renderer $targets (As-Map $previous.renderer) ($previous.active -cne 'original')
         Assert-Tree $targets.languages (As-Map $previous.languageFiles)
@@ -268,8 +280,18 @@ try {
             !(Same-Tree $stockLocal (As-Map $manifest.originals.pl))) {
             throw 'The local folder contains a different translation or additional files. Keep it backed up and select a clean Awaria installation.'
         }
-        Assert-Renderer $targets $originalAssets $false
     }
+    $stockAssetPath = if ($previous) { Join-Path $targets.original 'assets' } else { $targets.assets }
+    $stockAssetDigest = Get-FileDigest $stockAssetPath
+    $steamRenderer = $manifest.steamRenderer
+    $isSteam = $stockAssetDigest -ceq $steamRenderer.stockAssets
+    if ($isSteam) {
+        $originalAssets.assets = $steamRenderer.stockAssets
+        $updatedAssets.assets = $steamRenderer.patchedAssets
+    } elseif ($stockAssetDigest -cne $originalAssets.assets) {
+        throw 'The game assets do not match a supported Awaria 1.0 Steam or itch.io release.'
+    }
+    if (!$previous) { Assert-Renderer $targets $originalAssets $false }
     $isOriginal = $RuntimeCode -ceq 'original'
     if ($Launch) {
         if (!$previous -or $previous.active -cne $RuntimeCode) { throw 'Install the selected language before launching.' }
@@ -282,7 +304,7 @@ try {
     }
     $packageLanguages = Join-Path $BaseDirectory 'languages'
     Assert-Tree $packageLanguages $allPacks
-    foreach ($name in $updatedAssets.Keys) { Assert-File (Join-Path $BaseDirectory "renderer/$($manifest.rendererFiles.$name)") $updatedAssets[$name] }
+    foreach ($name in $templateAssets.Keys) { Assert-File (Join-Path $BaseDirectory "renderer/$($manifest.rendererFiles.$name)") $templateAssets[$name] }
     if ($previous -and $previous.active -ceq $RuntimeCode -and $previous.package -ceq $manifest.revision) {
         Write-Status SUCCESS $game
         exit 0
@@ -327,8 +349,14 @@ try {
         }
         $sourceFile = if ($isOriginal) { Join-Path $backup $name }
             else { Join-Path $BaseDirectory "renderer/$($manifest.rendererFiles.$name)" }
-        Assert-File $sourceFile $wantedRenderer[$name]
-        [IO.File]::Copy($sourceFile, (Join-Path $staged $name))
+        $destination = Join-Path $staged $name
+        if ($isSteam -and !$isOriginal -and $name -ceq 'assets') {
+            Copy-SteamRenderer $sourceFile (Join-Path $backup 'assets') $destination $steamRenderer
+        } else {
+            Assert-File $sourceFile $wantedRenderer[$name]
+            [IO.File]::Copy($sourceFile, $destination)
+        }
+        Assert-File $destination $wantedRenderer[$name]
         $plans[$name] = $true
     }
     $newReceipt = [ordered]@{ schemaVersion=1; package=$manifest.revision; active=$RuntimeCode;

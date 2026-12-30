@@ -14,7 +14,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 WINDOWS = ROOT / "installer/windows"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 RENDERER_FILES = {
     "assets": "Awaria_Data/sharedassets0.assets",
     "tmp": "Awaria_Data/Managed/Unity.TextMeshPro.dll",
@@ -136,11 +136,15 @@ def payload(renderer_path):
         "en": {key: value["sha256"] for key, value in game["files"].items()},
         "pl": build["originalPolish"],
     }
+    steam_renderer = build["steamRenderer"]
+    if renderer_hashes["assets"] != steam_renderer["templateAssets"]:
+        raise ValueError("Recheck the Steam sprite range against the new renderer asset.")
     spec = {
         "schemaVersion": 1, "game": "awaria", "uploadId": 12467562, "version": VERSION,
         "gameFiles": build["gameFiles"], "originals": recognized_originals,
         "stockRenderer": {"assets": audit["sharedassets0.assets"],
                           "tmp": audit["Managed/Unity.TextMeshPro.dll"]},
+        "steamRenderer": steam_renderer,
         "renderer": renderer_hashes, "rendererFiles": RENDERER_FILES,
         "locales": locales, "languageFiles": language_files,
     }

@@ -4,6 +4,18 @@
     "UnityPlayer.dll": "62786941efd9b40eb6e1a27c96df8024bde9f8bdf979d826e6ec769534cd8e06",
     "Awaria_Data/Managed/Assembly-CSharp.dll": "cf345197144f7acd40a5bf94fc0e21d806ac47d2ebe81cfb22c2f4b8522895bc"
   },
+  "steamRenderer": {
+    "appId": 3274300,
+    "buildId": 16824411,
+    "stockAssets": "45de2064e577762d7a93a94314a3626a3e3a126814d7b2d6b1d3dd5a48ffea0a",
+    "templateAssets": "a5c14649c6c9378356ed7c2d5a2db39f058177493719bd027a3f593d23be7d2a",
+    "patchedAssets": "91bf945d10c498a4a0731f182377f4e2ac4004b39ce895da795522862e4e84aa",
+    "spriteRange": {
+      "stockOffset": 19014024,
+      "templateOffset": 19014312,
+      "length": 909600
+    }
+  },
   "originalPolish": {
     "m.json": "704440f3d832134241b3098f7e91354674fc68f3dddb783348111dddb609fb76",
     "ch.json": "c1d89b4bf1f46b3c594ab1328ff88cea7ec82a892b680a64e5b1c9401a486424",
