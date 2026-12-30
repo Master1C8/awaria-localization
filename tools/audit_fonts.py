@@ -140,16 +140,23 @@ def corpus(archive_path, review):
     with ZipFile(archive_path) as outer:
         for locale, receipt in review["locales"].items():
             data = outer.read(receipt["package"])
-            source = ROOT / "translations" / f"{locale}.json"
-            rows = load_json(source)
-            if (sha256(data).hexdigest() != receipt["packageSha256"]
-                or sha256(source.read_bytes()).hexdigest() != receipt["translationSha256"]):
-                raise ValueError(f"Reviewed locale hash mismatch: {locale}")
+            if sha256(data).hexdigest() != receipt["packageSha256"]:
+                raise ValueError(f"Reviewed package hash mismatch: {locale}")
             rules = {} if locale == "ru" else native["locale_rules"](locale,locales[locale]["chapter10"])
-            expected = native["validate_target"](inventory,rows,**rules)
             with ZipFile(BytesIO(data)) as inner:
+                # A reviewed archive must remain reproducible after editable translations change.
+                rows = {}
+                for name, spec in inventory["files"].items():
+                    text = inner.read(f"local/{name}").decode("utf-16")
+                    if spec["terminalNewline"]:
+                        text = text.removesuffix("\r\n")
+                    rows[name] = text.split("\r\n")
+                source_bytes = (json.dumps(rows, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+                if sha256(source_bytes).hexdigest() != receipt["translationSha256"]:
+                    raise ValueError(f"Reviewed locale hash mismatch: {locale}")
+                expected = native["validate_target"](inventory,rows,**rules)
                 if any(inner.read(path) != contents for path,contents in expected.items()):
-                    raise ValueError(f"Packaged text differs from the canonical target: {locale}")
+                    raise ValueError(f"Packaged text differs from the reviewed target: {locale}")
             output[locale] = {f"{name}:{i}":row for name, lines in rows.items()
                               for i,row in enumerate(lines,1) if f"{name}:{i}" not in CONTROL_ROWS}
     return output

@@ -16,7 +16,7 @@ Run from the repository root with Python 3.9 or later.
 
 ```sh
 python3 -B tools/localize.py check
-python3 -B tools/localize.py package dist/awaria-ru-1.0.zip
+python3 -B tools/localize.py package dist/ru-settings/awaria-ru-1.0-settings.zip
 ```
 
 `translations/ru.json` is the editable Russian text. The builder checks
@@ -29,8 +29,9 @@ The 28 additional languages are recorded in `translations/locales.json`.
 To check or package one of them, pass its explicit code, for example
 `python3 -B tools/localize.py package dist/awaria-1.0-ja.zip --locale ja`.
 
-The current editable text includes the independent review. See the
-[review and archive digests](review/independent.json) for all 29 languages.
+The [independent review and archive digests](review/independent.json) cover
+all 29 languages. The subsequent Russian settings update is recorded in the
+[settings receipt](review/ru-settings.json).
 
 For Hindi, Arabic, Persian and Hebrew on the Windows itch.io build, use
 `dist/awaria-1.0-script-rendering/awaria-1.0-hi-rtl-windows.zip`. It includes

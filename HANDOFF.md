@@ -6,6 +6,27 @@ Delivery scope: native `local/` replacement. The owner requested
 static preparation with no game launch. The loader reads a single active
 `local/` directory.
 
+## Current Russian settings delivery
+
+December 30, 2026. The native settings menu uses a fixed value column. Three
+Russian labels were shortened at `m.json:10`, `m.json:11` and `m.json:13` to
+fit that column. The [Russian text ZIP](dist/ru-settings/awaria-ru-1.0-settings.zip)
+was installed through the normal `local/` replacement in an isolated Windows
+itch.io player in CrossOver. The original settings menu was tested from the
+main menu and the pause menu. All four rows stayed on one line, with a minimum
+label-to-value gap of 55.3 pixels at the 1280 × 720 capture size. The Steam
+build remains unverified.
+
+The [current screenshot ZIP](dist/ru-settings/awaria-ru-6-screenshots.zip)
+contains `ru-04-settings.png` in slot four. The other five original PNGs
+are retained byte for byte. The [settings receipt](review/ru-settings.json)
+records the package, runtime measurements, inspected capture and prior gallery.
+
+When editing these labels, open Settings from both menus and check all four
+label/value rows. The prior Russian volume and fullscreen labels reproduce
+the overlap. The historical font audit reads its pinned reviewed ZIP so later
+edits to the working translations do not change that audit's input.
+
 ## Original Russian delivery
 
 - English source: official Windows itch.io upload `12467562`, Awaria 1.0,

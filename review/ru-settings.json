@@ -1,0 +1,143 @@
+{
+  "game": "Awaria",
+  "locale": "ru",
+  "build": "Windows itch.io upload 12467562",
+  "platform": "CrossOver on macOS",
+  "sourceManifestSha256": "eb8b4fb33f6fee7c7ab5fb29b04dbae33c919d31ea97295a49e92c57677faf33",
+  "priorTranslationSha256": "122c94670732294558c584f67988326ac5005995f21d2d5d2ac8cf37f83ffc65",
+  "translationSha256": "e11b0d4685f35c1c21e094518ea517c14f788ca45d9da1e187bc687799a38198",
+  "package": "dist/ru-settings/awaria-ru-1.0-settings.zip",
+  "packageSha256": "dcf41598906ffdec0e7bfd458605f54356e4bdfcdfdbb013b2a1bd5eec95812f",
+  "verifiedRuntimeFiles": 16,
+  "translationChanges": [
+    {
+      "id": "m.json:10",
+      "before": "Громкость звуков",
+      "after": "Звуки"
+    },
+    {
+      "id": "m.json:11",
+      "before": "Громкость музыки",
+      "after": "Музыка"
+    },
+    {
+      "id": "m.json:13",
+      "before": "Полноэкранный режим",
+      "after": "Во весь экран"
+    }
+  ],
+  "editorial": "Targeted wording check against the pinned English source. Separate independent review of these three rows remains pending.",
+  "runtime": {
+    "captureLog": "dist/ru-settings/work/attempt-2/capture.log",
+    "captureLogSha256": "19ccd9f3fb60d09c8f458a4962152e52e6fc2ac69a083d894d4ebcb8a5483b25",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "exitCode": 0,
+    "labelToValueLayout": {
+      "main": {
+        "Звуки": {
+          "value": "70%",
+          "gapPixels": 213.5
+        },
+        "Музыка": {
+          "value": "50%",
+          "gapPixels": 175.7
+        },
+        "Разрешение": {
+          "value": "1440x900",
+          "gapPixels": 91.9
+        },
+        "Во весь экран": {
+          "value": "Выкл.",
+          "gapPixels": 55.3
+        }
+      },
+      "pause": {
+        "Звуки": {
+          "value": "70%",
+          "gapPixels": 213.5
+        },
+        "Музыка": {
+          "value": "50%",
+          "gapPixels": 175.7
+        },
+        "Разрешение": {
+          "value": "1440x900",
+          "gapPixels": 91.9
+        },
+        "Во весь экран": {
+          "value": "Выкл.",
+          "gapPixels": 55.3
+        }
+      }
+    },
+    "testedPackageSha256": "d89aec3d45efac991be449505a04db8d01b8c8854ca2f2330053f9b8550d3447",
+    "finalPackageDiff": "Installation instructions updated after the run. All 16 installed locale files match the final package byte for byte."
+  },
+  "visualReview": {
+    "result": "pass",
+    "scope": "Settings labels, values, and text legibility on the replacement frame",
+    "sourceSha256": "a31f3f49baebb7de39783f35e3dc764e01452484da6d6399e720409a38f886f5",
+    "preview": "dist/ru-settings/work/attempt-2/ru-04-settings.webp",
+    "previewSha256": "845b996a831158b33b0cf5e472a4c6314e64f8d0c6b0948487cb1f3742244c9f",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "quality": 80,
+    "observations": "Four separate label/value pairs, no overlaps or wrapping. The Russian heading, navigation labels and native values are legible. The level and HUD are visible behind the settings panel. No non-game overlays."
+  },
+  "priorGalleryReceipt": "review/ru-screenshots-mixed.json",
+  "priorGalleryArchiveSha256": "98975ea34857ee29241368d8280e1cc52deb8e73725abef30647e9c93b2b5fec",
+  "archive": "dist/ru-settings/awaria-ru-6-screenshots.zip",
+  "archiveSha256": "e9a6ed246405dd5ad7f342797a9e4dfece09bae34001dc61ee89744c9de05f47",
+  "images": [
+    {
+      "filename": "ru-01-gameplay-level-10.png",
+      "kind": "gameplay",
+      "level": 10,
+      "sha256": "5a77a50219b3620b1189bf0dd29058744e66c89b6215cace06c549d866d8ca63"
+    },
+    {
+      "filename": "ru-02-gameplay-level-08.png",
+      "kind": "gameplay",
+      "level": 8,
+      "sha256": "3711ff14b0be92ca383ae5b00bb2f4b1c5ec92866887ca913e0dac680d9a810a"
+    },
+    {
+      "filename": "ru-03-main-menu.png",
+      "kind": "interface",
+      "level": 0,
+      "sha256": "9614d9960dd7d64eda9c8970457267c5c5a3f62aab8ec232ed0d84d55a81fb93"
+    },
+    {
+      "filename": "ru-04-settings.png",
+      "kind": "interface",
+      "level": 5,
+      "sha256": "a31f3f49baebb7de39783f35e3dc764e01452484da6d6399e720409a38f886f5",
+      "replaces": "ru-04-pause-menu.png",
+      "entryPoint": "pause"
+    },
+    {
+      "filename": "ru-05-cutwire.png",
+      "kind": "cutscene",
+      "level": 4,
+      "sha256": "9dc0ace892d16ed10c494a8370450e6e62ac953b1cb28bdf5dcafebccfac7427"
+    },
+    {
+      "filename": "ru-06-possession.png",
+      "kind": "cutscene",
+      "level": 12,
+      "sha256": "1966b7510a36df7bd377fbc83f6818488ce4bd8f843db98fe3ceedf29d313444"
+    }
+  ],
+  "fontAuditRegression": {
+    "result": "pass",
+    "coverageSha256": "dad69a1a9207d1864ffab45811c0e1e106f3143b8f3520749c9b0c4746c2fd1e",
+    "historicalCoverageMatches": true,
+    "newRussianGlyphs": 0,
+    "rendererRebuild": "Normal build succeeded. The four locale archives and coverage data match the earlier delivery. The generated layout DLL and its manifest digest differ."
+  }
+}
