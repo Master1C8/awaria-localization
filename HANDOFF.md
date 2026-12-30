@@ -199,3 +199,16 @@ bash tools/script_rendering/build.sh \
 
 The [delivery receipt](review/script-rendering.json) pins the ZIP, renderer
 files, font inputs and tested corpus.
+
+## Russian screenshots
+
+On December 30, 2026, the Windows itch.io player running in CrossOver
+captured six 1280 × 720 PNGs with the reviewed Russian localization. A temporary
+capture bridge opened six native cutscenes in an isolated profile. The game
+confirmed each expected caption and sprite before capture and exited cleanly.
+
+The original frames are in `dist/ru-screenshots/native/` and
+`dist/ru-screenshots/awaria-ru-6-screenshots.zip`. The
+[capture receipt](review/ru-screenshots.json) binds the locale, scene IDs,
+native frames, and archive hashes. Two frames received a visual spot check.
+Full gallery review remains pending.

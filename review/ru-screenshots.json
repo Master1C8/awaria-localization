@@ -1,0 +1,98 @@
+{
+  "game": "Awaria",
+  "locale": "ru",
+  "platform": "CrossOver on macOS",
+  "build": "Windows itch.io upload 12467562",
+  "translationSha256": "122c94670732294558c584f67988326ac5005995f21d2d5d2ac8cf37f83ffc65",
+  "translationArchiveSha256": "721a62bac3545d5e212f2736e524b8f2ba7e68d169cee58edb25aed47296238a",
+  "capture": "native Unity framebuffer from the original cutscene renderer",
+  "navigation": "temporary local capture bridge invoked native cutscene actions in six scenes",
+  "archive": "dist/ru-screenshots/awaria-ru-6-screenshots.zip",
+  "archiveSha256": "de48fbb54d9424191e210d28eff223e9f7520385a3a5d65b7dc4369382c19a7b",
+  "captureLog": "dist/ru-screenshots/work/crossover-attempt-2/capture.log",
+  "captureLogSha256": "acace042f553a7155fe5510385e4402efceb7e6dbcf78e95a74dd1111cbe1634",
+  "playerExitCode": 0,
+  "originalProfile": "Capture profile isolated as AwariaCap. The original game profile was not used.",
+  "frameChecks": "The engine confirmed the expected native Russian text and sprite per capture. All six PNGs match their archived bytes and have distinct background pixels.",
+  "visualReview": "Two frames manually spot-checked. Full gallery visual review pending.",
+  "images": [
+    {
+      "filename": "ru-01-zmora.png",
+      "level": 1,
+      "eventIndex": 1,
+      "sprite": [
+        "sharedassets0.assets",
+        562
+      ],
+      "spriteRuntimeName": "cutscene (2)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "784326f378e5981dc0c4541e97d3ebfcd7a4917fe21f3b61d89d885d9c70641e"
+    },
+    {
+      "filename": "ru-02-cutwire.png",
+      "level": 4,
+      "eventIndex": 3,
+      "sprite": [
+        "sharedassets4.assets",
+        13
+      ],
+      "spriteRuntimeName": "cutscene (13)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9dc0ace892d16ed10c494a8370450e6e62ac953b1cb28bdf5dcafebccfac7427"
+    },
+    {
+      "filename": "ru-03-nikita.png",
+      "level": 5,
+      "eventIndex": 3,
+      "sprite": [
+        "sharedassets5.assets",
+        683
+      ],
+      "spriteRuntimeName": "cutscene (16)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "28ba9328f78f2fc7cdac0cb700ea253e63cc8396bb2efb82e76653883297aa37"
+    },
+    {
+      "filename": "ru-04-yaga.png",
+      "level": 10,
+      "eventIndex": 0,
+      "sprite": [
+        "sharedassets0.assets",
+        788
+      ],
+      "spriteRuntimeName": "cutscene (37)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fe7d6faff6c18e644b598fe8bfe80d530da255bb037a64c720e8be26911704ec"
+    },
+    {
+      "filename": "ru-05-striga.png",
+      "level": 11,
+      "eventIndex": 0,
+      "sprite": [
+        "sharedassets0.assets",
+        558
+      ],
+      "spriteRuntimeName": "cutscene (40)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6ca224cc7dd45d6fe6e0398288986c1f1cd9c19ea37b2f2824990bb983596e33"
+    },
+    {
+      "filename": "ru-06-possession.png",
+      "level": 12,
+      "eventIndex": 5,
+      "sprite": [
+        "sharedassets12.assets",
+        388
+      ],
+      "spriteRuntimeName": "cutscene (48)",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1966b7510a36df7bd377fbc83f6818488ce4bd8f843db98fe3ceedf29d313444"
+    }
+  ]
+}
