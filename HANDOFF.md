@@ -6,6 +6,30 @@ Delivery scope: native `local/` replacement. The owner requested
 static preparation with no game launch. The loader reads a single active
 `local/` directory.
 
+## Windows installer 1.0.0
+
+The [Windows release ZIP](dist/windows-installer/Awaria-1.0.0-Windows.zip)
+ships 29 community translations and restores the initial English or official
+Polish installation from a verified backup. It targets the pinned Awaria 1.0
+itch.io Windows build. Its SHA-256 is
+`b850422c295e677de927073410f652f017fbde5d34fc9551ec21979786ac3116`.
+The clean [build commit](https://github.com/Master1C8/awaria-localization/commit/d55cecf810bef695c63583e9256d4a828f235284)
+reproduced the exact ZIP byte for byte.
+
+Windows 11 verification opened the extracted release launcher, selected
+Arabic in its native picker, verified all 464 installed locale files and
+used **Launch game** to reach Awaria's startup screen. A system window
+obscured the native game capture. The same Arabic text and renderer assets
+were exercised in the earlier CrossOver run. Separate Windows worker checks
+covered Hindi, Arabic, Russian, restore, a corrupted payload, and recovery
+from an interrupted update caused by a locked file.
+
+The ZIP is attached to the VN Revival draft for `awaria` with version 1.0.0
+and release date December 30, 2026. This is the first Windows attachment.
+The attached file matched the release checksum and the publication dry run
+passed. See the [technical receipt](dist/install-release/verification.json)
+and [site receipt](dist/install-release/site-receipt.json).
+
 ## Multilingual screenshots
 
 The [complete screenshot ZIP](dist/screenshots-all/awaria-31-languages-186-screenshots.zip)
