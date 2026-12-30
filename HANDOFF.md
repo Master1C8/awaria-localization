@@ -28,11 +28,13 @@ Russian install left its receipt unchanged. The menu showed Russian labels,
 and Windows Core Audio measured nonzero output from the game process. Awaria
 was left open in Russian. Runtime verification of this ZIP used Steam.
 
-VN Revival draft `awaria` references Windows ModFiles `214`. A read-back
-confirmed the ZIP checksum and the draft changelog's 31 locale entries for
-1.0.1. Public release verification awaits publication of the card. The
-[GUI logs](dist/installer-steam/acceptance-resume.log) and
-[final launch receipt](dist/installer-steam/launch-user.log) record the run.
+VN Revival published [Awaria](https://vnrevival.fun/ru/games/awaria) on
+December 30, 2026. Windows ModFiles `214` is the public [1.0.1 download](https://vnrevival.fun/api/mod-files/file/awaria-windows-6b8e903c75e9.zip).
+The full anonymous HTTPS download matched the Windows-tested ZIP byte for
+byte. The release note matched the stored translations on all 31 public pages.
+The site registered the checksum, build provenance and installer guide in
+source commit `9b4edb0d`. The [GUI logs](dist/installer-steam/acceptance-resume.log)
+and [final launch receipt](dist/installer-steam/launch-user.log) record the run.
 
 ## Windows installer 1.0.0
 
