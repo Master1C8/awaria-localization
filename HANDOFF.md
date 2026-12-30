@@ -2,9 +2,37 @@
 
 December 29, 2026. Standard localization for site locale `ru`.
 Canonical project: `/Users/antonkrutov/Desktop/Awaria`.
-Delivery scope: native `local/` replacement. The owner requested
-static preparation with no game launch. The loader reads a single active
-`local/` directory.
+Initial delivery used static preparation of the native `local/` replacement.
+The loader reads a single active `local/` directory.
+
+## Windows installer 1.0.1
+
+The [Windows release ZIP](dist/installer-steam/final/Awaria-1.0.1-Windows.zip)
+supports Steam app `3274300`, build `16824411`, and itch.io Windows upload
+`12467562`. The [build commit](https://github.com/Master1C8/awaria-localization/commit/d2b8e22)
+produced SHA-256 `6b8e903c75e9a418525f18d2aeda903a1f36ca4db33fd73e474ab652ea246571`.
+The itch.io renderer, original-file hashes and all 464 localization files
+match 1.0.0 byte for byte.
+
+The Steam registry and library manifest can list the same installation with
+different path casing. The installer treats those paths as one folder and
+still prompts the player when there are distinct matches. The font patch
+preserves all 57 differing Steam sprite objects by copying the verified range
+from the player's original asset. All 58 audio clip objects and all 12
+original external audio banks stayed byte-identical in the Steam test.
+
+The extracted release GUI automatically located the original Steam game on
+Windows 11 ARM64 in Parallels. It installed Russian and Arabic, restored the
+stock English text and renderer, then reinstalled Russian. Repeating the
+Russian install left its receipt unchanged. The menu showed Russian labels,
+and Windows Core Audio measured nonzero output from the game process. Awaria
+was left open in Russian. Runtime verification of this ZIP used Steam.
+
+VN Revival draft `awaria` references Windows ModFiles `214`. A read-back
+confirmed the ZIP checksum and the draft changelog's 31 locale entries for
+1.0.1. Public release verification awaits publication of the card. The
+[GUI logs](dist/installer-steam/acceptance-resume.log) and
+[final launch receipt](dist/installer-steam/launch-user.log) record the run.
 
 ## Windows installer 1.0.0
 
@@ -24,8 +52,8 @@ were exercised in the earlier CrossOver run. Separate Windows worker checks
 covered Hindi, Arabic, Russian, restore, a corrupted payload, and recovery
 from an interrupted update caused by a locked file.
 
-The ZIP is attached to the VN Revival draft for `awaria` with version 1.0.0
-and release date December 30, 2026. This is the first Windows attachment.
+The ZIP was first attached to the VN Revival draft for `awaria` with version
+1.0.0 and release date December 30, 2026.
 The attached file matched the release checksum and the publication dry run
 passed. See the [technical receipt](dist/install-release/verification.json)
 and [site receipt](dist/install-release/site-receipt.json).
